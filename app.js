@@ -78,12 +78,12 @@ function render({keepScroll=false}={}){disposeHero();const current=(location.has
 function initHeroCarousel(){
  const shell=root.querySelector('.hero'),media=shell?.querySelector('.hero-media'),controls=shell?.querySelector('.hero-controls');if(!shell||!media||!controls||heroSlides.length<2)return;
  const ctrl=new AbortController(),signal=ctrl.signal,motion=matchMedia('(prefers-reduced-motion: reduce)'),toggle=controls.querySelector('.hero-toggle');
- let timer=0,token=0,wanted=heroIndex,hovering=false,focused=false,visible=true,paused=motion.matches,busy=false,start=null,lastInput=0,observer=null;
+ let timer=0,token=0,wanted=heroIndex,hovering=false,focused=false,visible=true,paused=motion.matches,busy=false,start=null,lastInput=0,observer=null,dueAt=0,hoverDue=0;
  const idleMs=12000,delayMs=10000;
  const listen=(target,type,fn,opts={})=>target.addEventListener(type,fn,{...opts,signal});
  function updateToggle(){toggle.textContent=paused?'▷':'Ⅱ';toggle.setAttribute('aria-label',paused?'Включить автосмену':'Остановить автосмену');toggle.setAttribute('aria-pressed',String(paused))}
  function blocked(){return paused||hovering||focused||!visible||document.hidden||busy||Date.now()-lastInput<idleMs}
- function schedule(){clearTimeout(timer);if(signal.aborted||paused||!visible||document.hidden||hovering||focused)return;timer=setTimeout(()=>{if(!blocked())go(wanted+1,false);else schedule()},Math.max(delayMs,idleMs-(Date.now()-lastInput)))}
+ function schedule(wait=delayMs){clearTimeout(timer);if(signal.aborted||paused||!visible||document.hidden||hovering||focused)return;const ms=Math.max(typeof wait==="number"?wait:delayMs,idleMs-(Date.now()-lastInput));dueAt=Date.now()+ms;timer=setTimeout(()=>{if(!blocked())go(wanted+1,false);else schedule()},ms)}
  function markInput(){lastInput=Date.now();schedule()}
  function setControls(slide){controls.querySelector('.hero-era-period').textContent=slide.period;controls.querySelector('.hero-era-label strong').textContent=slide.title;controls.querySelectorAll('.hero-dot').forEach((b,i)=>b.setAttribute('aria-current',String(i===heroIndex)));shell.querySelector('.hero-credit').innerHTML=heroCaption(slide)}
  async function go(index,manual){
@@ -96,7 +96,7 @@ function initHeroCarousel(){
   schedule()
  }
  listen(controls,'click',e=>{const step=e.target.closest('[data-hero-step]'),dot=e.target.closest('[data-hero-index]');if(step){go(wanted+Number(step.dataset.heroStep),true);return}if(dot){go(Number(dot.dataset.heroIndex),true);return}if(e.target.closest('.hero-toggle')){paused=!paused;updateToggle();markInput()}});
- listen(shell,'pointerenter',e=>{if(e.pointerType==='mouse'){hovering=true;clearTimeout(timer)}});listen(shell,'pointerleave',()=>{hovering=false;schedule()});listen(shell,'focusin',()=>{focused=true;clearTimeout(timer)});listen(shell,'focusout',e=>{if(!shell.contains(e.relatedTarget)){focused=false;schedule()}});
+ listen(shell,'pointerenter',e=>{if(e.pointerType==='mouse'){hovering=true;hoverDue=dueAt||Date.now()+delayMs;clearTimeout(timer)}});listen(shell,'pointerleave',()=>{if(hovering){hovering=false;const remaining=Math.max(1000,hoverDue-Date.now());hoverDue=0;schedule(remaining)}});listen(shell,'focusin',()=>{focused=true;clearTimeout(timer)});listen(shell,'focusout',e=>{if(!shell.contains(e.relatedTarget)){focused=false;schedule()}});
  listen(shell,'keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();go(wanted+(e.key==='ArrowLeft'?-1:1),true)}});
  listen(shell,'pointerdown',e=>{if(e.pointerType==='touch'||e.pointerType==='pen'){markInput();if(!e.target.closest('a,button'))start={x:e.clientX,y:e.clientY}}});
  listen(shell,'pointerup',e=>{if(start){const dx=e.clientX-start.x,dy=e.clientY-start.y;start=null;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.3)go(wanted+(dx<0?1:-1),true)}});listen(shell,'pointercancel',()=>{start=null;markInput()});listen(window,'scroll',markInput,{passive:true});listen(window,'wheel',markInput,{passive:true});

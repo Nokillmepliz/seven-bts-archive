@@ -213,10 +213,10 @@
           }
         ],
         "mediaIds": [
-          "rm-allforceone-2015",
+          "rm-trb-2015",
           "group-hyyh-fansign-2015"
         ],
-        "imageNote": "RM на концерте 20 сентября 2015, затем групповая встреча 16 мая 2015; оба кадра — из периода HYYH и его раннего сольного пути.",
+        "imageNote": "RM на концерте The Red Bullet в Тайбэе 8 марта 2015, затем групповая встреча 16 мая 2015; оба кадра относятся к этому периоду.",
         "galleries": [
           {
             "label": "The Most Beautiful Moment in Life Pt.1 — официальные фото Florescence, Daydream, Anxiety",
@@ -450,10 +450,9 @@
           }
         ],
         "mediaIds": [
-          "group-white-house-2022",
-          "rm-awards-2022"
+          "group-white-house-2022"
         ],
-        "imageNote": "БТС в Овальном кабинете Белого дома, 31 мая 2022; второе фото — RM на The Fact Music Awards. Оба — события года, не запись Indigo.",
+        "imageNote": "BTS в Овальном кабинете Белого дома, 31 мая 2022; событие того года, не запись Indigo.",
         "galleries": [
           {
             "label": "Weverse — Indigo Photo",
@@ -584,9 +583,9 @@
           }
         ],
         "mediaIds": [
-          "rm-sax-2025"
+          "rm-v-discharge-2025"
         ],
-        "imageNote": "RM играет на саксофоне 10 июня 2025, после окончания службы.",
+        "imageNote": "RM и V приветствуют публику 10 июня 2025, после окончания службы. Фото не относится к выступлению APEC.",
         "galleries": [
           {
             "label": "Korea.net — возвращение со службы и репортажные фотографии",
@@ -661,7 +660,10 @@
       "rm-sax-2025",
       "group-mexico-palace-2026",
       "group-fifa-final-2026",
-      "rm-trb-2015"
+      "rm-trb-2015",
+      "rm-fansign-july-2013",
+      "rm-dispatch-la-2017",
+      "rm-v-discharge-2025"
     ],
     "richFacts": [
       {
@@ -682,9 +684,9 @@
           }
         ],
         "mediaIds": [
-          "rm-incheon-2013"
+          "rm-fansign-july-2013"
         ],
-        "imageNote": "Ранняя сцена RM, 1 сентября 2013, после дебюта."
+        "imageNote": "Фан-встреча 14 июля 2013 года, уже после дебюта; не снимок подросткового периода до BTS."
       },
       {
         "id": "rm-name",
@@ -704,9 +706,9 @@
           }
         ],
         "mediaIds": [
-          "group-gda-2017"
+          "rm-dispatch-la-2017"
         ],
-        "imageNote": "BTS на Golden Disk Awards, 14 января 2017, до смены сценического имени."
+        "imageNote": "Фотосессия Dispatch, Лос-Анджелес, ноябрь 2017. Это портрет месяца смены имени, не кадр самого объявления."
       },
       {
         "id": "rm-bike",
@@ -764,9 +766,7 @@
             "url": "https://magazine.weverse.io/article/view/639?artist=BTS&lang=en"
           }
         ],
-        "mediaIds": [
-          "rm-awards-2022"
-        ],
+        "mediaIds": [],
         "galleries": [
           {
             "label": "Indigo: официальный фотоальбом концепции",
@@ -779,7 +779,7 @@
             "mode": "link-only"
           }
         ],
-        "imageNote": "RM на The Fact Music Awards, 2022. Это портрет артиста той эпохи, не обложка Indigo."
+        "imageNote": "Точное фото визуальной концепции Indigo не подтверждено; фото с премии уже стоит в портрете профиля, повтор не используется."
       },
       {
         "id": "rm-collabs",

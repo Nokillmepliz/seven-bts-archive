@@ -98,6 +98,792 @@
         "text": "Дизайнеры Indigo рассказали, что часть синего оформления создавалась с помощью цианотипии — исторической фотографической технологии, дающей характерный синий отпечаток. Цвет здесь буквально сформирован аналоговым процессом.",
         "url": "https://magazine.weverse.io/article/view/639?artist=BTS&lang=en"
       }
+    ],
+    "chapters": [
+      {
+        "id": "rm-origins-2010",
+        "year": 2010,
+        "period": "До 2013 · 2010–2012",
+        "title": "До BTS: из Ильсана в Big Hit",
+        "status": "occurred",
+        "category": "Начало пути",
+        "text": "Подростком Намджун увлёкся хип-хопом; в интервью он связывал начало этого интереса с корейской группой Epik High. В 2010 году его познакомили с Бан Шихёком, который увидел в нём потенциал рэпера и автора текстов. Первоначальная идея хип-хоп-коллектива постепенно трансформировалась в будущую группу BTS, вокруг первых участников которой началась подготовка к дебюту.",
+        "significance": "Намджун пришёл в проект уже с собственным музыкальным интересом. Именно это отличает историю RM от истории артиста, которого сначала выбрали исключительно как исполнителя.",
+        "sources": [
+          {
+            "label": "Интервью Намджуна TIME, 2017",
+            "url": "https://time.com/4833807/rap-monster-bts-interview/"
+          },
+          {
+            "label": "Интервью Бан Шихёка TIME, 2019",
+            "url": "https://time.com/5681494/bts-bang-si-hyuk-interview/"
+          },
+          {
+            "label": "Rolling Stone — интервью RM и основателя группы",
+            "url": "https://rollingstoneindia.com/the-triumph-of-bts/"
+          }
+        ],
+        "mediaIds": [],
+        "imageNote": "Достоверная открыто лицензированная фотография Намджуна именно до дебюта не подтверждена; карточку оставить текстовой.",
+        "galleries": []
+      },
+      {
+        "id": "rm-debut-2013",
+        "year": 2013,
+        "date": "2013-06-13",
+        "period": "12–13 июня 2013",
+        "title": "Первый выход: не просто рэпер, а лидер",
+        "status": "occurred",
+        "category": "BTS",
+        "text": "12 июня вышел дебютный сингл-альбом 2 COOL 4 SKOOL, а 13 июня BTS официально дебютировали. В то время Намджун выступал под именем Rap Monster; он был лидером формирующейся команды, исполнял рэп и участвовал в создании песен. No More Dream обращалась к молодёжи и теме самостоятельного выбора будущего, а не только к развлекательной стороне K-pop.",
+        "significance": "Этот момент определил две роли Намджуна на годы вперёд: музыкальный автор и человек, который представляет команду.",
+        "sources": [
+          {
+            "label": "Korea.net — дата дебюта",
+            "url": "https://www.korea.net/NewsFocus/Culture/view?articleId=216209"
+          },
+          {
+            "label": "Официальная дискография BTS Japan — дата релиза",
+            "url": "https://bts-official.jp/discography/262ae044bd32"
+          },
+          {
+            "label": "BIGHIT — 2 COOL 4 SKOOL, концепция и трек-лист",
+            "url": "https://bts.ibighit.com/kor/discography/detail/2_cool_4_school.html"
+          }
+        ],
+        "mediaIds": [
+          "rm-incheon-2013",
+          "group-debut-2013"
+        ],
+        "imageNote": "RM на Incheon Korean Music Wave 1 сентября 2013 и BTS на фестивале 13 октября 2013. Оба кадра относятся к дебютному году, не выступлению 13 июня.",
+        "galleries": []
+      },
+      {
+        "id": "rm-school-2014",
+        "year": 2014,
+        "date": "2014-08-20",
+        "period": "Февраль — сентябрь 2014",
+        "title": "От школьной трилогии к первому студийному альбому",
+        "status": "occurred",
+        "category": "BTS",
+        "text": "В феврале BTS выпустили SKOOL LUV AFFAIR, а 20 августа — свой первый полноформатный студийный альбом DARK & WILD. Группа расширяла музыкальный диапазон, а Намджун продолжал развивать авторский рэп в рамках совместной работы. 12 сентября 2014 года, в его двадцатый день рождения, участники встретились с поклонниками около студии Music Bank в Сеуле — этот день сохранился на открыто лицензированных фотографиях.",
+        "significance": "Период первых фан-встреч и полноформатной записи показывает, как команда постепенно превращалась из новичков в самостоятельных артистов.",
+        "sources": [
+          {
+            "label": "BIGHIT — SKOOL LUV AFFAIR",
+            "url": "https://ibighit.com/zh/bts/discography/detail/skool_luv_affair"
+          },
+          {
+            "label": "Официальная дискография BTS Japan — DARK & WILD",
+            "url": "https://bts-official.jp/discography/2e21a3f26376"
+          },
+          {
+            "label": "Архив фотографии фан-встречи 12 сентября 2014",
+            "url": "https://commons.wikimedia.org/wiki/File:BTS_at_a_fanmeeting_outside_%22Music_Bank%22_studios,_12_September_2014.jpg"
+          }
+        ],
+        "mediaIds": [
+          "rm-photoshoot-2014",
+          "group-fanmeeting-2014"
+        ],
+        "imageNote": "Первый кадр — фотосессия RM 19 мая 2014; второй — фан-встреча на его день рождения 12 сентября 2014.",
+        "galleries": []
+      },
+      {
+        "id": "rm-first-mixtape-2015",
+        "year": 2015,
+        "period": "Март — май 2015",
+        "title": "Первый сольный RM и прорыв The Most Beautiful Moment in Life",
+        "status": "occurred",
+        "category": "Сольное творчество",
+        "text": "В марте 2015 Намджун выпустил первый сольный микстейп RM. Позже артист объяснял, что эта работа была возможностью заявить о себе прежде всего как о рэпере. Почти одновременно началась новая эпоха BTS: весной вышел The Most Beautiful Moment in Life Pt.1, где команда впервые так подробно обратилась к переживаниям взросления, а I NEED U, по оценке самого RM, помогла группе выйти на новый уровень популярности.",
+        "significance": "В 2015 году одновременно окрепли самостоятельный творческий голос Намджуна и авторская идентичность всей группы.",
+        "sources": [
+          {
+            "label": "Weverse — официальные профили и сольная хронология",
+            "url": "https://weverse.io/bts/highlight?hl=en"
+          },
+          {
+            "label": "Интервью RM о двух микстейпах",
+            "url": "https://magazine.weverse.io/article/view/438?artist=BTS&lang=en"
+          },
+          {
+            "label": "TIME — RM о значении I NEED U",
+            "url": "https://time.com/4833807/rap-monster-bts-interview/"
+          }
+        ],
+        "mediaIds": [
+          "rm-allforceone-2015",
+          "group-hyyh-fansign-2015"
+        ],
+        "imageNote": "RM на концерте 20 сентября 2015, затем групповая встреча 16 мая 2015; оба кадра — из периода HYYH и его раннего сольного пути.",
+        "galleries": [
+          {
+            "label": "The Most Beautiful Moment in Life Pt.1 — официальные фото Florescence, Daydream, Anxiety",
+            "url": "https://bts.ibighit.com/eng/discography/detail/hwayangyeonhwa-pt1.html",
+            "mode": "link-only"
+          }
+        ]
+      },
+      {
+        "id": "rm-name-2016-2017",
+        "year": 2016,
+        "period": "2016–2017 · 13 ноября 2017",
+        "date": "2017-11-13",
+        "title": "Время смелых экспериментов: Rap Monster становится RM",
+        "status": "occurred",
+        "category": "Творческий образ",
+        "text": "В 2016 году BTS выступили на KCON в Лос-Анджелесе и выпустили WINGS, продолжив рост за пределами Кореи. В ноябре 2017 года Намджун отказался от полного сценического имени Rap Monster и официально стал RM. В прямом интервью Entertainment Tonight он объяснил, что старое имя возникло ещё в период стажировки, но с возрастом стало слишком узким для того, что он хотел создавать. Новое имя оставило пространство для более широкого творческого самоопределения.",
+        "significance": "Смена имени стала не просто ребрендингом: она совпала с превращением Намджуна из юного рэпера в артиста, который не желал ограничивать себя единственным жанром.",
+        "sources": [
+          {
+            "label": "BTS Japan — WINGS",
+            "url": "https://bts-official.jp/discography/612faa0485ed"
+          },
+          {
+            "label": "Entertainment Tonight — прямое интервью RM о смене имени",
+            "url": "https://www.etonline.com/bts-answers-fans-biggest-burning-questions-and-rm-reveals-why-he-changed-his-name-from-rap-monster"
+          },
+          {
+            "label": "Yonhap — подтверждение смены имени агентством",
+            "url": "https://en.yna.co.kr/view/AEN20171114001700315"
+          }
+        ],
+        "mediaIds": [
+          "rm-kcon-2016",
+          "group-gda-2017"
+        ],
+        "imageNote": "RM на сцене KCON 31 июля 2016 и BTS на Golden Disk Awards 14 января 2017; обе фотографии — иллюстрации соответствующей эпохи, не момента объявления нового имени.",
+        "galleries": []
+      },
+      {
+        "id": "rm-un-2018",
+        "year": 2018,
+        "date": "2018-09-24",
+        "period": "24 сентября 2018",
+        "title": "Голос BTS в штаб-квартире ООН",
+        "status": "occurred",
+        "category": "Общественные инициативы",
+        "text": "На мероприятии Youth 2030 в рамках 73-й сессии Генассамблеи ООН Намджун выступил от лица BTS на запуске инициативы UNICEF Generation Unlimited. Он связал тему самопринятия с собственным детством и предложил молодым людям не скрывать индивидуальность из-за ожиданий окружающих. Речь стала продолжением кампании LOVE MYSELF, которую BTS и UNICEF начали в 2017 году.",
+        "significance": "Это важная веха в карьере лидера: он впервые рассказал личную историю на международной площадке, обращаясь уже не только к музыкальной аудитории.",
+        "sources": [
+          {
+            "label": "UNICEF — оригинальный текст речи RM и точная дата",
+            "url": "https://www.unicef.org/press-releases/we-have-learned-love-ourselves-so-now-i-urge-you-speak-yourself"
+          }
+        ],
+        "mediaIds": [],
+        "imageNote": "Официальная фотография встречи доступна у UNICEF; открытая лицензия на копирование не подтверждена, поэтому не подставлять фото другого концерта или состава группы.",
+        "galleries": [
+          {
+            "label": "UNICEF — BTS на мероприятии и фотография делегации",
+            "url": "https://www.unicef.org/press-releases/we-have-learned-love-ourselves-so-now-i-urge-you-speak-yourself",
+            "mode": "link-only"
+          }
+        ]
+      },
+      {
+        "id": "rm-mono-2018",
+        "year": 2018,
+        "period": "Октябрь 2018",
+        "title": "mono. — другой Намджун",
+        "status": "occurred",
+        "category": "Сольное творчество",
+        "text": "Осенью 2018 RM представил второй микстейп, который называл плейлистом: mono. В отличие от первой сольной работы, в нём он позволил проявиться более задумчивой, меланхоличной стороне своей личности. Например, над seoul он работал с британским дуэтом HONNE, знакомство с которым началось ещё в 2016 году и переросло в длительное сотрудничество.",
+        "significance": "На фоне глобального успеха BTS mono. показал, что сольная карьера RM не обязана повторять масштаб и эстетические решения группы.",
+        "sources": [
+          {
+            "label": "Weverse — дата релиза и профиль",
+            "url": "https://weverse.io/bts/highlight?hl=en"
+          },
+          {
+            "label": "RM — собственное объяснение контраста двух микстейпов",
+            "url": "https://magazine.weverse.io/article/view/438?artist=BTS&lang=en"
+          },
+          {
+            "label": "Weverse Magazine — история работы с HONNE",
+            "url": "https://magazine.weverse.io/article/view/259?lang=en"
+          }
+        ],
+        "mediaIds": [
+          "rm-aaa-2018"
+        ],
+        "imageNote": "RM на Asia Artist Awards, 28 ноября 2018; портрет периода mono., не фотосессия альбома.",
+        "galleries": [
+          {
+            "label": "BIGHIT — официальная дискография RM (mono.)",
+            "url": "https://ibighit.com/ko/bts/discography/rm",
+            "mode": "link-only"
+          }
+        ]
+      },
+      {
+        "id": "rm-persona-2019",
+        "year": 2019,
+        "date": "2019-04-12",
+        "period": "Апрель — май 2019",
+        "title": "Persona: личные вопросы на больших стадионах",
+        "status": "occurred",
+        "category": "BTS",
+        "text": "12 апреля вышел MAP OF THE SOUL : PERSONA, открывающийся сольной работой RM Intro : Persona. Её тема — разница между тем, каким человек ощущает себя изнутри, и тем, каким его видят окружающие; сам Намджун позднее возвращался к этому вопросу в интервью. В мае BTS вышли на американские стадионы в рамках Love Yourself: Speak Yourself, включая MetLife Stadium 18 мая — тот момент, когда темы самоопределения звучали перед всё более масштабной аудиторией.",
+        "significance": "Одна из самых интересных черт RM — возможность открывать разговор о личной идентичности в рамках огромного мирового поп-проекта.",
+        "sources": [
+          {
+            "label": "BTS Japan — PERSONA и дата релиза",
+            "url": "https://bts-official.jp/discography/250ec649e84b"
+          },
+          {
+            "label": "Интервью RM о PERSONA",
+            "url": "https://magazine.weverse.io/article/view/438?artist=BTS&lang=en"
+          },
+          {
+            "label": "Открыто лицензированный статичный кадр концерта MetLife",
+            "url": "https://commons.wikimedia.org/wiki/File:BTS_performing_%22Not_Today%22_during_Speak_Yourself_tour_at_MetLife_Stadium,_18_May_2019_03.jpg"
+          }
+        ],
+        "mediaIds": [
+          "rm-dispatch-vegas-2019",
+          "group-mots-metlife-2019"
+        ],
+        "imageNote": "Фотосессия RM в Лас-Вегасе, май 2019; второй кадр — концерт MetLife 18 мая, не исполнение Intro: Persona.",
+        "galleries": [
+          {
+            "label": "BIGHIT — концепт-фото MAP OF THE SOUL : 7 (связанный цикл)",
+            "url": "https://bts.ibighit.com/eng/discography/detail/map_of_the_soul-7.html",
+            "mode": "link-only"
+          }
+        ]
+      },
+      {
+        "id": "rm-pandemic-2020",
+        "year": 2020,
+        "period": "Сентябрь — ноябрь 2020",
+        "title": "Когда остановился мир: новая роль музыки",
+        "status": "occurred",
+        "category": "BTS / BE",
+        "text": "Пандемия нарушила планы BTS: объявленный мировой тур пришлось отменить, а связь с поклонниками переместилась в онлайн. В сентябрьском обращении к молодёжи на мероприятии ООН Намджун откровенно рассказал, как переживал отмену гастролей и чувство одиночества; участники поддерживали друг друга и продолжали работать. 20 ноября вышел BE — альбом о жизни в условиях неопределённости, включавший Life Goes On и Dynamite.",
+        "significance": "RM не только говорил о надежде, но и открыто признавал, что сам сталкивался с растерянностью. Это сделало послание о поддержке особенно личным.",
+        "sources": [
+          {
+            "label": "UNICEF — обращение BTS в 2020 году",
+            "url": "https://www.unicef.org/lac/en/BTS-LoveMyself"
+          },
+          {
+            "label": "BIGHIT — альбом BE",
+            "url": "https://ibighit.com/legacy/bts/be-en.html"
+          }
+        ],
+        "mediaIds": [],
+        "imageNote": "Точное фото эпохи BE с подтверждённым правом копирования не найдено; официальная концепт-галерея доступна отдельно.",
+        "galleries": [
+          {
+            "label": "Weverse — BE Concept Photos",
+            "url": "https://weverse.io/bts/media/1-211638"
+          }
+        ]
+      },
+      {
+        "id": "rm-2021-reconnection",
+        "year": 2021,
+        "period": "2021 · сентябрь — декабрь",
+        "title": "После тишины: велосипед, ООН и возвращение к ARMY",
+        "status": "occurred",
+        "category": "Творчество и сцена",
+        "text": "В 2021 году Намджун рассказал, что велосипедные прогулки стали для него способом освободиться от давления ожиданий; этот личный опыт лежит в основе проекта Bicycle. 20 сентября он вместе с другими участниками представлял Южную Корею на мероприятии ООН SDG Moment в качестве специального посланника страны по вопросам будущих поколений и культуры. В конце ноября и начале декабря BTS вернулись к очным массовым концертам в Лос-Анджелесе после длительного перерыва, вызванного пандемией.",
+        "significance": "Сочетание камерной работы и международной общественной деятельности показывает, как при ограничениях пандемии RM сохранял связь с собой и с поклонниками.",
+        "sources": [
+          {
+            "label": "Интервью RM о велосипедных прогулках",
+            "url": "https://magazine.weverse.io/article/view/213?lang=en"
+          },
+          {
+            "label": "ООН — SDG Moment 2021",
+            "url": "https://www.un.org/sustainabledevelopment/sdg-moment-2021/"
+          },
+          {
+            "label": "Weverse Magazine — пресс-конференция концертов в LA",
+            "url": "https://magazine.weverse.io/article/view/272?artist=1&category=6&lang=en&query="
+          }
+        ],
+        "mediaIds": [
+          "group-la-2021"
+        ],
+        "imageNote": "Фотография очного концерта Permission to Dance on Stage в Лос-Анджелесе, 1 декабря 2021.",
+        "galleries": [
+          {
+            "label": "Weverse — Permission to Dance RM Focus Photo Sketch",
+            "url": "https://weverse.io/bts/media/2-56537",
+            "mode": "link-only"
+          },
+          {
+            "label": "Weverse — RM Focus, Permission to Dance",
+            "url": "https://weverse.io/bts/media/2-56537"
+          }
+        ]
+      },
+      {
+        "id": "rm-indigo-2022",
+        "year": 2022,
+        "date": "2022-12-02",
+        "period": "Май — декабрь 2022",
+        "title": "Indigo: первая официальная сольная глава",
+        "status": "occurred",
+        "category": "Сольное творчество",
+        "text": "31 мая RM вместе с BTS посетил Белый дом и участвовал в встрече, посвящённой противодействию дискриминации азиатского населения. Летом группа начала этап индивидуальных проектов, а 2 декабря Намджун выпустил свой первый официальный сольный альбом Indigo. Работая над оформлением, он обратился к корейской живописи: произведение Юн Хёнгына стало важным визуальным мотивом проекта. Музыкальное сотрудничество с артистами разных направлений помогло ему выразить личные размышления о взрослении и творческих поисках.",
+        "significance": "Indigo объединил интерес к искусству, опыт лидера BTS и независимое авторское высказывание в самостоятельный студийный релиз.",
+        "sources": [
+          {
+            "label": "Korea.net — визит BTS в Белый дом 31 мая",
+            "url": "https://www.korea.net/NewsFocus/Society/view?articleId=215727"
+          },
+          {
+            "label": "BIGHIT — анонс Indigo, точная дата",
+            "url": "https://weverse.io/bts/notice/9917"
+          },
+          {
+            "label": "Weverse Magazine — художественные связи Indigo",
+            "url": "https://magazine.weverse.io/article/view/600?lang=en"
+          },
+          {
+            "label": "Korea.net — начало индивидуальных проектов",
+            "url": "https://www.korea.net/NewsFocus/Culture/view?articleId=216310"
+          }
+        ],
+        "mediaIds": [
+          "group-white-house-2022",
+          "rm-awards-2022"
+        ],
+        "imageNote": "БТС в Овальном кабинете Белого дома, 31 мая 2022; второе фото — RM на The Fact Music Awards. Оба — события года, не запись Indigo.",
+        "galleries": [
+          {
+            "label": "Weverse — Indigo Photo",
+            "url": "https://weverse.io/bts/media/0-108976842",
+            "mode": "link-only"
+          },
+          {
+            "label": "Indigo Photo Sketch",
+            "url": "https://weverse.io/bts/media/0-109008786",
+            "mode": "link-only"
+          },
+          {
+            "label": "Indigo Live Performance Photo Sketch",
+            "url": "https://weverse.io/bts/media/2-110070651",
+            "mode": "link-only"
+          },
+          {
+            "label": "Weverse — Indigo фотосессия",
+            "url": "https://weverse.io/bts/media/0-108976842"
+          },
+          {
+            "label": "Weverse — Indigo Live Photo Sketch",
+            "url": "https://weverse.io/bts/media/2-110070651"
+          }
+        ]
+      },
+      {
+        "id": "rm-2023-new-artist-work",
+        "year": 2023,
+        "date": "2023-12-11",
+        "period": "2023 · 11 декабря",
+        "title": "Новый творческий круг и пауза для службы",
+        "status": "occurred",
+        "category": "Новый этап",
+        "text": "В 2023 году Намджун сотрудничал с другими артистами, в частности с Хван Союн (So!YoON!) над Smoke Sprite, приняв участие в создании композиции и исполнении. В последние месяцы перед службой продолжалась работа над следующим сольным альбомом. 11 декабря 2023 RM и V начали обязательную военную службу — группа готовилась к временному перерыву, а сольные записанные заранее проекты должны были поддерживать связь с поклонниками.",
+        "significance": "Этот переход отделяет активный период Indigo от экспериментов следующего сольного альбома и последующего возвращения BTS.",
+        "sources": [
+          {
+            "label": "W Korea — сотрудничество с So!YoON!",
+            "url": "https://www.wkorea.com/2023/03/16/rm-%ED%94%BC%EC%B2%98%EB%A7%81-%EA%B3%A1-%ED%99%A9%EC%86%8C%EC%9C%A4-smoke-sprite-%EC%9B%94%EB%93%9C%EC%99%80%EC%9D%B4%EB%93%9C-%EC%B0%A8%ED%8A%B8-1%EC%9C%84/"
+          },
+          {
+            "label": "BIGHIT — подтверждение начала службы в декабре",
+            "url": "https://weverse.io/bts/notice/17261"
+          },
+          {
+            "label": "W Korea — 11 декабря 2023",
+            "url": "https://www.wkorea.com/2023/12/11/rm%C2%B7%EB%B7%94-%EC%9E%85%EB%8C%80%ED%95%98%EB%8A%94-%EB%82%A0/"
+          }
+        ],
+        "mediaIds": [
+          "rm-love-your-w-2023"
+        ],
+        "imageNote": "Публичное мероприятие Love Your W в Сеуле в ноябре 2023, до ухода на службу. Это портрет артиста того периода, а не фото службы или студийной сессии.",
+        "galleries": []
+      },
+      {
+        "id": "rm-rpwp-2024",
+        "year": 2024,
+        "date": "2024-05-24",
+        "period": "24 мая — декабрь 2024",
+        "title": "Right Place, Wrong Person и документальная история",
+        "status": "occurred",
+        "category": "Сольное творчество",
+        "text": "24 мая вышел второй сольный альбом RM Right Place, Wrong Person — результат интенсивного совместного процесса, начатого ещё до службы. В 11 композициях Намджун раздвинул границы музыкального языка и обратился к ощущению неуместности, поиску своего места и человеческой противоречивости. Осенью фестиваль BIFF представил мировую премьеру документального фильма RM: Right People, Wrong Place режиссёра Ли Сокчуна (Lee Seokjun) о создании этого альбома; с 5 декабря начался международный кинопрокат. Названия фильма и альбома похожи, но обозначают разные произведения.",
+        "significance": "Намджун не только показал результат, но и позволил зрителям увидеть исследование идентичности в процессе работы над ним.",
+        "sources": [
+          {
+            "label": "BIGHIT — релиз Right Place, Wrong Person",
+            "url": "https://weverse.io/bts/notice/19131"
+          },
+          {
+            "label": "BIFF — архив мировой премьеры и описание фильма",
+            "url": "https://biff.kr/eng/html/archive/arc_history_view.asp?kind=history&m_idx=75976&pyear=2024"
+          },
+          {
+            "label": "BIGHIT — международный прокат с 5 декабря",
+            "url": "https://weverse.io/bts/notice/23303"
+          }
+        ],
+        "mediaIds": [],
+        "imageNote": "Открытая лицензия на концепт-фотографии альбома или кадры документального фильма не подтверждена; прямые ссылки на оригинальные официальные фотоподборки вместо копирования.",
+        "galleries": [
+          {
+            "label": "Right Place, Wrong Person — Concept Photo 1",
+            "url": "https://weverse.io/bts/media/2-140681218",
+            "mode": "link-only"
+          },
+          {
+            "label": "Concept Photo 2",
+            "url": "https://weverse.io/bts/media/1-140780665",
+            "mode": "link-only"
+          },
+          {
+            "label": "Photo Sketch",
+            "url": "https://weverse.io/bts/media/2-143367509",
+            "mode": "link-only"
+          },
+          {
+            "label": "Right People, Wrong Place — Official Photo",
+            "url": "https://weverse.io/bts/media/3-194594191",
+            "mode": "link-only"
+          }
+        ]
+      },
+      {
+        "id": "rm-return-2025",
+        "year": 2025,
+        "date": "2025-06-10",
+        "period": "10 июня и 29 октября 2025",
+        "title": "Возвращение и выступление на APEC CEO Summit",
+        "status": "occurred",
+        "category": "Возвращение",
+        "text": "10 июня RM и V завершили военную службу. Намджун служил в военном оркестре и встретился с поклонниками и журналистами после увольнения, сыграв на саксофоне. 29 октября он выступил в Кёнчжу с программной речью на APEC CEO Summit о культурном многообразии и поддержке творческих индустрий. Это был ещё один шаг на пути из периода индивидуальной службы к полноценному возвращению BTS.",
+        "significance": "Музыкальная и общественная роли сохранились: после паузы RM снова выступал как артист и участник международного культурного диалога.",
+        "sources": [
+          {
+            "label": "Korea.net — завершение службы 10 июня",
+            "url": "https://www.korea.net/NewsFocus/Culture/view?articleId=272922"
+          },
+          {
+            "label": "Yonhap — репортаж о возвращении RM и V",
+            "url": "https://en.yna.co.kr/view/AEN20250610000751315"
+          },
+          {
+            "label": "Korea.net — речь о культурных индустриях 29 октября",
+            "url": "https://www.korea.net/NewsFocus/policies/view?articleId=281325"
+          }
+        ],
+        "mediaIds": [
+          "rm-sax-2025"
+        ],
+        "imageNote": "RM играет на саксофоне 10 июня 2025, после окончания службы.",
+        "galleries": [
+          {
+            "label": "Korea.net — возвращение со службы и репортажные фотографии",
+            "url": "https://www.korea.net/NewsFocus/Culture/view?articleId=272922",
+            "mode": "link-only"
+          },
+          {
+            "label": "Korea.net — фотографии и речь на APEC",
+            "url": "https://www.korea.net/NewsFocus/policies/view?articleId=281325",
+            "mode": "link-only"
+          }
+        ]
+      },
+      {
+        "id": "rm-arirang-2026",
+        "year": 2026,
+        "date": "2026-03-20",
+        "period": "20–21 марта и лето 2026",
+        "title": "Снова семеро: ARIRANG",
+        "status": "occurred",
+        "category": "Возвращение BTS",
+        "text": "20 марта 2026 BTS выпустили пятый студийный альбом ARIRANG, а 21 марта вновь выступили полным составом на площади Кванхвамун в Сеуле. Намджун вернулся и как лидер команды, и как артист, за годы самостоятельной работы выработавший собственный творческий язык. Новый цикл продолжился мировым туром, включавшим, в частности, летние концерты в Европе: архив проекта содержит настоящий кадр завершения выступления в Париже 17 июля. Будущие даты тура необходимо отдельно проверять по текущему официальному расписанию. В июне Национальный музей Кореи объявил RM своим послом, продолжив отдельную линию его интереса к искусству.",
+        "significance": "Путь от первого участника Big Hit к полноформатной сольной карьере не оборвал общую историю: в 2026 году Намджун снова стал частью семерых BTS на одной сцене.",
+        "sources": [
+          {
+            "label": "BIGHIT — релиз ARIRANG",
+            "url": "https://weverse.io/bts/notice/33171"
+          },
+          {
+            "label": "Netflix Tudum — подтверждённый репортаж о возвращении 21 марта",
+            "url": "https://www.netflix.com/tudum/features/bts-comeback-live-arirang-recap-highlights"
+          },
+          {
+            "label": "BIGHIT — актуальное расписание тура (будущие даты не равны состоявшимся)",
+            "url": "https://ibighit.com/en/bts/tour/"
+          },
+          {
+            "label": "Korea.net — назначение RM послом Национального музея Кореи",
+            "url": "https://www.korea.net/NewsFocus/Culture/view?articleId=294498"
+          }
+        ],
+        "mediaIds": [
+          "group-mexico-palace-2026",
+          "group-fifa-final-2026"
+        ],
+        "imageNote": "Мехико, 6 мая: RM у микрофона вместе со всеми участниками. Второй кадр — финал FIFA 19 июля 2026; не концерт ARIRANG в Сеуле.",
+        "galleries": [
+          {
+            "label": "Netflix — официальный фоторепортаж концертного возвращения в Сеуле",
+            "url": "https://www.netflix.com/tudum/bts-the-comeback-live-arirang",
+            "mode": "link-only"
+          }
+        ]
+      }
+    ],
+    "galleryIds": [
+      "rm-incheon-2013",
+      "group-debut-2013",
+      "rm-photoshoot-2014",
+      "group-fanmeeting-2014",
+      "rm-allforceone-2015",
+      "group-hyyh-fansign-2015",
+      "rm-kcon-2016",
+      "group-gda-2017",
+      "rm-aaa-2018",
+      "rm-dispatch-vegas-2019",
+      "group-mots-metlife-2019",
+      "group-la-2021",
+      "group-white-house-2022",
+      "rm-awards-2022",
+      "rm-love-your-w-2023",
+      "rm-sax-2025",
+      "group-mexico-palace-2026",
+      "group-fifa-final-2026",
+      "rm-trb-2015"
+    ],
+    "richFacts": [
+      {
+        "id": "rm-rap-roots",
+        "title": "До стадионов — подростковый хип-хоп",
+        "paragraphs": [
+          "В подростковом возрасте Намджун открыл для себя корейский хип-хоп. В интервью TIME он вспоминал, что знакомство с творчеством Epik High стало важным толчком к собственному рэпу. Он начал сочинять и выступать ещё до того, как стал участником BTS.",
+          "В 2010 году Намджун оказался в Big Hit Entertainment, и поиск участников будущей группы постепенно привёл к составу BTS. Именно этим объясняется, почему уже в дебютный период его роль не ограничивалась лидерством: он участвовал в создании песен."
+        ],
+        "sources": [
+          {
+            "label": "TIME, беседа с RM",
+            "url": "https://time.com/4833807/rap-monster-bts-interview/"
+          },
+          {
+            "label": "TIME, интервью основателя Big Hit",
+            "url": "https://time.com/5681494/bts-bang-si-hyuk-interview/"
+          }
+        ],
+        "mediaIds": [
+          "rm-incheon-2013"
+        ],
+        "imageNote": "Ранняя сцена RM, 1 сентября 2013, после дебюта."
+      },
+      {
+        "id": "rm-name",
+        "title": "Почему Rap Monster превратился в RM",
+        "paragraphs": [
+          "Первый сценический псевдоним Намджуна был тесно связан с рэпом. В ноябре 2017 года он официально отказался от полного имени Rap Monster и оставил более короткое RM: музыка и творческие задачи уже не укладывались в прежнюю формулу.",
+          "В интервью Entertainment Tonight он объяснял, что RM может иметь разные значения, в том числе ассоциироваться с настоящим собой. Это не обязательная расшифровка имени, а возможность не ограничивать себя единственной ролью."
+        ],
+        "sources": [
+          {
+            "label": "Entertainment Tonight, интервью BTS",
+            "url": "https://www.etonline.com/bts-answers-fans-biggest-burning-questions-and-rm-reveals-why-he-changed-his-name-from-rap-monster"
+          },
+          {
+            "label": "Yonhap, сообщение о смене имени",
+            "url": "https://en.yna.co.kr/view/AEN20171114001700315"
+          }
+        ],
+        "mediaIds": [
+          "group-gda-2017"
+        ],
+        "imageNote": "BTS на Golden Disk Awards, 14 января 2017, до смены сценического имени."
+      },
+      {
+        "id": "rm-bike",
+        "title": "Велосипед как способ вернуться к себе",
+        "paragraphs": [
+          "В большом интервью Weverse Magazine 2021 года Намджун рассказывал о любимых поездках на велосипеде. Для него это возможность отойти от рабочих мыслей, побыть на свежем воздухе и иначе почувствовать время.",
+          "В том же году, во время ежегодного BTS FESTA, появился его сольный проект Bicycle. Связь между повседневным увлечением и творчеством помогает понять особую интонацию этой работы — личную, неторопливую и не ориентированную на масштаб стадиона."
+        ],
+        "sources": [
+          {
+            "label": "Weverse Magazine, интервью RM",
+            "url": "https://magazine.weverse.io/article/view/213?lang=en"
+          }
+        ],
+        "mediaIds": [],
+        "imageNote": "Не найдена надёжно лицензированная фотография именно велопрогулки."
+      },
+      {
+        "id": "rm-art",
+        "title": "Музеи стали его личной школой",
+        "paragraphs": [
+          "Во время поездок с BTS Намджун начал посещать музеи. Со временем он стал внимательнее смотреть на корейское искусство и сформировал коллекцию, где рядом оказываются живопись, графика и скульптура разных эпох.",
+          "Особое место в его интересах занимает художник Юн Хёнгын (Yun Hyong-keun). В 2026 году привязанность к его работам получила особенное воплощение: музей SFMOMA выделил отдельную галерею из шестнадцати произведений художника в выставке, которую RM курировал вместе с сотрудниками музея."
+        ],
+        "sources": [
+          {
+            "label": "Weverse Magazine, RM и искусство",
+            "url": "https://magazine.weverse.io/article/view/120?artist=BTS&lang=en"
+          },
+          {
+            "label": "SFMOMA, рассказ кураторов о выставке",
+            "url": "https://www.sfmoma.org/read/rm-x-sfmoma-a-private-collection-of-korean-art-revealed/"
+          }
+        ],
+        "mediaIds": [],
+        "galleries": [
+          {
+            "label": "Снимки и произведения на выставке — SFMOMA",
+            "url": "https://www.sfmoma.org/exhibition/rm-x-sfmoma/",
+            "mode": "link-only"
+          }
+        ],
+        "imageNote": "Музейные иллюстрации открываются на сайте музея, локально без разрешения не воспроизводятся."
+      },
+      {
+        "id": "rm-indigo",
+        "title": "Indigo: синий цвет, созданный светом",
+        "paragraphs": [
+          "У визуального оформления Indigo, первого сольного студийного альбома RM, есть необычная история. Дизайнеры применили цианотипию — фотографический способ получения синего изображения с помощью света и светочувствительных соединений железа. Вместо исключительно цифровой графики появился отпечаток с фактурой и несовершенствами ручной работы.",
+          "Название, рукописный логотип и синяя палитра стали частью общей идеи альбома. Это оформление помогает воспринимать проект как осмысленную художественную работу о жизненном этапе, а не только как набор песен."
+        ],
+        "sources": [
+          {
+            "label": "Weverse Magazine, интервью создателей дизайна Indigo",
+            "url": "https://magazine.weverse.io/article/view/639?artist=BTS&lang=en"
+          }
+        ],
+        "mediaIds": [
+          "rm-awards-2022"
+        ],
+        "galleries": [
+          {
+            "label": "Indigo: официальный фотоальбом концепции",
+            "url": "https://weverse.io/bts/media/0-108976842",
+            "mode": "link-only"
+          },
+          {
+            "label": "Indigo: фотографии со съёмок",
+            "url": "https://weverse.io/bts/media/0-109008786",
+            "mode": "link-only"
+          }
+        ],
+        "imageNote": "RM на The Fact Music Awards, 2022. Это портрет артиста той эпохи, не обложка Indigo."
+      },
+      {
+        "id": "rm-collabs",
+        "title": "Сотрудничество через границы и жанры",
+        "paragraphs": [
+          "В сольных работах RM общается с артистами разных стран. Например, английский дуэт HONNE познакомился с его работами задолго до участия в композиции seoul, вошедшей в проект mono. 2018 года.",
+          "Для Намджуна подобные встречи — возможность по-другому раскрывать настроение и подбирать партнёров по творческому замыслу. Его совместные работы с американским рэпером Wale в 2017 году и HONNE в 2018-м показывают, насколько разным может быть этот подход."
+        ],
+        "sources": [
+          {
+            "label": "Weverse Magazine, BTS и музыкальные коллаборации",
+            "url": "https://magazine.weverse.io/article/view/259?lang=en"
+          },
+          {
+            "label": "TIME, международные сотрудничества и интервью RM",
+            "url": "https://time.com/4833807/rap-monster-bts-interview/"
+          }
+        ],
+        "mediaIds": [
+          "rm-allforceone-2015"
+        ],
+        "imageNote": "Сольное выступление RM в 2015 году; фото иллюстрирует ранний самостоятельный музыкальный путь, а не перечисленные совместные записи."
+      },
+      {
+        "id": "rm-documentary",
+        "title": "Восемь месяцев камер и работы над собой",
+        "paragraphs": [
+          "Фильм RM: Right People, Wrong Place не следует путать с названием альбома Right Place, Wrong Person. Документалист Ли Сокчун снимал работу RM и его команды с 8 февраля по 10 ноября 2023 года, перед началом военной службы. В 2024 году фильм вошёл в программу Пусанского международного кинофестиваля.",
+          "Это редкая возможность узнать, кем артист становится вне образа лидера BTS. Кинофестиваль описывает фильм как наблюдение за процессом создания альбома, взаимодействием с командой и поиском собственного места в жизни."
+        ],
+        "sources": [
+          {
+            "label": "BIFF, карточка в официальном архиве фестиваля",
+            "url": "https://biff.kr/eng/html/archive/arc_history_view.asp?kind=history&m_idx=75976&pyear=2024"
+          },
+          {
+            "label": "Weverse, сообщение об официальном релизе фильма",
+            "url": "https://weverse.io/bts/notice/23303"
+          }
+        ],
+        "mediaIds": [],
+        "galleries": [
+          {
+            "label": "Фотографии фильма — официальный альбом",
+            "url": "https://weverse.io/bts/media/3-194594191",
+            "mode": "link-only"
+          },
+          {
+            "label": "Съёмки RPWP — официальный фотоальбом",
+            "url": "https://weverse.io/bts/media/2-143367509",
+            "mode": "link-only"
+          }
+        ],
+        "imageNote": "Галереи на официальной платформе, без скачивания."
+      },
+      {
+        "id": "rm-sax",
+        "title": "Саксофон в день возвращения",
+        "paragraphs": [
+          "10 июня 2025 года RM и V завершили обязательную военную службу. Намджун служил в военном оркестре, поэтому появление с саксофоном в день возвращения оказалось связано с его реальной работой во время службы.",
+          "Этот неожиданный для привычного образа рэпера момент стал отдельной деталью публичной встречи. Здесь нет необходимости строить домыслы о его частной жизни: сам эпизод и обстоятельства службы подтверждают официальные сообщения."
+        ],
+        "sources": [
+          {
+            "label": "Korea.net, завершение службы RM и V",
+            "url": "https://www.korea.net/NewsFocus/Culture/view?articleId=272922"
+          },
+          {
+            "label": "Yonhap, сообщение о возвращении",
+            "url": "https://en.yna.co.kr/view/AEN20250610000751315"
+          }
+        ],
+        "mediaIds": [
+          "rm-sax-2025"
+        ],
+        "imageNote": "RM играет на саксофоне 10 июня 2025, после окончания службы."
+      },
+      {
+        "id": "rm-exhibition",
+        "title": "От посещения музеев к собственной музейной выставке",
+        "paragraphs": [
+          "3 октября 2026 года в SFMOMA открылась RM x SFMOMA: Between You and Me. Намджун выступил куратором вместе с América Castillo и Hyoeun Kim. На выставке работы из его личной коллекции соседствуют с произведениями из музейного собрания.",
+          "Экспозиция связывает корейское современное искусство с международным контекстом, вместо того чтобы рассматривать их отдельно. Она проходит до 7 февраля 2027 года; по состоянию на 24 декабря 2026 года музей включает её в список действующих выставок. Это важная веха самостоятельной культурной деятельности RM, уже за пределами музыкальной индустрии."
+        ],
+        "sources": [
+          {
+            "label": "SFMOMA, официальный сайт действующей выставки",
+            "url": "https://www.sfmoma.org/exhibition/rm-x-sfmoma/"
+          },
+          {
+            "label": "SFMOMA, рассказ кураторов",
+            "url": "https://www.sfmoma.org/read/rm-x-sfmoma-a-private-collection-of-korean-art-revealed/"
+          }
+        ],
+        "mediaIds": [],
+        "galleries": [
+          {
+            "label": "Выставка и фотографии экспозиции",
+            "url": "https://www.sfmoma.org/exhibition/rm-x-sfmoma/",
+            "mode": "link-only"
+          }
+        ],
+        "imageNote": "Фотографии экспозиции — на официальной странице музея. Не воспроизводим работы художников без лицензии."
+      }
     ]
   },
   {

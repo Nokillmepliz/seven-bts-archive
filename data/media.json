@@ -1462,5 +1462,32 @@
     "sourceCredit": "Own work",
     "thumbWidth": 1000,
     "thumbHeight": 651
+  },
+  {
+    "id": "busan-cinema-center-2013",
+    "title": "Busan Cinema Center ночью (2013) — площадка кинофестиваля, где прошла премьера фильма RM в 2024",
+    "member": null,
+    "category": "Места и искусство",
+    "year": 2013,
+    "author": "Raja Syazwina RS",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Busan_Cinema_Center_and_Centum_City_Skyline_at_Night.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Busan_Cinema_Center_and_Centum_City_Skyline_at_Night.jpg",
+    "width": 4928,
+    "height": 3264,
+    "src": "assets/photos/busan-cinema-center-2013.webp",
+    "thumb": "assets/photos/busan-cinema-center-2013-thumb.webp",
+    "alt": "Ночная панорама киноцентра Busan Cinema Center и города",
+    "originalTitle": "Busan Cinema Center and Centum City Skyline at Night.jpg",
+    "changes": "Преобразование в WebP; уменьшение до 4096 px и миниатюры, без увеличения разрешения.",
+    "assetWidth": 4096,
+    "assetHeight": 2713,
+    "assetStatus": "local",
+    "originalWidth": 4928,
+    "originalHeight": 3264,
+    "sourceCredit": "Flickr, Architecture that Burns!",
+    "thumbWidth": 1000,
+    "thumbHeight": 662
   }
 ]

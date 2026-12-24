@@ -396,3 +396,5 @@ body{background:radial-gradient(ellipse at 86% 0%,#26314b 0,transparent 30%),rad
 .solo-release .release-photo-credit .text-link{color:inherit;font-size:inherit}
 .solo-release .release-cover:not(:has(.release-cover-photo)){grid-template-rows:1fr;background:linear-gradient(145deg,var(--solo-dark),#171723)}
 .solo-release .release-cover:not(:has(.release-cover-photo)) .release-cover-label strong{font-size:clamp(28px,3vw,60px)}
+/* Cinematic night panorama for the RPWP documentary-era release. */
+.solo-release.rpwp .release-overlay{background:linear-gradient(90deg,#0b171bbb,#15201dc4 45%,#1d29264d 100%),linear-gradient(0deg,#101916bd,transparent 58%)}

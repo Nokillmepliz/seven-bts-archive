@@ -291,3 +291,25 @@
 - **Дополнительные кандидаты для последующего расширения (не скачаны новым исследованием):** [Jung Kook HYYH Epilogue Manila 30.07.2016](https://commons.wikimedia.org/wiki/File:Jeon_Jung-kook_during_The_Most_Beautiful_Moment_in_Life_On_Stage_Epilogue_in_Manila,_30_July_2016_03.jpg) 2294×2456 Heavenly Moment97 CC BY4.0; [RM и V HYYH Macau 18.06.2016](https://commons.wikimedia.org/wiki/File:Rap_Monster_and_V_at_The_Mood_For_Love_On_Stage_Epilogue_in_Macau,_in_June_2016.jpg) 1000×666 Taehyung’s Moment CC BY4.0; [Red Bullet Taipei 08.03.2015](https://commons.wikimedia.org/wiki/File:BTS_during_The_Red_Bullet_concert_in_Taipei,_8_March_2015_01.jpg) 4933×2779 Heavenly Moment97 CC BY4.0, только четыре участника, не HYYH.
 
 Повторный поиск выполнен по нескольким типам первоисточников, включая официальные архивы и Commons; точные нерешённые пункты остаются открыты. После устранения дублей каталог содержит 52 фото, пилотная галерея RM — 22.
+
+## Обложки внешних фотоальбомов ARIRANG — 25.12.2026
+
+Проверены все 13 карточек `photoCollections`. Точные обложки с подтверждённым правом повторного отображения не нашлись. Оформление карточек — авторские стопки альбомов с уникальной типографической этикеткой, не фотография из источника. Никаких случайных портретов или скрытых копий снимков.
+
+| Подборка | Результат проверки |
+|---|---|
+| ARIRANG Photo Sketch (Weverse) | Публичный JS-shell без индивидуального `og:image`; точную обложку не подтвердили. |
+| SWIM Photo Sketch (Weverse) | Аналогично; не извлекать скрытые/авторизованные данные. |
+| FESTA (Weverse) | Аналогично. |
+| Merry Go Round (Weverse) | Аналогично. |
+| NORMAL (Weverse) | Аналогично. |
+| Лондон Preview Cuts (Weverse) | Аналогично. |
+| Нью-Джерси Preview Cuts (Weverse) | Аналогично. |
+| ARIRANG — отчёт о мировом туре (Weverse Magazine) | OG — общий логотип журнала, не фото статьи. |
+| Все семеро — интервью о возвращении (Weverse Magazine) | OG — тот же общий логотип. |
+| Сингапур (CNA) | [Точное OG 1200×676](https://dam.mediacorp.sg/image/upload/s--45TMs5wM--/c_crop,h_1125,w_2000,x_0,y_160/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/23/bts-singapore-arirang-final-show.jpeg?itok=kbOD9re_); [условия Mediacorp](https://www.mediacorp.sg/terms-conditions) ограничивают отображение/копирование. |
+| Spotify backstage (GQ) | [Точное OG (URL ограничен 1280 по ширине)](https://media.gq.com/photos/69c41ac0bf4a099c1136c15a/16:9/w_1280,c_limit/GROUP.jpg); [Condé Nast User Agreement](https://www.condenast.com/user-agreement) не даёт разрешения на повторную публикацию. |
+| Сеул, концерт возвращения (The Korea Times) | [Точное OG 1920×1280 по метаданным](https://newsimg.koreatimes.co.kr/2026/03/21/7c329085-0b75-4e37-af90-be2a1eea98a4.jpg); [copyright policy](https://www.koreatimes.co.kr/copyright?lang=en) требует разрешения. |
+| iHeartRadio Music Festival | [Точное OG, размер не подтверждён](https://i.iheart.com/v3/re/new_assets/6aae20aaaf99b4ab00bb5152); [условия iHeart](https://www.iheart.com/content/terms-of-use/) ограничивают отображение/копирование. |
+
+Оставить 13 ссылок на оригинальные публикации, не загружать обложки. Если позже появляется подтверждённое разрешение/официальный легальный механизм карточки, заполнить `previewUrl` и `previewCredit` в соответствующей записи; при ошибке загрузки остаётся фирменная типографическая обложка.

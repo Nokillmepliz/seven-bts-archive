@@ -28,6 +28,106 @@
     "colors": [
       "#401c3f",
       "#bd434c"
+    ],
+    "videos": [
+      {
+        "title": "SWIM",
+        "type": "Клип",
+        "label": "Official MV",
+        "url": "https://www.youtube.com/watch?v=b4iVv91Z6lY",
+        "platform": "YouTube"
+      },
+      {
+        "title": "Hooligan",
+        "type": "Клип",
+        "label": "Official MV",
+        "url": "https://www.youtube.com/watch?v=diBO0gMuTXo",
+        "platform": "YouTube"
+      },
+      {
+        "title": "2.0",
+        "type": "Клип",
+        "label": "Official MV",
+        "url": "https://www.youtube.com/watch?v=_gyultVTesk",
+        "platform": "YouTube"
+      },
+      {
+        "title": "NORMAL",
+        "type": "Клип",
+        "label": "Official MV",
+        "url": "https://www.youtube.com/watch?v=GEk4jHwfFTA",
+        "platform": "YouTube"
+      },
+      {
+        "title": "Merry Go Round",
+        "type": "Клип",
+        "label": "Official MV",
+        "url": "https://www.youtube.com/watch?v=eJXL4-4m5nY",
+        "platform": "YouTube"
+      },
+      {
+        "title": "SWIM",
+        "type": "Выступление",
+        "label": "Official Performance Video",
+        "url": "https://www.youtube.com/watch?v=h-Y97xErGL8",
+        "platform": "YouTube"
+      },
+      {
+        "title": "Hooligan",
+        "type": "Выступление",
+        "label": "Official Performance Video",
+        "url": "https://www.youtube.com/watch?v=Zv6JKobJyFY",
+        "platform": "YouTube"
+      },
+      {
+        "title": "SWIM",
+        "type": "Выступление",
+        "label": "Live Clip I · Sunhyewon ver.",
+        "url": "https://weverse.io/bts/media/4-224859644",
+        "platform": "Weverse"
+      },
+      {
+        "title": "SWIM",
+        "type": "Выступление",
+        "label": "Live Clip II · Swimming Pool ver.",
+        "url": "https://weverse.io/bts/media/2-172239026",
+        "platform": "Weverse"
+      },
+      {
+        "title": "SWIM",
+        "type": "Тизер",
+        "label": "Official Teaser 1",
+        "url": "https://weverse.io/bts/media/0-171447313",
+        "platform": "Weverse"
+      },
+      {
+        "title": "SWIM",
+        "type": "Тизер",
+        "label": "Official Teaser 2",
+        "url": "https://www.youtube.com/watch?v=fQbEuS9GO3E",
+        "platform": "YouTube"
+      },
+      {
+        "title": "2.0",
+        "type": "Тизер",
+        "label": "Official Teaser",
+        "url": "https://weverse.io/bts/media/4-225143510",
+        "platform": "Weverse"
+      },
+      {
+        "title": "NORMAL",
+        "type": "Тизер",
+        "label": "Official Teaser",
+        "url": "https://weverse.io/bts/media/4-235841692",
+        "platform": "Weverse"
+      },
+      {
+        "title": "What Is Your Love Song?",
+        "type": "Тизер",
+        "label": "ARIRANG Animation Trailer",
+        "url": "https://www.youtube.com/watch?v=Exukk6JO9i0",
+        "platform": "YouTube"
+      }
     ]
   },
   {

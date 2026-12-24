@@ -38,3 +38,236 @@
 
 ## Границы этапа
 Другие участники и альбомы пока не перерабатывались: RM и ARIRANG — пилотные шаблоны, ожидающие согласования владельцем проекта. Не смешивать этот список с будущим массовым расширением.
+
+## Полный обход оставшихся разделов — 25.12.2026
+
+Проверены шаблоны страниц и исходные данные всех разделов: 7 участников, 50 релизов, 15 исторических событий, 14 архивных туров, 97 дат афиши, 49 фото, 21 медиассылка, 10 новостей, 10 эпох. Ниже перечислены места, где нет иллюстраций или подробной страницы; **«не проработано» не означает «искали и не нашли»**. До согласования пилотов не изменять остальные карточки. Списки ниже — карта будущей работы, не запрос немедленно заполнить всё.
+
+### Участники (кроме RM): 6 старых карточек
+
+Один портрет и небольшая отдельная галерея у каждого уже есть. Ключевые моменты и живые факты пока только текстовые, потому что старый шаблон не поддерживает фото внутри события. По каждому пункту понадобится проверка источников и отдельная фотография, если она существует и доступна для использования. В таблице — точные названия карточек из данных, даже если существует фото того же года; наличие подходящей иллюстрации именно события отдельно не проверялось.
+
+#### Jin — `#member/jin` (4 фото в отдельной галерее; годы 2014, 2015, 2026)
+
+- [ ] 2013 — Начало пути: расширить историю, проверить точный кадр.
+- [ ] 2022 — The Astronaut: расширить историю, проверить точный кадр.
+- [ ] 2024 — Happy: расширить историю, проверить точный кадр.
+- [ ] 2025 — Echo и мировой тур: расширить историю, проверить точный кадр.
+- [ ] Ближе к Jin: Тунец, которого всё-таки поймали — иллюстрация и расширение факта; [источник](https://magazine.weverse.io/article/view/355?artist=BTS&lang=en).
+- [ ] Ближе к Jin: Космический друг Wootteo — иллюстрация и расширение факта; [источник](https://magazine.weverse.io/article/view/571?artist=BTS&lang=en).
+- [ ] Ближе к Jin: Игрок и кулинар — иллюстрация и расширение факта; [источник](https://magazine.weverse.io/article/view/508?lang=en).
+- [ ] Дополнить галерею по отсутствующим эпохам и турам, сравнить уже имеющиеся фото по резкости. [Источники профиля](https://ibighit.com/en/bts/discography/jin).
+
+#### SUGA — `#member/suga` (3 фото в отдельной галерее; годы 2014, 2023)
+
+- [ ] 2010 — Из Тэгу в Сеул: расширить историю, проверить точный кадр.
+- [ ] 2013 — Дебют BTS: расширить историю, проверить точный кадр.
+- [ ] 2016 — Agust D: расширить историю, проверить точный кадр.
+- [ ] 2020 — D-2: расширить историю, проверить точный кадр.
+- [ ] 2022 — Продюсерское сотрудничество: расширить историю, проверить точный кадр.
+- [ ] 2023 — D-DAY и мировой тур: расширить историю, проверить точный кадр.
+- [ ] Ближе к SUGA: Прослушивание не по шаблону — иллюстрация и расширение факта; [источник](https://magazine.weverse.io/article/view/275?artist=BTS&lang=en).
+- [ ] Ближе к SUGA: Гитара как новое пространство — иллюстрация и расширение факта; [источник](https://magazine.weverse.io/article/view/96?artist=BTS&lang=en).
+- [ ] Ближе к SUGA: Ведущий SUCHWITA — иллюстрация и расширение факта; [источник](https://magazine.weverse.io/article/view/828?lang=en).
+- [ ] Ближе к SUGA: Визит IU с условием — иллюстрация и расширение факта; [источник](https://magazine.weverse.io/article/view/990?artist=BTS&lang=en).
+- [ ] Дополнить галерею по отсутствующим эпохам и турам, сравнить уже имеющиеся фото по резкости. [Источники профиля](https://ibighit.com/en/bts/discography/suga).
+
+#### j-hope — `#member/jhope` (3 фото в отдельной галерее; годы 2017, 2022, 2025)
+
+- [ ] 2013 — В составе BTS: расширить историю, проверить точный кадр.
+- [ ] 2018 — Hope World: расширить историю, проверить точный кадр.
+- [ ] 2022 — Jack In The Box: расширить историю, проверить точный кадр.
+- [ ] 2024 — HOPE ON THE STREET: расширить историю, проверить точный кадр.
+- [ ] 2025 — HOPE ON THE STAGE: расширить историю, проверить точный кадр.
+- [ ] Ближе к j-hope: Танцевальные техники из юности — иллюстрация и расширение факта; [источник](https://magazine.weverse.io/article/view/675?lang=en).
+- [ ] Ближе к j-hope: Три языка в одной коллаборации — иллюстрация и расширение факта; [источник](https://magazine.weverse.io/article/view/259?artist=BTS&lang=en).
+- [ ] Ближе к j-hope: Возвращение к своему наставнику — иллюстрация и расширение факта; [источник](https://bts.ibighit.com/eng/discography/j-hope/detail/hope-on-the-street/index.html).
+- [ ] Дополнить галерею по отсутствующим эпохам и турам, сравнить уже имеющиеся фото по резкости. [Источники профиля](https://ibighit.com/en/bts/discography/j-hope).
+
+#### Jimin — `#member/jimin` (4 фото в отдельной галерее; годы 2016, 2017, 2019)
+
+- [ ] 2013 — Дебют BTS: расширить историю, проверить точный кадр.
+- [ ] 2023 — FACE: расширить историю, проверить точный кадр.
+- [ ] 2024 — MUSE: расширить историю, проверить точный кадр.
+- [ ] Ближе к Jimin: Куртка из эпохи стажёров — иллюстрация и расширение факта; [источник](https://magazine.weverse.io/article/view/215?lang=en).
+- [ ] Ближе к Jimin: Мелодия возникла в студии — иллюстрация и расширение факта; [источник](https://magazine.weverse.io/article/view/1170?lang=en).
+- [ ] Ближе к Jimin: Два разных альбомных настроения — иллюстрация и расширение факта; [источник](https://magazine.weverse.io/article/view/1170?artist=BTS&lang=en).
+- [ ] Дополнить галерею по отсутствующим эпохам и турам, сравнить уже имеющиеся фото по резкости. [Источники профиля](https://ibighit.com/en/bts/discography/jimin).
+
+#### V — `#member/v` (5 фото в отдельной галерее; годы 2014, 2017, 2019, 2025)
+
+- [ ] 2013 — Дебют BTS: расширить историю, проверить точный кадр.
+- [ ] 2016 — Hwarang: расширить историю, проверить точный кадр.
+- [ ] 2023 — Layover: расширить историю, проверить точный кадр.
+- [ ] 2024 — FRI(END)S: расширить историю, проверить точный кадр.
+- [ ] Ближе к V: Vante — ещё одно творческое имя — иллюстрация и расширение факта; [источник](https://magazine.weverse.io/article/view/867?lang=en).
+- [ ] Ближе к V: Фотографии без фильтров — иллюстрация и расширение факта; [источник](https://magazine.weverse.io/article/view/436?lang=en).
+- [ ] Ближе к V: Уроки трубы — иллюстрация и расширение факта; [источник](https://magazine.weverse.io/article/view/867?artist=&lang=en).
+- [ ] Ближе к V: Кино влияет на выступления — иллюстрация и расширение факта; [источник](https://magazine.weverse.io/article/view/212?artist=BTS&lang=en).
+- [ ] Дополнить галерею по отсутствующим эпохам и турам, сравнить уже имеющиеся фото по резкости. [Источники профиля](https://ibighit.com/en/bts/discography/v).
+
+#### Jung Kook — `#member/jungkook` (4 фото в отдельной галерее; годы 2015, 2019, 2026)
+
+- [ ] 2013 — Дебют BTS: расширить историю, проверить точный кадр.
+- [ ] 2022 — Чемпионат мира FIFA: расширить историю, проверить точный кадр.
+- [ ] 2023 — Seven: расширить историю, проверить точный кадр.
+- [ ] 2023 — GOLDEN: расширить историю, проверить точный кадр.
+- [ ] Ближе к Jung Kook: От артиста к режиссёру — иллюстрация и расширение факта; [источник](https://magazine.weverse.io/article/view/61?artist=BTS&lang=en).
+- [ ] Ближе к Jung Kook: Golden Closet Film — иллюстрация и расширение факта; [источник](https://magazine.weverse.io/article/view/61?artist=BTS&lang=ko).
+- [ ] Ближе к Jung Kook: Рисование по урокам — иллюстрация и расширение факта; [источник](https://magazine.weverse.io/article/view/209?lang=en).
+- [ ] Дополнить галерею по отсутствующим эпохам и турам, сравнить уже имеющиеся фото по резкости. [Источники профиля](https://ibighit.com/en/bts/discography/jung-kook).
+
+### Дискография: 49 релизов без отдельной развёрнутой страницы
+
+Все 50 карточек в каталоге используют авторскую типографику вместо официальных обложек. ARIRANG уже развёрнут в отдельную страницу; остальные 49 открывают исходное небольшое окно с треками и источником, без привязанной видеотеки и фотогалереи. Причина — этап пилота, а не утверждение, что материалов нет. Для каждой строки: проверить официальную обложку/право использования, соответствующие фотографии, официальные ссылки и статичные превью, затем оформить страницу по одобренному образцу. 
+
+| ID | Релиз | Исполнитель / год | Исходная страница |
+|---|---|---|---|
+| `permission-to-dance-live` | PERMISSION TO DANCE ON STAGE – LIVE | BTS / 2025 | [Источник](https://ibighit.com/legacy/bts/permission-to-dance-en.html) |
+| `jhope-killin-it-girl` | Killin’ It Girl | j-hope / 2025 | [Источник](https://ibighit.com/legacy/j-hope/killin-it-girl-en.html) |
+| `jin-echo` | Echo | Jin / 2025 | [Источник](https://ibighit.com/legacy/jin/echo-en.html) |
+| `jin-happy` | Happy | Jin / 2024 | [Источник](https://ibighit.com/legacy/jin/happy-en.html) |
+| `jimin-muse` | MUSE | Jimin / 2024 | [Источник](https://ibighit.com/legacy/jimin/muse-en.html) |
+| `jk-never-let-go` | Never Let Go | Jung Kook / 2024 | [Источник](https://weverse.io/bts/notice/19878) |
+| `rm-right-place` | Right Place, Wrong Person | RM / 2024 | [Источник](https://weverse.io/bts/notice/19131) |
+| `jhope-hope-on-the-street` | HOPE ON THE STREET VOL.1 | j-hope / 2024 | [Источник](https://bts.ibighit.com/eng/discography/j-hope/detail/hope-on-the-street/index.html) |
+| `v-friends` | FRI(END)S | V / 2024 | [Источник](https://ibighit.com/legacy/v/friends-en.html) |
+| `jk-golden` | GOLDEN | Jung Kook / 2023 | [Источник](https://weverse.io/bts/notice/15485) |
+| `v-layover` | Layover | V / 2023 | [Источник](https://weverse.io/bts/notice/14760) |
+| `jk-seven` | Seven | Jung Kook / 2023 | [Источник](https://weverse.io/bts/notice/14227) |
+| `take-two` | Take Two | BTS / 2023 | [Источник](https://ibighit.com/en/bts/discography/detail/take-two) |
+| `suga-d-day` | D-DAY | SUGA / 2023 | [Источник](https://ibighit.com/legacy/suga/d-day-en.html) |
+| `jimin-face` | FACE | Jimin / 2023 | [Источник](https://ibighit.com/legacy/jimin/face-en.html) |
+| `rm-indigo` | Indigo | RM / 2022 | [Источник](https://weverse.io/bts/notice/9917) |
+| `jin-astronaut` | The Astronaut | Jin / 2022 | [Источник](https://ibighit.com/legacy/jin/astronaut-en.html) |
+| `jhope-jack-in-the-box` | Jack In The Box | j-hope / 2022 | [Источник](https://weverse.io/bts/notice/89) |
+| `proof` | Proof | BTS / 2022 | [Источник](https://ibighit.com/legacy/bts/proof-en.html) |
+| `my-universe` | My Universe (Coldplay × BTS) | BTS / 2021 | [Источник](https://www.coldplay.com/my-universe-single-with-bts-on-september-24th/) |
+| `butter` | Butter | BTS / 2021 | [Источник](https://ibighit.com/legacy/bts/butter-2-en.html) |
+| `bts-the-best` | BTS, THE BEST | BTS / 2021 | [Источник](https://bts-official.jp/discography/74e3e27801dd) |
+| `be` | BE | BTS / 2020 | [Источник](https://ibighit.com/legacy/bts/be-en.html) |
+| `dynamite` | Dynamite | BTS / 2020 | [Источник](https://ibighit.com/legacy/bts/dynamite-en.html) |
+| `map-of-the-soul-7-the-journey` | MAP OF THE SOUL : 7 ~ THE JOURNEY ~ | BTS / 2020 | [Источник](https://bts-official.jp/discography/e4e2fa2e8bae?categoryId=60&page=2) |
+| `suga-d2` | D-2 | SUGA / 2020 | [Источник](https://ibighit.com/ko/bts/discography/suga) |
+| `map-of-the-soul-7` | MAP OF THE SOUL : 7 | BTS / 2020 | [Источник](https://ibighit.com/en/bts/discography/detail/map_of_the_soul-7) |
+| `lights-boy-with-luv` | Lights / Boy With Luv | BTS / 2019 | [Источник](https://bts-official.jp/discography/11161c7a9add?categoryId=61) |
+| `persona` | MAP OF THE SOUL : PERSONA | BTS / 2019 | [Источник](https://bts-official.jp/discography/250ec649e84b) |
+| `love-yourself-answer` | LOVE YOURSELF 結 ‘ANSWER’ | BTS / 2018 | [Источник](https://bts-official.jp/discography/0a6d85385580) |
+| `love-yourself-tear` | LOVE YOURSELF 轉 ‘TEAR’ | BTS / 2018 | [Источник](https://ibighit.com/en/bts/discography/detail/love_yourself-tear) |
+| `face-yourself` | FACE YOURSELF | BTS / 2018 | [Источник](https://bts-official.jp/discography/034cfbb0e389?categoryId=60&page=3) |
+| `jhope-hope-world` | Hope World | j-hope / 2018 | [Источник](https://ibighit.com/ja/bts/discography/j-hope/detail/hope-world) |
+| `mic-drop-dna-crystal-snow` | MIC Drop / DNA / Crystal Snow | BTS / 2017 | [Источник](https://bts-official.jp/discography/150a7933220d?categoryId=61&page=2) |
+| `love-yourself-her` | LOVE YOURSELF 承 ‘HER’ | BTS / 2017 | [Источник](https://bts-official.jp/discography/87667cade734) |
+| `you-never-walk-alone` | YOU NEVER WALK ALONE | BTS / 2017 | [Источник](https://bts-official.jp/discography/37eaa03c5620) |
+| `wings` | WINGS | BTS / 2016 | [Источник](https://bts-official.jp/discography/612faa0485ed) |
+| `youth` | YOUTH | BTS / 2016 | [Источник](https://bts-official.jp/discography/32a1468ac216?categoryId=60&page=3) |
+| `suga-agust-d` | Agust D | SUGA / 2016 | [Источник](https://ibighit.com/ko/bts/discography/suga) |
+| `young-forever` | The Most Beautiful Moment in Life : Young Forever | BTS / 2016 | [Источник](https://ibighit.com/legacy/bts/hwayangyeonhwa-young_forever-en.html) |
+| `hyyh-pt2` | The Most Beautiful Moment in Life Pt.2 | BTS / 2015 | [Источник](https://bts-official.jp/discography/99339ca3a29e) |
+| `for-you-jp` | FOR YOU | BTS / 2015 | [Источник](https://bts-official.jp/discography/aba66f3f3b4f?categoryId=61&page=4) |
+| `hyyh-pt1` | The Most Beautiful Moment in Life Pt.1 | BTS / 2015 | [Источник](https://bts.ibighit.com/eng/discography/detail/hwayangyeonhwa-pt1.html) |
+| `wake-up` | WAKE UP | BTS / 2014 | [Источник](https://bts-official.jp/discography/dbcbc09ffceb) |
+| `dark-and-wild` | DARK & WILD | BTS / 2014 | [Источник](https://bts-official.jp/discography/2e21a3f26376) |
+| `no-more-dream-jp` | NO MORE DREAM – Japanese Ver. | BTS / 2014 | [Источник](https://bts-official.jp/discography/27582c983e2c?categoryId=61&page=5) |
+| `skool-luv-affair` | SKOOL LUV AFFAIR | BTS / 2014 | [Источник](https://ibighit.com/zh/bts/discography/detail/skool_luv_affair) |
+| `o-rul8-2` | O!RUL8,2? | BTS / 2013 | [Источник](https://bts-official.jp/discography/9c4e8b7c9c7d) |
+| `2-cool-4-skool` | 2 COOL 4 SKOOL | BTS / 2013 | [Источник](https://bts-official.jp/discography/262ae044bd32) |
+
+### История BTS (`#history`)
+
+Общая временная шкала содержит 15 событий, все сейчас текстовые по устройству шаблона. Нужна проверка событийных кадров; для будущих событий — только анонс, не изображение ещё не состоявшегося мероприятия.
+
+- [ ] 2013 — Начало истории: фотография именно события или явно подписанный кадр эпохи; [источник](https://bts.ibighit.com/kor/discography/detail/2_cool_4_school.html).
+- [ ] 2014 — Первые собственные концерты: фотография именно события или явно подписанный кадр эпохи; [источник](https://magazine.weverse.io/article/view/779?lang=en).
+- [ ] 2015 — Юность — HYYH: фотография именно события или явно подписанный кадр эпохи; [источник](https://bts.ibighit.com/eng/discography/detail/hwayangyeonhwa-pt1.html).
+- [ ] 2016 — Wings и признание: фотография именно события или явно подписанный кадр эпохи; [источник](https://magazine.weverse.io/article/view/779?lang=en).
+- [ ] 2017 — LOVE MYSELF и новые горизонты: фотография именно события или явно подписанный кадр эпохи; [источник](https://www.unicef.org/press-releases/unicef-and-bts-celebrate-success-groundbreaking-love-myself-campaign).
+- [ ] 2018 — Говорить своим голосом: фотография именно события или явно подписанный кадр эпохи; [источник](https://www.unicef.org/press-releases/we-have-learned-love-ourselves-so-now-i-urge-you-speak-yourself).
+- [ ] 2019 — Стадионная эпоха Speak Yourself: фотография именно события или явно подписанный кадр эпохи; [источник](https://bts-official.jp/schedule/sfaC3_oehFvM%3D).
+- [ ] 2020 — BE и новый масштаб: фотография именно события или явно подписанный кадр эпохи; [источник](https://www.grammy.com/news/bts-interview-2021-grammys-meet-the-first-time-grammy-nominee/).
+- [ ] 2021 — Первая номинация Grammy: фотография именно события или явно подписанный кадр эпохи; [источник](https://www.grammy.com/songs/dynamite/).
+- [ ] 2022 — Proof, Пусан и новая глава: фотография именно события или явно подписанный кадр эпохи; [источник](https://weverse.io/bts/notice/9371).
+- [ ] 2023 — Десять лет вместе: фотография именно события или явно подписанный кадр эпохи; [источник](https://press.disneyplus.com/news/disney-plus-bts-monuments-beyond-the-star-debuts-december-20).
+- [ ] 2024 — Связь с ARMY не прерывается: фотография именно события или явно подписанный кадр эпохи; [источник](https://www.unicef.org/bts-and-unicef-celebrate-love-myself-campaign-renewed-support-unicefs-onmymind-initiative).
+- [ ] 2025 — Снова семь: фотография именно события или явно подписанный кадр эпохи; [источник](https://weverse.io/bts/artist/1-160802801).
+- [ ] 2026 — ARIRANG — возвращение: фотография именно события или явно подписанный кадр эпохи; [источник](https://www.netflix.com/tudum/articles/bts-live-concert-documentary-release-date-news).
+- [ ] 2027 — Продолжение ARIRANG: событие ещё впереди, только официальный анонс; [источник](https://weverse.io/bts/notice/41770?hl=zh-tw).
+
+### Концерты и туры (`#tours`)
+
+Исторические карточки текстовые; афиша из 97 отдельных дат сознательно сделана компактным списком, не фотогалереей. Нет необходимости добавлять фото к каждой дате автоматически. Для каждого завершившегося концертного цикла ниже подобрать сценические кадры без ложной привязки; отменённый тур не выдавать за состоявшийся.
+
+- [ ] The Red Bullet (`red-bullet`, 2014–2015): проверить фото именно этого концертного цикла; [источник](https://magazine.weverse.io/article/view/779?lang=en).
+- [ ] Wake Up: Open Your Eyes (`wake-up`, 2015–2015): проверить фото именно этого концертного цикла; [источник](https://bts-official.jp/news/n758RZpH2jaw%3D).
+- [ ] The Most Beautiful Moment in Life on Stage (`hyyh`, 2015–2016): проверить фото именно этого концертного цикла; [источник](https://bts-official.jp/news/nmwH6ptmvVDU%3D).
+- [ ] The Most Beautiful Moment in Life on Stage: Epilogue (`hyyh-epilogue`, 2016-05–2016-08): проверить фото именно этого концертного цикла; [источник](https://bts-official.jp/news/n3SRZ2-Uukr8%3D).
+- [ ] The Wings Tour (`wings`, 2017-02-18–2017): проверить фото именно этого концертного цикла; [источник](https://bts-official.jp/news/nOqG0hNSSY_k%3D).
+- [ ] Love Yourself (`love-yourself`, 2018-08–2019): проверить фото именно этого концертного цикла; [источник](https://bts-official.jp/schedule/sfaC3_oehFvM%3D).
+- [ ] Love Yourself: Speak Yourself (`speak-yourself`, 2019-05–2019-10-29): проверить фото именно этого концертного цикла; [источник](https://bts-official.jp/schedule/sfaC3_oehFvM%3D).
+- [ ] Map of the Soul Tour — отменён (`map-of-the-soul`, 2020–2021): тур отменён; допускается только корректно подписанное промо/анонс; [источник](https://weverse.io/bts/notice/1478).
+- [ ] Permission to Dance on Stage (`permission-to-dance`, 2021–2022-04): проверить фото именно этого концертного цикла; [источник](https://ibighit.com/legacy/bts/permission-to-dance-en.html).
+- [ ] Yet to Come in Busan (`yet-to-come`, 2022-10-15–2022-10-15): проверить фото именно этого концертного цикла; [источник](https://weverse.io/bts/notice/9267).
+- [ ] SUGA | Agust D Tour ‘D-DAY’ (`dday`, 2023–2023): проверить фото именно этого концертного цикла; [источник](https://weverse.io/bts/notice/19528?hl=en).
+- [ ] j-hope Tour ‘HOPE ON THE STAGE’ (`hope-on-stage`, 2025–2025): проверить фото именно этого концертного цикла; [источник](https://weverse.io/bts/notice/26943).
+- [ ] Jin — #RUNSEOKJIN_EP.TOUR (`runseokjin`, 2025–2025): проверить фото именно этого концертного цикла; [источник](https://campaigns.weverse.io/WS280KP3U5?lang=EN).
+- [ ] BTS WORLD TOUR ‘ARIRANG’ (`arirang`, 2026-04-09–2027-04-28): проверить фото именно этого концертного цикла; [источник](https://ibighit.com/en/bts/tour/).
+
+### Галерея (`#gallery`) и качество фото
+
+В текущем каталоге все 49 фото имеют путь к оригиналу и миниатюре, лицензию, автора и источник; отсутствующих путей по данным нет. Это проверка метаданных, не новая проверка каждого файла по HTTP. У каждого участника есть хотя бы три собственных снимка. Необходимо расширять охват редких эпох и туров, заменять слабые исходники при наличии более резкого разрешённого оригинала. Ниже точечные кандидаты с длинной стороной меньше Full HD (не автоматически удалять: редкие исторические кадры важнее формального разрешения):
+
+- [ ] `group-debut-2013` — BTS на фестивале культуры и искусства в Сеуле; 1457×854; [оригинальный источник](https://commons.wikimedia.org/wiki/File:Bangtan_Boys_in_October_2013.jpg).
+- [ ] `rm-awards-2022` — RM на премии The Fact Music Awards; 1679×1795; [оригинальный источник](https://commons.wikimedia.org/wiki/File:RM_at_the_2022_Fact_Music_Awards_on_October_8,_2022_(cropped).jpg).
+- [ ] `rm-love-your-w-2023` — RM на мероприятии Love Your W в Сеуле; 1316×1612; [оригинальный источник](https://commons.wikimedia.org/wiki/File:RM_at_W_Korea_Love_Your_W,_November_2023.jpg).
+- [ ] `rm-kcon-2016` — RM на сцене KCON в Лос-Анджелесе; 1200×1800; [оригинальный источник](https://commons.wikimedia.org/wiki/File:Rap_Monster_at_the_KCON_2016_in_Los_Angeles.jpg).
+- [ ] `jimin-edaily-2019` — Jimin на церемонии EDaily Culture Awards; 1200×1695; [оригинальный источник](https://commons.wikimedia.org/wiki/File:190226_Jimin_at_the_6th_EDaily_Culture_Awards.jpg).
+- [ ] `v-love-your-w-2025` — V на благотворительном мероприятии W Korea; 1320×1716; [оригинальный источник](https://commons.wikimedia.org/wiki/File:V_at_W_Korea_Breast_Cancer_Campaign,_15_October_2025.png).
+- [ ] `v-persona-2019` — V на презентации Map of the Soul: Persona; 1200×1706; [оригинальный источник](https://commons.wikimedia.org/wiki/File:190417_V_at_the_Map_of_the_Soul_Persona_press_conference.jpg).
+- [ ] `rm-allforceone-2015` — RM на концерте 20 сентября 2015 года; 1500×939; [оригинальный источник](https://commons.wikimedia.org/wiki/File:Rap_Monster_performing_at_the_Air_Force_One_concert%2C_20_September_2015_01.jpg).
+- [ ] `rm-sax-2025` — RM играет на саксофоне после окончания службы; 1044×1178; [оригинальный источник](https://commons.wikimedia.org/wiki/File:RM_playing_Saxophone_on_June_10%2C_2025.jpg).
+- [ ] `rm-trb-2015` — RM на концерте тура The Red Bullet в Тайбэе; 900×1350; [оригинальный источник](https://commons.wikimedia.org/wiki/File:Rap_Monster_performing_at_the_TRB_in_Taipei_on_150308.jpg).
+- [ ] `rm-incheon-2013` — RM на Incheon Korean Music Wave; 770×1194; [оригинальный источник](https://commons.wikimedia.org/wiki/File:Rap_Monster_at_Incheon_Korean_Music_Wave_2013.jpg).
+- [ ] `rm-aaa-2018` — RM на Asia Artist Awards; 954×1490; [оригинальный источник](https://commons.wikimedia.org/wiki/File:181128_2018_Asia_Artist_Awards_RM.png).
+- [ ] `rm-dispatch-vegas-2019` — RM на фотосессии Dispatch в Лас-Вегасе, май 2019; 1303×878; [оригинальный источник](https://commons.wikimedia.org/wiki/File:RM_during_a_photoshoot_for_Korea_Dispatch_in_Las_Vegas%2C_May_2019.jpg).
+
+### Новости (`#news`) и видео/медиа (`#videos`)
+
+Все 10 новостных карточек и 21 медиассылка текстовые по текущей конструкции; это не битые картинки. Если будет согласована их визуальная переработка, добавить проверенные статичные превью там, где они подходят (не встраивать защищённую музыку). Каждая запись уже имеет название и ссылку; ниже точный перечень для последующего прохода.
+
+**Новости:**
+- 2026-12-22 — Сингапур: финальные дни BTS THE CITY ARIRANG ([источник](https://weverse.io/bts/notice/40721)).
+- 2026-12-17 — Объявлено концертное издание ARIRANG in New Jersey ([источник](https://weverse.io/bts/notice/41891)).
+- 2026-12-17 — Джакарта: объявлены специальные показы в японских кинотеатрах ([источник](https://bts-official.jp/news/d5404433cf3a)).
+- 2026-12-17 — ARIRANG возглавил годовые концертные рейтинги ([источник](https://magazine.weverse.io/article/view/2053?lang=en)).
+- 2026-12-14 — Девять новых японских дат ARIRANG на весну 2027 ([источник](https://bts-official.jp/news/c97a832ac90b)).
+- 2026-12-10 — Токийский концерт ARIRANG: подробности официального издания ([источник](https://bts-official.jp/news/4ea2a89980ee)).
+- 2026-12-09 — Юнги представил коллаборацию SUGA × Loop Switch ([источник](https://bts-official.jp/news/0522f8c8806e)).
+- 2026-12-04 — Джин поблагодарил ARMY за поздравления ([источник](https://weverse.io/bts/artist/2-181924641)).
+- 2026-10-26 — Японский телеканал TBS анонсировал спецвыпуск о возвращении BTS ([источник](https://bts-official.jp/news/61d4930c6ab6)).
+- 2026-10-06 — BTS in Toronto: первый эпизод ([источник](https://weverse.io/bts/media/3-242207484)).
+
+**Медиа:**
+- BIGHIT MUSIC — BTS — Официальное ([источник](https://ibighit.com/en/bts/)).
+- ARIRANG — расписание мирового тура — Концерты ([источник](https://ibighit.com/en/bts/tour/)).
+- Weverse Spot: ARIRANG — Концерты ([источник](https://spot.weverse.io/tour/bts-world-tour-arirang)).
+- Сингапур — BTS THE CITY ARIRANG — Концерты ([источник](https://weverse.io/bts/notice/40721)).
+- ARIRANG — репортаж о туре — Статьи ([источник](https://magazine.weverse.io/article/view/1899?artist=BTS&lang=en)).
+- BTS: THE RETURN — Документальное ([источник](https://www.netflix.com/title/82158609)).
+- BTS THE COMEBACK LIVE | ARIRANG — Концерты ([источник](https://www.netflix.com/tudum/features/how-to-watch-bts-the-comeback-live-on-netflix-date-time)).
+- BANGTANTV — Видео ([источник](https://www.youtube.com/channel/UCLkAepWjdylmXSltofFvsYQ)).
+- BTS Community Media — Видео ([источник](https://weverse.io/bts/media?hl=en)).
+- BTS in Toronto — EP. 1 — Шоу ([источник](https://weverse.io/bts/media/3-242207484)).
+- BTS in Toronto — EP. 2 — Шоу ([источник](https://weverse.io/bts/media/3-242310070)).
+- ARIRANG in Europe — Sketch — Закулисье ([источник](https://weverse.io/bts/media/1-180638414)).
+- 10 Years & 10 Things That Changed the World — Статьи ([источник](https://magazine.weverse.io/article/view/779?lang=en)).
+- BTS Monuments: Beyond The Star — Документальное ([источник](https://press.disneyplus.com/news/disney-plus-bts-monuments-beyond-the-star-debuts-december-20)).
+- SUGA: интервью к релизу Proof — Интервью ([источник](https://magazine.weverse.io/article/view/435?lang=en)).
+- BTS Proof — интервью и фотографии — Интервью ([источник](https://magazine.weverse.io/article/view/439?artist=BTS&lang=en)).
+- Run BTS! — первый выпуск — Шоу ([источник](https://weverse.io/bts/media/4-104694022)).
+- Run BTS — как создаётся шоу — Статьи ([источник](https://magazine.weverse.io/article/view/109?artist=1&category=6&lang=en&query=)).
+- BTS — интервью перед Grammy — Интервью ([источник](https://www.grammy.com/news/bts-interview-2021-grammys-meet-the-first-time-grammy-nominee/)).
+- LOVE MYSELF — BTS и UNICEF — Статьи ([источник](https://www.unicef.org/bts-and-unicef-celebrate-love-myself-campaign-renewed-support-unicefs-onmymind-initiative)).
+- BTS — Grammy Awards & Nominations — Официальное ([источник](https://www.grammy.com/artists/bts/287749/)).
+
+### Служебные разделы
+Поиск, навигация, фильтры, список будущих дат, раздел об архиве и источниках не требуют декоративных фото для каждой строки. Пустая выдача при отсутствии совпадений — штатный сценарий. Если выявится реальная ошибка источника или отсутствующий файл, записать отдельный пункт с точным ID и способом воспроизведения.

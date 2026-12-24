@@ -894,13 +894,20 @@
     ],
     "releasePage": true,
     "theme": "rpwp",
-    "coverPhoto": "rm-love-your-w-2023",
     "backgroundPhoto": null,
     "galleryIds": [
       "rm-love-your-w-2023"
     ],
-    "photoNote": "RM на мероприятии Love Your W в 2023 году, в период подготовки второго альбома. Это не официальная фотосессия или обложка Right Place, Wrong Person.",
-    "titleTrack": "LOST!"
+    "photoNote": "Обложка карточки — официальное превью клипа LOST!, не оригинальная обложка альбома. В архиве: RM на мероприятии Love Your W в 2023 году, в период подготовки второго альбома; не официальная фотосессия Right Place, Wrong Person.",
+    "titleTrack": "LOST!",
+    "coverVideo": {
+      "title": "LOST!",
+      "url": "https://www.youtube.com/watch?v=kq6UVL3H6SI",
+      "thumbnail": "https://i.ytimg.com/vi/kq6UVL3H6SI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "credit": "BIGHIT MUSIC · официальное превью YouTube"
+    }
   },
   {
     "id": "jhope-hope-on-the-street",
@@ -1445,14 +1452,21 @@
         "platform": "Dia Art Foundation"
       }
     ],
-    "coverPhoto": "rm-awards-2022",
     "backgroundPhoto": "dia-beacon-2016",
     "galleryIds": [
       "rm-awards-2022",
       "dia-beacon-2016"
     ],
-    "photoNote": "Портрет RM на The Fact Music Awards, октябрь 2022; музей Dia Beacon (2016), где артист записал специальное выступление Indigo в 2022. Это не официальные обложка или промофотосессия.",
-    "titleTrack": "Wild Flower (with youjeen)"
+    "photoNote": "Обложка карточки — официальное превью клипа Still Life, а не оригинальная обложка альбома. В архиве: портрет RM с The Fact Music Awards, октябрь 2022, и музей Dia Beacon (2016), где артист записал специальное выступление Indigo в 2022.",
+    "titleTrack": "Wild Flower (with youjeen)",
+    "coverVideo": {
+      "title": "Still Life (with Anderson .Paak)",
+      "url": "https://www.youtube.com/watch?v=2vfmL4q2koo",
+      "thumbnail": "https://i.ytimg.com/vi/2vfmL4q2koo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "credit": "BIGHIT MUSIC · официальное превью YouTube"
+    }
   },
   {
     "id": "jin-astronaut",

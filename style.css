@@ -390,3 +390,9 @@ body{background:radial-gradient(ellipse at 86% 0%,#26314b 0,transparent 30%),rad
 .solo-album-art-photo{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;object-position:center 25%;z-index:-2}
 .solo-album-art::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#101018f0,transparent 72%),linear-gradient(160deg,#12122070,transparent 50%);z-index:-1}
 .solo-album-art strong,.solo-album-art .album-label,.solo-album-art .album-year{color:#fff;text-shadow:0 1px 5px #000}
+.solo-release .release-cover-photo.solo-cover-video{object-fit:contain;object-position:center;background:var(--solo-dark)}
+.solo-release .release-cover:has(.solo-cover-video){grid-template-rows:minmax(0,1.12fr) minmax(0,.88fr)}
+.solo-album-art .solo-cover-video{object-position:center;object-fit:cover}
+.solo-release .release-photo-credit .text-link{color:inherit;font-size:inherit}
+.solo-release .release-cover:not(:has(.release-cover-photo)){grid-template-rows:1fr;background:linear-gradient(145deg,var(--solo-dark),#171723)}
+.solo-release .release-cover:not(:has(.release-cover-photo)) .release-cover-label strong{font-size:clamp(28px,3vw,60px)}

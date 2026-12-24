@@ -1,0 +1,1524 @@
+{
+  "checkedAt": "2026-12-24",
+  "events": [
+    {
+      "id": "goyang-2026-04-09",
+      "date": "2026-04-09",
+      "endDate": "2026-04-09",
+      "city": "Коян",
+      "country": "Южная Корея",
+      "venue": "Goyang Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Старт мирового тура на родине BTS."
+    },
+    {
+      "id": "goyang-2026-04-11",
+      "date": "2026-04-11",
+      "endDate": "2026-04-11",
+      "city": "Коян",
+      "country": "Южная Корея",
+      "venue": "Goyang Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Старт мирового тура на родине BTS."
+    },
+    {
+      "id": "goyang-2026-04-12",
+      "date": "2026-04-12",
+      "endDate": "2026-04-12",
+      "city": "Коян",
+      "country": "Южная Корея",
+      "venue": "Goyang Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Старт мирового тура на родине BTS."
+    },
+    {
+      "id": "tokyo-2026-04-17",
+      "date": "2026-04-17",
+      "endDate": "2026-04-17",
+      "city": "Токио",
+      "country": "Япония",
+      "venue": "Tokyo Dome",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://bts-official.jp/schedule/sEfPyALR162k%3D",
+      "description": "Японская часть тура; первая серия выступлений в Tokyo Dome."
+    },
+    {
+      "id": "tokyo-2026-04-18",
+      "date": "2026-04-18",
+      "endDate": "2026-04-18",
+      "city": "Токио",
+      "country": "Япония",
+      "venue": "Tokyo Dome",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://bts-official.jp/schedule/sEfPyALR162k%3D",
+      "description": "Японская часть тура; первая серия выступлений в Tokyo Dome."
+    },
+    {
+      "id": "tampa-2026-04-25",
+      "date": "2026-04-25",
+      "endDate": "2026-04-25",
+      "city": "Тампа",
+      "country": "США",
+      "venue": "Raymond James Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Первая остановка североамериканского этапа."
+    },
+    {
+      "id": "tampa-2026-04-26",
+      "date": "2026-04-26",
+      "endDate": "2026-04-26",
+      "city": "Тампа",
+      "country": "США",
+      "venue": "Raymond James Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Первая остановка североамериканского этапа."
+    },
+    {
+      "id": "tampa-2026-04-28",
+      "date": "2026-04-28",
+      "endDate": "2026-04-28",
+      "city": "Тампа",
+      "country": "США",
+      "venue": "Raymond James Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Первая остановка североамериканского этапа."
+    },
+    {
+      "id": "el-paso-2026-05-02",
+      "date": "2026-05-02",
+      "endDate": "2026-05-02",
+      "city": "Эль-Пасо",
+      "country": "США",
+      "venue": "Sun Bowl Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Техасский этап тура."
+    },
+    {
+      "id": "el-paso-2026-05-03",
+      "date": "2026-05-03",
+      "endDate": "2026-05-03",
+      "city": "Эль-Пасо",
+      "country": "США",
+      "venue": "Sun Bowl Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Техасский этап тура."
+    },
+    {
+      "id": "mexico-city-2026-05-07",
+      "date": "2026-05-07",
+      "endDate": "2026-05-07",
+      "city": "Мехико",
+      "country": "Мексика",
+      "venue": "Estadio GNP Seguros",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три даты концертов в столице Мексики."
+    },
+    {
+      "id": "mexico-city-2026-05-09",
+      "date": "2026-05-09",
+      "endDate": "2026-05-09",
+      "city": "Мехико",
+      "country": "Мексика",
+      "venue": "Estadio GNP Seguros",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три даты концертов в столице Мексики."
+    },
+    {
+      "id": "mexico-city-2026-05-10",
+      "date": "2026-05-10",
+      "endDate": "2026-05-10",
+      "city": "Мехико",
+      "country": "Мексика",
+      "venue": "Estadio GNP Seguros",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три даты концертов в столице Мексики."
+    },
+    {
+      "id": "stanford-2026-05-16",
+      "date": "2026-05-16",
+      "endDate": "2026-05-16",
+      "city": "Стэнфорд",
+      "country": "США",
+      "venue": "Stanford Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Калифорнийская часть весеннего этапа."
+    },
+    {
+      "id": "stanford-2026-05-17",
+      "date": "2026-05-17",
+      "endDate": "2026-05-17",
+      "city": "Стэнфорд",
+      "country": "США",
+      "venue": "Stanford Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Калифорнийская часть весеннего этапа."
+    },
+    {
+      "id": "stanford-2026-05-19",
+      "date": "2026-05-19",
+      "endDate": "2026-05-19",
+      "city": "Стэнфорд",
+      "country": "США",
+      "venue": "Stanford Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Калифорнийская часть весеннего этапа."
+    },
+    {
+      "id": "las-vegas-2026-05-23",
+      "date": "2026-05-23",
+      "endDate": "2026-05-23",
+      "city": "Лас-Вегас",
+      "country": "США",
+      "venue": "Allegiant Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Четыре даты в Лас-Вегасе."
+    },
+    {
+      "id": "las-vegas-2026-05-24",
+      "date": "2026-05-24",
+      "endDate": "2026-05-24",
+      "city": "Лас-Вегас",
+      "country": "США",
+      "venue": "Allegiant Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Четыре даты в Лас-Вегасе."
+    },
+    {
+      "id": "las-vegas-2026-05-27",
+      "date": "2026-05-27",
+      "endDate": "2026-05-27",
+      "city": "Лас-Вегас",
+      "country": "США",
+      "venue": "Allegiant Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Четыре даты в Лас-Вегасе."
+    },
+    {
+      "id": "las-vegas-2026-05-28",
+      "date": "2026-05-28",
+      "endDate": "2026-05-28",
+      "city": "Лас-Вегас",
+      "country": "США",
+      "venue": "Allegiant Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Четыре даты в Лас-Вегасе."
+    },
+    {
+      "id": "busan-2026-06-12",
+      "date": "2026-06-12",
+      "endDate": "2026-06-12",
+      "city": "Пусан",
+      "country": "Южная Корея",
+      "venue": "Busan Asiad Main Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Даты рядом с годовщиной дебюта группы, 13 июня."
+    },
+    {
+      "id": "busan-2026-06-13",
+      "date": "2026-06-13",
+      "endDate": "2026-06-13",
+      "city": "Пусан",
+      "country": "Южная Корея",
+      "venue": "Busan Asiad Main Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Даты рядом с годовщиной дебюта группы, 13 июня."
+    },
+    {
+      "id": "madrid-2026-06-26",
+      "date": "2026-06-26",
+      "endDate": "2026-06-26",
+      "city": "Мадрид",
+      "country": "Испания",
+      "venue": "Riyadh Air Metropolitano",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Начало европейской части тура."
+    },
+    {
+      "id": "madrid-2026-06-27",
+      "date": "2026-06-27",
+      "endDate": "2026-06-27",
+      "city": "Мадрид",
+      "country": "Испания",
+      "venue": "Riyadh Air Metropolitano",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Начало европейской части тура."
+    },
+    {
+      "id": "brussels-2026-07-01",
+      "date": "2026-07-01",
+      "endDate": "2026-07-01",
+      "city": "Брюссель",
+      "country": "Бельгия",
+      "venue": "King Baudouin Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Бельгийская остановка."
+    },
+    {
+      "id": "brussels-2026-07-02",
+      "date": "2026-07-02",
+      "endDate": "2026-07-02",
+      "city": "Брюссель",
+      "country": "Бельгия",
+      "venue": "King Baudouin Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Бельгийская остановка."
+    },
+    {
+      "id": "london-2026-07-06",
+      "date": "2026-07-06",
+      "endDate": "2026-07-06",
+      "city": "Лондон",
+      "country": "Великобритания",
+      "venue": "Tottenham Hotspur Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Две даты в столице Великобритании."
+    },
+    {
+      "id": "london-2026-07-07",
+      "date": "2026-07-07",
+      "endDate": "2026-07-07",
+      "city": "Лондон",
+      "country": "Великобритания",
+      "venue": "Tottenham Hotspur Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Две даты в столице Великобритании."
+    },
+    {
+      "id": "munich-2026-07-11",
+      "date": "2026-07-11",
+      "endDate": "2026-07-11",
+      "city": "Мюнхен",
+      "country": "Германия",
+      "venue": "Allianz Arena",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Германский этап тура."
+    },
+    {
+      "id": "munich-2026-07-12",
+      "date": "2026-07-12",
+      "endDate": "2026-07-12",
+      "city": "Мюнхен",
+      "country": "Германия",
+      "venue": "Allianz Arena",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Германский этап тура."
+    },
+    {
+      "id": "paris-2026-07-17",
+      "date": "2026-07-17",
+      "endDate": "2026-07-17",
+      "city": "Париж",
+      "country": "Франция",
+      "venue": "Stade de France",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Финальные даты европейской части в опубликованном графике."
+    },
+    {
+      "id": "paris-2026-07-18",
+      "date": "2026-07-18",
+      "endDate": "2026-07-18",
+      "city": "Париж",
+      "country": "Франция",
+      "venue": "Stade de France",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Финальные даты европейской части в опубликованном графике."
+    },
+    {
+      "id": "east-rutherford-2026-08-01",
+      "date": "2026-08-01",
+      "endDate": "2026-08-01",
+      "city": "Ист-Ратерфорд",
+      "country": "США",
+      "venue": "MetLife Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Стадион в Нью-Джерси."
+    },
+    {
+      "id": "east-rutherford-2026-08-02",
+      "date": "2026-08-02",
+      "endDate": "2026-08-02",
+      "city": "Ист-Ратерфорд",
+      "country": "США",
+      "venue": "MetLife Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Стадион в Нью-Джерси."
+    },
+    {
+      "id": "foxborough-2026-08-05",
+      "date": "2026-08-05",
+      "endDate": "2026-08-05",
+      "city": "Фоксборо",
+      "country": "США",
+      "venue": "Gillette Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Остановка в Массачусетсе."
+    },
+    {
+      "id": "foxborough-2026-08-06",
+      "date": "2026-08-06",
+      "endDate": "2026-08-06",
+      "city": "Фоксборо",
+      "country": "США",
+      "venue": "Gillette Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Остановка в Массачусетсе."
+    },
+    {
+      "id": "baltimore-2026-08-10",
+      "date": "2026-08-10",
+      "endDate": "2026-08-10",
+      "city": "Балтимор",
+      "country": "США",
+      "venue": "M&T Bank Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Две даты в Мэриленде."
+    },
+    {
+      "id": "baltimore-2026-08-11",
+      "date": "2026-08-11",
+      "endDate": "2026-08-11",
+      "city": "Балтимор",
+      "country": "США",
+      "venue": "M&T Bank Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Две даты в Мэриленде."
+    },
+    {
+      "id": "arlington-2026-08-15",
+      "date": "2026-08-15",
+      "endDate": "2026-08-15",
+      "city": "Арлингтон",
+      "country": "США",
+      "venue": "AT&T Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Летняя остановка в Техасе."
+    },
+    {
+      "id": "arlington-2026-08-16",
+      "date": "2026-08-16",
+      "endDate": "2026-08-16",
+      "city": "Арлингтон",
+      "country": "США",
+      "venue": "AT&T Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Летняя остановка в Техасе."
+    },
+    {
+      "id": "toronto-2026-08-22",
+      "date": "2026-08-22",
+      "endDate": "2026-08-22",
+      "city": "Торонто",
+      "country": "Канада",
+      "venue": "Rogers Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Канадская часть мирового тура."
+    },
+    {
+      "id": "toronto-2026-08-23",
+      "date": "2026-08-23",
+      "endDate": "2026-08-23",
+      "city": "Торонто",
+      "country": "Канада",
+      "venue": "Rogers Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Канадская часть мирового тура."
+    },
+    {
+      "id": "chicago-2026-08-27",
+      "date": "2026-08-27",
+      "endDate": "2026-08-27",
+      "city": "Чикаго",
+      "country": "США",
+      "venue": "Soldier Field",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Две даты на стадионе Soldier Field."
+    },
+    {
+      "id": "chicago-2026-08-28",
+      "date": "2026-08-28",
+      "endDate": "2026-08-28",
+      "city": "Чикаго",
+      "country": "США",
+      "venue": "Soldier Field",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Две даты на стадионе Soldier Field."
+    },
+    {
+      "id": "los-angeles-2026-09-01",
+      "date": "2026-09-01",
+      "endDate": "2026-09-01",
+      "city": "Лос-Анджелес",
+      "country": "США",
+      "venue": "SoFi Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Четыре даты в Южной Калифорнии."
+    },
+    {
+      "id": "los-angeles-2026-09-02",
+      "date": "2026-09-02",
+      "endDate": "2026-09-02",
+      "city": "Лос-Анджелес",
+      "country": "США",
+      "venue": "SoFi Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Четыре даты в Южной Калифорнии."
+    },
+    {
+      "id": "los-angeles-2026-09-05",
+      "date": "2026-09-05",
+      "endDate": "2026-09-05",
+      "city": "Лос-Анджелес",
+      "country": "США",
+      "venue": "SoFi Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Четыре даты в Южной Калифорнии."
+    },
+    {
+      "id": "los-angeles-2026-09-06",
+      "date": "2026-09-06",
+      "endDate": "2026-09-06",
+      "city": "Лос-Анджелес",
+      "country": "США",
+      "venue": "SoFi Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Четыре даты в Южной Калифорнии."
+    },
+    {
+      "id": "bogota-2026-10-02",
+      "date": "2026-10-02",
+      "endDate": "2026-10-02",
+      "city": "Богота",
+      "country": "Колумбия",
+      "venue": "Estadio El Campín",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Начало латиноамериканского этапа в октябре."
+    },
+    {
+      "id": "bogota-2026-10-03",
+      "date": "2026-10-03",
+      "endDate": "2026-10-03",
+      "city": "Богота",
+      "country": "Колумбия",
+      "venue": "Estadio El Campín",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Начало латиноамериканского этапа в октябре."
+    },
+    {
+      "id": "lima-2026-10-07",
+      "date": "2026-10-07",
+      "endDate": "2026-10-07",
+      "city": "Лима",
+      "country": "Перу",
+      "venue": "Estadio San Marcos",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три даты в столице Перу."
+    },
+    {
+      "id": "lima-2026-10-09",
+      "date": "2026-10-09",
+      "endDate": "2026-10-09",
+      "city": "Лима",
+      "country": "Перу",
+      "venue": "Estadio San Marcos",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три даты в столице Перу."
+    },
+    {
+      "id": "lima-2026-10-10",
+      "date": "2026-10-10",
+      "endDate": "2026-10-10",
+      "city": "Лима",
+      "country": "Перу",
+      "venue": "Estadio San Marcos",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три даты в столице Перу."
+    },
+    {
+      "id": "santiago-2026-10-14",
+      "date": "2026-10-14",
+      "endDate": "2026-10-14",
+      "city": "Сантьяго",
+      "country": "Чили",
+      "venue": "Estadio Nacional",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три даты на национальном стадионе Чили."
+    },
+    {
+      "id": "santiago-2026-10-16",
+      "date": "2026-10-16",
+      "endDate": "2026-10-16",
+      "city": "Сантьяго",
+      "country": "Чили",
+      "venue": "Estadio Nacional",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три даты на национальном стадионе Чили."
+    },
+    {
+      "id": "santiago-2026-10-17",
+      "date": "2026-10-17",
+      "endDate": "2026-10-17",
+      "city": "Сантьяго",
+      "country": "Чили",
+      "venue": "Estadio Nacional",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три даты на национальном стадионе Чили."
+    },
+    {
+      "id": "buenos-aires-2026-10-21",
+      "date": "2026-10-21",
+      "endDate": "2026-10-21",
+      "city": "Буэнос-Айрес",
+      "country": "Аргентина",
+      "venue": "Estadio Único de La Plata",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Остановка в аргентинском регионе Буэнос-Айрес."
+    },
+    {
+      "id": "buenos-aires-2026-10-23",
+      "date": "2026-10-23",
+      "endDate": "2026-10-23",
+      "city": "Буэнос-Айрес",
+      "country": "Аргентина",
+      "venue": "Estadio Único de La Plata",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Остановка в аргентинском регионе Буэнос-Айрес."
+    },
+    {
+      "id": "buenos-aires-2026-10-24",
+      "date": "2026-10-24",
+      "endDate": "2026-10-24",
+      "city": "Буэнос-Айрес",
+      "country": "Аргентина",
+      "venue": "Estadio Único de La Plata",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Остановка в аргентинском регионе Буэнос-Айрес."
+    },
+    {
+      "id": "sao-paulo-2026-10-28",
+      "date": "2026-10-28",
+      "endDate": "2026-10-28",
+      "city": "Сан-Паулу",
+      "country": "Бразилия",
+      "venue": "Estádio do MorumBIS",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три даты завершения октябрьского этапа."
+    },
+    {
+      "id": "sao-paulo-2026-10-30",
+      "date": "2026-10-30",
+      "endDate": "2026-10-30",
+      "city": "Сан-Паулу",
+      "country": "Бразилия",
+      "venue": "Estádio do MorumBIS",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три даты завершения октябрьского этапа."
+    },
+    {
+      "id": "sao-paulo-2026-10-31",
+      "date": "2026-10-31",
+      "endDate": "2026-10-31",
+      "city": "Сан-Паулу",
+      "country": "Бразилия",
+      "venue": "Estádio do MorumBIS",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три даты завершения октябрьского этапа."
+    },
+    {
+      "id": "kaohsiung-2026-11-19",
+      "date": "2026-11-19",
+      "endDate": "2026-11-19",
+      "city": "Гаосюн",
+      "country": "Тайвань",
+      "venue": "Kaohsiung National Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Возвращение азиатской части тура."
+    },
+    {
+      "id": "kaohsiung-2026-11-21",
+      "date": "2026-11-21",
+      "endDate": "2026-11-21",
+      "city": "Гаосюн",
+      "country": "Тайвань",
+      "venue": "Kaohsiung National Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Возвращение азиатской части тура."
+    },
+    {
+      "id": "kaohsiung-2026-11-22",
+      "date": "2026-11-22",
+      "endDate": "2026-11-22",
+      "city": "Гаосюн",
+      "country": "Тайвань",
+      "venue": "Kaohsiung National Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Возвращение азиатской части тура."
+    },
+    {
+      "id": "bangkok-2026-12-03",
+      "date": "2026-12-03",
+      "endDate": "2026-12-03",
+      "city": "Бангкок",
+      "country": "Таиланд",
+      "venue": "Rajamangala National Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три декабрьские даты в Таиланде."
+    },
+    {
+      "id": "bangkok-2026-12-05",
+      "date": "2026-12-05",
+      "endDate": "2026-12-05",
+      "city": "Бангкок",
+      "country": "Таиланд",
+      "venue": "Rajamangala National Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три декабрьские даты в Таиланде."
+    },
+    {
+      "id": "bangkok-2026-12-06",
+      "date": "2026-12-06",
+      "endDate": "2026-12-06",
+      "city": "Бангкок",
+      "country": "Таиланд",
+      "venue": "Rajamangala National Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три декабрьские даты в Таиланде."
+    },
+    {
+      "id": "kuala-lumpur-2026-12-12",
+      "date": "2026-12-12",
+      "endDate": "2026-12-12",
+      "city": "Куала-Лумпур",
+      "country": "Малайзия",
+      "venue": "TM Stadium Nasional",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://www.livenation.my/event/bts-world-tour-arirang-in-kuala-lumpur-kuala-lumpur-tickets-edp1675786",
+      "description": "Две даты на национальном стадионе Малайзии."
+    },
+    {
+      "id": "kuala-lumpur-2026-12-13",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
+      "city": "Куала-Лумпур",
+      "country": "Малайзия",
+      "venue": "TM Stadium Nasional",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://www.livenation.my/event/bts-world-tour-arirang-in-kuala-lumpur-kuala-lumpur-tickets-edp1675786",
+      "description": "Две даты на национальном стадионе Малайзии."
+    },
+    {
+      "id": "singapore-2026-12-17",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
+      "city": "Сингапур",
+      "country": "Сингапур",
+      "venue": "National Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://weverse.io/bts/notice/40721",
+      "description": "Четыре концерта по расписанию; в городе также проводилась программа BTS THE CITY ARIRANG."
+    },
+    {
+      "id": "singapore-2026-12-19",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "city": "Сингапур",
+      "country": "Сингапур",
+      "venue": "National Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://weverse.io/bts/notice/40721",
+      "description": "Четыре концерта по расписанию; в городе также проводилась программа BTS THE CITY ARIRANG."
+    },
+    {
+      "id": "singapore-2026-12-20",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
+      "city": "Сингапур",
+      "country": "Сингапур",
+      "venue": "National Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://weverse.io/bts/notice/40721",
+      "description": "Четыре концерта по расписанию; в городе также проводилась программа BTS THE CITY ARIRANG."
+    },
+    {
+      "id": "singapore-2026-12-22",
+      "date": "2026-12-22",
+      "endDate": "2026-12-22",
+      "city": "Сингапур",
+      "country": "Сингапур",
+      "venue": "National Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "past",
+      "url": "https://weverse.io/bts/notice/40721",
+      "description": "Четыре концерта по расписанию; в городе также проводилась программа BTS THE CITY ARIRANG."
+    },
+    {
+      "id": "jakarta-2026-12-26",
+      "date": "2026-12-26",
+      "endDate": "2026-12-26",
+      "city": "Джакарта",
+      "country": "Индонезия",
+      "venue": "Gelora Bung Karno Main Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://shop.weverse.io/en/shop/USD/artists/2/notices/14985",
+      "description": "Три официально объявленные даты; 29 декабря — дополнительный концерт."
+    },
+    {
+      "id": "jakarta-2026-12-27",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
+      "city": "Джакарта",
+      "country": "Индонезия",
+      "venue": "Gelora Bung Karno Main Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://shop.weverse.io/en/shop/USD/artists/2/notices/14985",
+      "description": "Три официально объявленные даты; 29 декабря — дополнительный концерт."
+    },
+    {
+      "id": "jakarta-2026-12-29",
+      "date": "2026-12-29",
+      "endDate": "2026-12-29",
+      "city": "Джакарта",
+      "country": "Индонезия",
+      "venue": "Gelora Bung Karno Main Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://weverse.io/bts/notice/36777",
+      "description": "Три официально объявленные даты; 29 декабря — дополнительный концерт."
+    },
+    {
+      "id": "melbourne-2027-02-10",
+      "date": "2027-02-10",
+      "endDate": "2027-02-10",
+      "city": "Мельбурн",
+      "country": "Австралия",
+      "venue": "Marvel Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://weverse.io/bts/notice/36364?hl=ko",
+      "description": "Три даты; 10 февраля добавлено организаторами."
+    },
+    {
+      "id": "melbourne-2027-02-12",
+      "date": "2027-02-12",
+      "endDate": "2027-02-12",
+      "city": "Мельбурн",
+      "country": "Австралия",
+      "venue": "Marvel Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три даты; 10 февраля добавлено организаторами."
+    },
+    {
+      "id": "melbourne-2027-02-13",
+      "date": "2027-02-13",
+      "endDate": "2027-02-13",
+      "city": "Мельбурн",
+      "country": "Австралия",
+      "venue": "Marvel Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три даты; 10 февраля добавлено организаторами."
+    },
+    {
+      "id": "sydney-2027-02-20",
+      "date": "2027-02-20",
+      "endDate": "2027-02-20",
+      "city": "Сидней",
+      "country": "Австралия",
+      "venue": "Accor Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Две объявленные даты в Австралии."
+    },
+    {
+      "id": "sydney-2027-02-21",
+      "date": "2027-02-21",
+      "endDate": "2027-02-21",
+      "city": "Сидней",
+      "country": "Австралия",
+      "venue": "Accor Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Две объявленные даты в Австралии."
+    },
+    {
+      "id": "hong-kong-2027-03-04",
+      "date": "2027-03-04",
+      "endDate": "2027-03-04",
+      "city": "Гонконг",
+      "country": "Китай",
+      "venue": "Kai Tak Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три объявленные даты на стадионе Kai Tak."
+    },
+    {
+      "id": "hong-kong-2027-03-06",
+      "date": "2027-03-06",
+      "endDate": "2027-03-06",
+      "city": "Гонконг",
+      "country": "Китай",
+      "venue": "Kai Tak Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три объявленные даты на стадионе Kai Tak."
+    },
+    {
+      "id": "hong-kong-2027-03-07",
+      "date": "2027-03-07",
+      "endDate": "2027-03-07",
+      "city": "Гонконг",
+      "country": "Китай",
+      "venue": "Kai Tak Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три объявленные даты на стадионе Kai Tak."
+    },
+    {
+      "id": "bulacan-2027-03-13",
+      "date": "2027-03-13",
+      "endDate": "2027-03-13",
+      "city": "Булакан",
+      "country": "Филиппины",
+      "venue": "Philippine Sports Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три объявленные даты; 16 марта — дополнительный концерт."
+    },
+    {
+      "id": "bulacan-2027-03-14",
+      "date": "2027-03-14",
+      "endDate": "2027-03-14",
+      "city": "Булакан",
+      "country": "Филиппины",
+      "venue": "Philippine Sports Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://ibighit.com/en/bts/tour/",
+      "description": "Три объявленные даты; 16 марта — дополнительный концерт."
+    },
+    {
+      "id": "bulacan-2027-03-16",
+      "date": "2027-03-16",
+      "endDate": "2027-03-16",
+      "city": "Булакан",
+      "country": "Филиппины",
+      "venue": "Philippine Sports Stadium",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://weverse.io/bts/notice/36777",
+      "description": "Три объявленные даты; 16 марта — дополнительный концерт."
+    },
+    {
+      "id": "sapporo-2027-03-27",
+      "date": "2027-03-27",
+      "endDate": "2027-03-27",
+      "city": "Саппоро",
+      "country": "Япония",
+      "venue": "Daiwa House PREMIST DOME (Sapporo Dome)",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://bts-official.jp/schedule/af560e061bf9",
+      "description": "Дополнительно объявленный японский этап тура, Хоккайдо."
+    },
+    {
+      "id": "sapporo-2027-03-28",
+      "date": "2027-03-28",
+      "endDate": "2027-03-28",
+      "city": "Саппоро",
+      "country": "Япония",
+      "venue": "Daiwa House PREMIST DOME (Sapporo Dome)",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://bts-official.jp/schedule/af560e061bf9",
+      "description": "Дополнительно объявленный японский этап тура, Хоккайдо."
+    },
+    {
+      "id": "tokyo-2027-04-08",
+      "date": "2027-04-08",
+      "endDate": "2027-04-08",
+      "city": "Токио",
+      "country": "Япония",
+      "venue": "MUFG Stadium (Japan National Stadium)",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://bts-official.jp/schedule/85dcdd6ab560",
+      "description": "Семь новых японских дат на Национальном стадионе."
+    },
+    {
+      "id": "tokyo-2027-04-10",
+      "date": "2027-04-10",
+      "endDate": "2027-04-10",
+      "city": "Токио",
+      "country": "Япония",
+      "venue": "MUFG Stadium (Japan National Stadium)",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://bts-official.jp/schedule/85dcdd6ab560",
+      "description": "Семь новых японских дат на Национальном стадионе."
+    },
+    {
+      "id": "tokyo-2027-04-11",
+      "date": "2027-04-11",
+      "endDate": "2027-04-11",
+      "city": "Токио",
+      "country": "Япония",
+      "venue": "MUFG Stadium (Japan National Stadium)",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://bts-official.jp/schedule/85dcdd6ab560",
+      "description": "Семь новых японских дат на Национальном стадионе."
+    },
+    {
+      "id": "tokyo-2027-04-24",
+      "date": "2027-04-24",
+      "endDate": "2027-04-24",
+      "city": "Токио",
+      "country": "Япония",
+      "venue": "MUFG Stadium (Japan National Stadium)",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://bts-official.jp/schedule/85dcdd6ab560",
+      "description": "Семь новых японских дат на Национальном стадионе."
+    },
+    {
+      "id": "tokyo-2027-04-25",
+      "date": "2027-04-25",
+      "endDate": "2027-04-25",
+      "city": "Токио",
+      "country": "Япония",
+      "venue": "MUFG Stadium (Japan National Stadium)",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://bts-official.jp/schedule/85dcdd6ab560",
+      "description": "Семь новых японских дат на Национальном стадионе."
+    },
+    {
+      "id": "tokyo-2027-04-27",
+      "date": "2027-04-27",
+      "endDate": "2027-04-27",
+      "city": "Токио",
+      "country": "Япония",
+      "venue": "MUFG Stadium (Japan National Stadium)",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://bts-official.jp/schedule/85dcdd6ab560",
+      "description": "Семь новых японских дат на Национальном стадионе."
+    },
+    {
+      "id": "tokyo-2027-04-28",
+      "date": "2027-04-28",
+      "endDate": "2027-04-28",
+      "city": "Токио",
+      "country": "Япония",
+      "venue": "MUFG Stadium (Japan National Stadium)",
+      "tour": "BTS WORLD TOUR ‘ARIRANG’",
+      "status": "upcoming",
+      "url": "https://bts-official.jp/schedule/85dcdd6ab560",
+      "description": "Семь новых японских дат на Национальном стадионе."
+    }
+  ],
+  "tours": [
+    {
+      "id": "red-bullet",
+      "name": "The Red Bullet",
+      "start": "2014",
+      "end": "2015",
+      "description": "Первый большой концертный цикл группы. В 2014 году BTS выступили в сеульском AX Hall, ныне YES24 Live Hall, открыв свою концертную историю.",
+      "url": "https://magazine.weverse.io/article/view/779?lang=en"
+    },
+    {
+      "id": "wake-up",
+      "name": "Wake Up: Open Your Eyes",
+      "start": "2015",
+      "end": "2015",
+      "description": "Первый японский гастрольный тур: шесть концертов в четырёх городах; выступление 11 февраля в Makuhari Messe позднее выпустили в записи.",
+      "url": "https://bts-official.jp/news/n758RZpH2jaw%3D"
+    },
+    {
+      "id": "hyyh",
+      "name": "The Most Beautiful Moment in Life on Stage",
+      "start": "2015",
+      "end": "2016",
+      "description": "Концертный цикл эпохи HYYH (화양연화) — истории юности, взросления и связи между участниками. Перенесённые с декабря 2015 года даты в Кобе были заново объявлены на март 2016-го.",
+      "url": "https://bts-official.jp/news/nmwH6ptmvVDU%3D"
+    },
+    {
+      "id": "hyyh-epilogue",
+      "name": "The Most Beautiful Moment in Life on Stage: Epilogue",
+      "start": "2016-05",
+      "end": "2016-08",
+      "description": "Азиатский концертный цикл, завершивший музыкальную эпоху HYYH. По данным японского официального сайта, 14 шоу охватили 10 городов.",
+      "url": "https://bts-official.jp/news/n3SRZ2-Uukr8%3D"
+    },
+    {
+      "id": "wings",
+      "name": "The Wings Tour",
+      "start": "2017-02-18",
+      "end": "2017",
+      "description": "Мировой тур в поддержку эпохи Wings; начался в сеульском Gocheok Sky Dome. В декабре 2017 года состоялся финал.",
+      "url": "https://bts-official.jp/news/nOqG0hNSSY_k%3D"
+    },
+    {
+      "id": "love-yourself",
+      "name": "Love Yourself",
+      "start": "2018-08",
+      "end": "2019",
+      "description": "Большой мировой концертный цикл по мотивам серии Love Yourself. Его стадионное продолжение Speak Yourself стало следующей вехой.",
+      "url": "https://bts-official.jp/schedule/sfaC3_oehFvM%3D"
+    },
+    {
+      "id": "speak-yourself",
+      "name": "Love Yourself: Speak Yourself",
+      "start": "2019-05",
+      "end": "2019-10-29",
+      "description": "Стадионное продолжение Love Yourself, включая Wembley и Rose Bowl. Концертный цикл завершился в Сеуле 29 октября 2019 года.",
+      "url": "https://bts-official.jp/schedule/sfaC3_oehFvM%3D"
+    },
+    {
+      "id": "map-of-the-soul",
+      "name": "Map of the Soul Tour — отменён",
+      "start": "2020",
+      "end": "2021",
+      "description": "Запланированный на 2020 год тур не состоялся: сначала даты отменяли или переносили из-за пандемии, в августе 2021 года BIGHIT объявил окончательную отмену.",
+      "url": "https://weverse.io/bts/notice/1478"
+    },
+    {
+      "id": "permission-to-dance",
+      "name": "Permission to Dance on Stage",
+      "start": "2021",
+      "end": "2022-04",
+      "description": "Возвращение к очным концертам после вынужденной паузы: Лос-Анджелес (ноябрь–декабрь 2021), Сеул и Лас-Вегас (2022). В 2025 году вышел концертный альбом.",
+      "url": "https://ibighit.com/legacy/bts/permission-to-dance-en.html"
+    },
+    {
+      "id": "yet-to-come",
+      "name": "Yet to Come in Busan",
+      "start": "2022-10-15",
+      "end": "2022-10-15",
+      "description": "Отдельное масштабное выступление в Пусане в поддержку заявки города на Всемирную выставку 2030, не мировой тур.",
+      "url": "https://weverse.io/bts/notice/9267"
+    },
+    {
+      "id": "dday",
+      "name": "SUGA | Agust D Tour ‘D-DAY’",
+      "start": "2023",
+      "end": "2023",
+      "description": "Первый сольный тур Юнги в образе Agust D. Финальная серия из трёх концертов прошла в сеульском KSPO DOME; их материалы изданы официально.",
+      "url": "https://weverse.io/bts/notice/19528?hl=en"
+    },
+    {
+      "id": "hope-on-stage",
+      "name": "j-hope Tour ‘HOPE ON THE STAGE’",
+      "start": "2025",
+      "end": "2025",
+      "description": "Первый сольный тур j-hope; официальный финал в Корее.",
+      "url": "https://weverse.io/bts/notice/26943"
+    },
+    {
+      "id": "runseokjin",
+      "name": "Jin — #RUNSEOKJIN_EP.TOUR",
+      "start": "2025",
+      "end": "2025",
+      "description": "Первый сольный мировой тур Джина, завершившийся концертами Encore на стадионе Incheon Munhak. В архиве Weverse есть официальные материалы.",
+      "url": "https://campaigns.weverse.io/WS280KP3U5?lang=EN"
+    },
+    {
+      "id": "arirang",
+      "name": "BTS WORLD TOUR ‘ARIRANG’",
+      "start": "2026-04-09",
+      "end": "2027-04-28",
+      "description": "Первый мировой тур полным составом после возвращения из армии. Анонсы включают Азию, Америку, Европу и Австралию; последняя из объявленных на 24 декабря 2026 года дат — 28 апреля 2027, Токио. Новые даты могут появиться.",
+      "url": "https://ibighit.com/en/bts/tour/"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 2013,
+      "title": "Начало истории",
+      "text": "Семеро участников дебютировали в июне под именем BTS. Первым релизом стал 2 Cool 4 Skool. Хип-хоп и темы школьной жизни задали тон начальной эпохе; появилась связь с фан-сообществом ARMY.",
+      "url": "https://bts.ibighit.com/kor/discography/detail/2_cool_4_school.html"
+    },
+    {
+      "year": 2014,
+      "title": "Первые собственные концерты",
+      "text": "BTS начали концертный цикл The Red Bullet в небольшом AX Hall в Сеуле. Спустя несколько лет группа будет собирать уже многотысячные стадионы.",
+      "url": "https://magazine.weverse.io/article/view/779?lang=en"
+    },
+    {
+      "year": 2015,
+      "title": "Юность — HYYH",
+      "text": "The Most Beautiful Moment in Life (화양연화) превратилась в музыкальную и визуальную историю о взрослении, дружбе и внутренних переживаниях.",
+      "url": "https://bts.ibighit.com/eng/discography/detail/hwayangyeonhwa-pt1.html"
+    },
+    {
+      "year": 2016,
+      "title": "Wings и признание",
+      "text": "Вышел Wings; на церемонии MAMA BTS завоевали Artist of the Year. Сложные сценические постановки становились важной частью выступлений группы.",
+      "url": "https://magazine.weverse.io/article/view/779?lang=en"
+    },
+    {
+      "year": 2017,
+      "title": "LOVE MYSELF и новые горизонты",
+      "text": "BTS и BIGHIT начали сотрудничать с UNICEF в кампании LOVE MYSELF против насилия и буллинга. В том же году группа впервые появилась на Billboard Music Awards и American Music Awards.",
+      "url": "https://www.unicef.org/press-releases/unicef-and-bts-celebrate-success-groundbreaking-love-myself-campaign"
+    },
+    {
+      "year": 2018,
+      "title": "Говорить своим голосом",
+      "text": "24 сентября RM выступил от лица BTS на Генеральной Ассамблее ООН при запуске инициативы Generation Unlimited. Речь была посвящена принятию себя и поиску собственного голоса.",
+      "url": "https://www.unicef.org/press-releases/we-have-learned-love-ourselves-so-now-i-urge-you-speak-yourself"
+    },
+    {
+      "year": 2019,
+      "title": "Стадионная эпоха Speak Yourself",
+      "text": "Мировой стадионный тур объединил поклонников от Лос-Анджелеса до лондонского Wembley и завершился в Сеуле.",
+      "url": "https://bts-official.jp/schedule/sfaC3_oehFvM%3D"
+    },
+    {
+      "year": 2020,
+      "title": "BE и новый масштаб",
+      "text": "В условиях пандемии BTS продолжали выпускать музыку и поддерживать связь с ARMY. Dynamite стал знаковым международным успехом, а BE отразил переживания того времени.",
+      "url": "https://www.grammy.com/news/bts-interview-2021-grammys-meet-the-first-time-grammy-nominee/"
+    },
+    {
+      "year": 2021,
+      "title": "Первая номинация Grammy",
+      "text": "Dynamite был номинирован в категории Best Pop Duo/Group Performance. В конце года BTS вернулись к очным концертам с Permission to Dance on Stage в Лос-Анджелесе.",
+      "url": "https://www.grammy.com/songs/dynamite/"
+    },
+    {
+      "year": 2022,
+      "title": "Proof, Пусан и новая глава",
+      "text": "10 июня вышла антология Proof; 15 октября группа выступила в Пусане. Затем лейбл сообщил о планах каждого участника выполнить обязательную службу, сохраняя курс на возвращение в полном составе.",
+      "url": "https://weverse.io/bts/notice/9371"
+    },
+    {
+      "year": 2023,
+      "title": "Десять лет вместе",
+      "text": "Десятилетие дебюта стало временем подведения итогов, сольных проектов и новых способов рассказать историю BTS. В декабре стартовал документальный сериал BTS Monuments: Beyond The Star.",
+      "url": "https://press.disneyplus.com/news/disney-plus-bts-monuments-beyond-the-star-debuts-december-20"
+    },
+    {
+      "year": 2024,
+      "title": "Связь с ARMY не прерывается",
+      "text": "Даже в период индивидуальных проектов и службы участников продолжалась кампания LOVE MYSELF; BTS и UNICEF расширили поддержку психического здоровья молодых людей.",
+      "url": "https://www.unicef.org/bts-and-unicef-celebrate-love-myself-campaign-renewed-support-unicefs-onmymind-initiative"
+    },
+    {
+      "year": 2025,
+      "title": "Снова семь",
+      "text": "К июню участники завершали службу; 21 июня Юнги лично сообщил фанатам о завершении обязательной социальной службы. Ожидание нового группового этапа подходит к концу.",
+      "url": "https://weverse.io/bts/artist/1-160802801"
+    },
+    {
+      "year": 2026,
+      "title": "ARIRANG — возвращение",
+      "text": "20 марта вышел пятый студийный альбом ARIRANG, а 21 марта состоялось выступление на сеульской площади Кванхвамун. 9 апреля стартовал новый мировой тур.",
+      "url": "https://www.netflix.com/tudum/articles/bts-live-concert-documentary-release-date-news"
+    },
+    {
+      "year": 2027,
+      "title": "Продолжение ARIRANG",
+      "text": "В официальном расписании — Австралия, Гонконг, Филиппины, а также дополнительно объявленные концерты в Японии. Это планы на будущий год, а не отчёт о прошедших событиях.",
+      "url": "https://weverse.io/bts/notice/41770?hl=zh-tw"
+    }
+  ],
+  "links": [
+    {
+      "title": "BIGHIT MUSIC — BTS",
+      "category": "Официальное",
+      "year": 2026,
+      "description": "Профили участников и официальный каталог группы.",
+      "url": "https://ibighit.com/en/bts/"
+    },
+    {
+      "title": "ARIRANG — расписание мирового тура",
+      "category": "Концерты",
+      "year": 2026,
+      "description": "Официальные даты и площадки. Перед поездкой сверяйте актуальные анонсы и продажу билетов.",
+      "url": "https://ibighit.com/en/bts/tour/"
+    },
+    {
+      "title": "Weverse Spot: ARIRANG",
+      "category": "Концерты",
+      "year": 2026,
+      "description": "Официальный гид по городам и событиям тура.",
+      "url": "https://spot.weverse.io/tour/bts-world-tour-arirang"
+    },
+    {
+      "title": "Сингапур — BTS THE CITY ARIRANG",
+      "category": "Концерты",
+      "year": 2026,
+      "description": "Памятный официальный гид по декабрьским концертам и фан-событиям города.",
+      "url": "https://weverse.io/bts/notice/40721"
+    },
+    {
+      "title": "ARIRANG — репортаж о туре",
+      "category": "Статьи",
+      "year": 2026,
+      "description": "Weverse Magazine о постановке концертов и творческом замысле тура.",
+      "url": "https://magazine.weverse.io/article/view/1899?artist=BTS&lang=en"
+    },
+    {
+      "title": "BTS: THE RETURN",
+      "category": "Документальное",
+      "year": 2026,
+      "description": "Документальный фильм о возвращении группы и записи ARIRANG. Внешняя страница Netflix; требуется подписка и региональная доступность.",
+      "url": "https://www.netflix.com/title/82158609"
+    },
+    {
+      "title": "BTS THE COMEBACK LIVE | ARIRANG",
+      "category": "Концерты",
+      "year": 2026,
+      "description": "Официальный материал Netflix о выступлении 21 марта на площади Кванхвамун. Внешняя страница, доступ зависит от подписки и региона.",
+      "url": "https://www.netflix.com/tudum/features/how-to-watch-bts-the-comeback-live-on-netflix-date-time"
+    },
+    {
+      "title": "BANGTANTV",
+      "category": "Видео",
+      "year": 2026,
+      "description": "Официальный YouTube-канал: сценические материалы, короткие BANGTAN BOMB, влоги, интервью и BTS EPISODE. Ссылка открывает YouTube.",
+      "url": "https://www.youtube.com/channel/UCLkAepWjdylmXSltofFvsYQ"
+    },
+    {
+      "title": "BTS Community Media",
+      "category": "Видео",
+      "year": 2026,
+      "description": "Официальная медиатека Weverse с клипами, влогами и интервью; часть материалов может требовать входа или покупки.",
+      "url": "https://weverse.io/bts/media?hl=en"
+    },
+    {
+      "title": "BTS in Toronto — EP. 1",
+      "category": "Шоу",
+      "year": 2026,
+      "description": "Первый выпуск серии о поездке BTS в Торонто. Официальная страница Weverse.",
+      "url": "https://weverse.io/bts/media/3-242207484"
+    },
+    {
+      "title": "BTS in Toronto — EP. 2",
+      "category": "Шоу",
+      "year": 2026,
+      "description": "Вторая серия о приключениях участников в Торонто.",
+      "url": "https://weverse.io/bts/media/3-242310070"
+    },
+    {
+      "title": "ARIRANG in Europe — Sketch",
+      "category": "Закулисье",
+      "year": 2026,
+      "description": "Официальный взгляд за кулисы европейского этапа тура.",
+      "url": "https://weverse.io/bts/media/1-180638414"
+    },
+    {
+      "title": "10 Years & 10 Things That Changed the World",
+      "category": "Статьи",
+      "year": 2023,
+      "description": "Большой интерактивный материал Weverse Magazine о десятилетии BTS и развитии их творчества.",
+      "url": "https://magazine.weverse.io/article/view/779?lang=en"
+    },
+    {
+      "title": "BTS Monuments: Beyond The Star",
+      "category": "Документальное",
+      "year": 2023,
+      "description": "Восьмисерийный документальный проект Disney+ о десяти годах группы. Информация от правообладателя; просмотр зависит от подписки и региона.",
+      "url": "https://press.disneyplus.com/news/disney-plus-bts-monuments-beyond-the-star-debuts-december-20"
+    },
+    {
+      "title": "SUGA: интервью к релизу Proof",
+      "category": "Интервью",
+      "year": 2022,
+      "description": "Юнги рассказывает о работе над антологией, возвращении к ранним записям и отношении к поклонникам. Официальное интервью Weverse Magazine.",
+      "url": "https://magazine.weverse.io/article/view/435?lang=en"
+    },
+    {
+      "title": "BTS Proof — интервью и фотографии",
+      "category": "Интервью",
+      "year": 2022,
+      "description": "Официальная публикация с материалами релизного цикла Proof и переходами к интервью участников.",
+      "url": "https://magazine.weverse.io/article/view/439?artist=BTS&lang=en"
+    },
+    {
+      "title": "Run BTS! — первый выпуск",
+      "category": "Шоу",
+      "year": 2015,
+      "description": "Начало развлекательного шоу с заданиями, играми и совместными приключениями участников.",
+      "url": "https://weverse.io/bts/media/4-104694022"
+    },
+    {
+      "title": "Run BTS — как создаётся шоу",
+      "category": "Статьи",
+      "year": 2021,
+      "description": "Weverse Magazine о развитии Run BTS, экспериментах с форматами и работе съёмочной команды.",
+      "url": "https://magazine.weverse.io/article/view/109?artist=1&category=6&lang=en&query="
+    },
+    {
+      "title": "BTS — интервью перед Grammy",
+      "category": "Интервью",
+      "year": 2021,
+      "description": "Разговор с участниками перед их первой номинацией Grammy.",
+      "url": "https://www.grammy.com/news/bts-interview-2021-grammys-meet-the-first-time-grammy-nominee/"
+    },
+    {
+      "title": "LOVE MYSELF — BTS и UNICEF",
+      "category": "Статьи",
+      "year": 2024,
+      "description": "Официальная информация о благотворительном сотрудничестве и влиянии кампании на молодых людей.",
+      "url": "https://www.unicef.org/bts-and-unicef-celebrate-love-myself-campaign-renewed-support-unicefs-onmymind-initiative"
+    },
+    {
+      "title": "BTS — Grammy Awards & Nominations",
+      "category": "Официальное",
+      "year": 2026,
+      "description": "Профиль группы и история номинаций на сайте Recording Academy.",
+      "url": "https://www.grammy.com/artists/bts/287749/"
+    }
+  ]
+}

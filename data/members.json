@@ -1,0 +1,720 @@
+[
+  {
+    "id": "rm",
+    "name": "RM",
+    "realName": "Ким Намджун",
+    "korean": "김남준",
+    "birth": "1994-09-12",
+    "birthplace": "Ильсан, Республика Корея",
+    "roles": [
+      "Лидер",
+      "Рэпер",
+      "Автор песен",
+      "Продюсер"
+    ],
+    "intro": "Лидер BTS, который соединяет хип-хоп, современное искусство и личные размышления о мире.",
+    "bio": [
+      "Намджун присоединился к будущей группе одним из первых и стал её лидером. В составе BTS он работает над рэп-партиями и созданием песен. Его публичные выступления от лица команды давно стали частью истории группы.",
+      "В 2018 году на мероприятии ООН, посвящённом благополучию молодёжи, RM говорил о принятии себя и праве каждого человека на собственный голос. Он рассказал о своём детстве в Ильсане и призвал молодёжь не стесняться своей истории.",
+      "За пределами сцены Намджун увлечён визуальным искусством, в особенности корейской живописью. В Indigo он объединил размышления о взрослении, интерес к искусству и сотрудничество с музыкантами разных направлений. Right Place, Wrong Person исследует чувство неуместности и поиска себя в пространстве чужих ожиданий."
+    ],
+    "milestones": [
+      {
+        "year": 2013,
+        "title": "Дебют BTS",
+        "text": "Начал официальную карьеру в качестве лидера и рэпера группы."
+      },
+      {
+        "year": 2018,
+        "title": "Обращение в ООН",
+        "text": "Представил BTS на мероприятии UNICEF о поддержке молодёжи и рассказал о принятии себя."
+      },
+      {
+        "year": 2022,
+        "title": "Indigo",
+        "text": "2 декабря вышел первый официальный сольный альбом с разными приглашёнными артистами."
+      },
+      {
+        "year": 2024,
+        "title": "Right Place, Wrong Person",
+        "text": "24 мая представил второй официальный сольный альбом, в котором продолжил поиск собственного художественного языка."
+      }
+    ],
+    "solo": [
+      {
+        "title": "Indigo",
+        "year": 2022,
+        "kind": "Альбом",
+        "url": "https://weverse.io/bts/notice/9917"
+      },
+      {
+        "title": "Right Place, Wrong Person",
+        "year": 2024,
+        "kind": "Альбом",
+        "url": "https://weverse.io/bts/notice/19131"
+      },
+      {
+        "title": "mono.",
+        "year": 2018,
+        "kind": "Микстейп",
+        "url": "https://ibighit.com/ko/bts/discography/rm"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UNICEF — речь RM и рассказ о детстве",
+        "url": "https://www.unicef.org/press-releases/we-have-learned-love-ourselves-so-now-i-urge-you-speak-yourself"
+      },
+      {
+        "label": "Koreana — профиль",
+        "url": "https://www.koreana.or.kr/koreana/na/ntt/selectNttInfo.do?bbsId=1114&langTy=KOR&mi=1544&nttSn=52103"
+      },
+      {
+        "label": "Weverse Magazine — искусство глазами RM",
+        "url": "https://magazine.weverse.io/article/view/120?artist=BTS&lang=en"
+      },
+      {
+        "label": "Weverse Magazine — как создавался Indigo",
+        "url": "https://magazine.weverse.io/article/view/600?lang=en"
+      },
+      {
+        "label": "BIGHIT MUSIC — дискография RM",
+        "url": "https://ibighit.com/en/bts/discography/rm"
+      }
+    ],
+    "facts": [
+      {
+        "title": "Намджун на двух колёсах",
+        "text": "В интервью 2021 года RM рассказал, что велосипедные прогулки помогают ему отвлечься от ожиданий и привычного давления. Это личное ощущение стало основой проекта Bicycle, представленного на FESTA.",
+        "url": "https://magazine.weverse.io/article/view/213?lang=en"
+      },
+      {
+        "title": "Картина из студии — на обложке",
+        "text": "В оформлении Indigo использована работа корейского художника Юн Хёнгына. Намджун не только посещает выставки: по данным Weverse Magazine, он предоставлял скульптуру из своей коллекции для экспозиции.",
+        "url": "https://magazine.weverse.io/article/view/632?artist=1&lang=en"
+      },
+      {
+        "title": "Не фильтр, а цианотипия",
+        "text": "Дизайнеры Indigo рассказали, что часть синего оформления создавалась с помощью цианотипии — исторической фотографической технологии, дающей характерный синий отпечаток. Цвет здесь буквально сформирован аналоговым процессом.",
+        "url": "https://magazine.weverse.io/article/view/639?artist=BTS&lang=en"
+      }
+    ]
+  },
+  {
+    "id": "jin",
+    "name": "Jin",
+    "realName": "Ким Сокджин",
+    "korean": "김석진",
+    "birth": "1992-12-04",
+    "birthplace": "Провинция Кёнгидо, Республика Корея",
+    "roles": [
+      "Вокалист",
+      "Автор песен"
+    ],
+    "intro": "Старший участник BTS, артист с выразительным вокалом и замечательным чувством юмора.",
+    "bio": [
+      "Сокджин — самый старший из семерых участников. В BTS он выделяется эмоциональным вокалом, а вне сцены часто запоминается зрителям своей самоиронией. Среди поклонников давно известно его шутливое представление себя как Worldwide Handsome.",
+      "Его официальный сольный сингл The Astronaut вышел в 2022 году. После завершения службы в 2024 году Джин продолжил самостоятельную карьеру: в первом альбоме Happy он сосредоточился на теме счастья и поп-роковом звучании.",
+      "В Echo Джин развил более разнообразный подход к вокалу и рассказал о человеческих отношениях и обыденных переживаниях. В 2025 году он отправился в первый сольный мировой фан-концертный тур #RUNSEOKJIN_EP.TOUR."
+    ],
+    "milestones": [
+      {
+        "year": 2013,
+        "title": "Начало пути",
+        "text": "Дебютировал в BTS как один из вокалистов."
+      },
+      {
+        "year": 2022,
+        "title": "The Astronaut",
+        "text": "Первый официальный сольный сингл."
+      },
+      {
+        "year": 2024,
+        "title": "Happy",
+        "text": "15 ноября выпустил первый сольный альбом."
+      },
+      {
+        "year": 2025,
+        "title": "Echo и мировой тур",
+        "text": "16 мая вышел второй сольный альбом. В том же году состоялся первый самостоятельный мировой тур с фан-концертами."
+      }
+    ],
+    "solo": [
+      {
+        "title": "The Astronaut",
+        "year": 2022,
+        "kind": "Сингл",
+        "url": "https://ibighit.com/legacy/jin/astronaut-en.html"
+      },
+      {
+        "title": "Happy",
+        "year": 2024,
+        "kind": "Мини-альбом",
+        "url": "https://ibighit.com/legacy/jin/happy-en.html"
+      },
+      {
+        "title": "Echo",
+        "year": 2025,
+        "kind": "Мини-альбом",
+        "url": "https://ibighit.com/legacy/jin/echo-en.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Koreana — профиль",
+        "url": "https://www.koreana.or.kr/koreana/na/ntt/selectNttInfo.do?bbsId=1114&langTy=KOR&mi=1544&nttSn=52103"
+      },
+      {
+        "label": "BIGHIT MUSIC — Happy",
+        "url": "https://ibighit.com/legacy/jin/happy-en.html"
+      },
+      {
+        "label": "Weverse Magazine — развитие сольной карьеры",
+        "url": "https://magazine.weverse.io/article/view/1476?lang=en"
+      },
+      {
+        "label": "Weverse — объявление сольного тура",
+        "url": "https://weverse.io/bts/notice/26462"
+      },
+      {
+        "label": "BIGHIT MUSIC — дискография Jin",
+        "url": "https://ibighit.com/en/bts/discography/jin"
+      }
+    ],
+    "facts": [
+      {
+        "title": "Тунец, которого всё-таки поймали",
+        "text": "Замысел Super Tuna родился из желания Джина отправиться на рыбалку с продюсером BUMZU. Они дорабатывали идею прямо на рыбалке, а самым неожиданным результатом поездки стал настоящий тунец, пойманный самим Джином.",
+        "url": "https://magazine.weverse.io/article/view/355?artist=BTS&lang=en"
+      },
+      {
+        "title": "Космический друг Wootteo",
+        "text": "Джин представил персонажа Wootteo в период The Astronaut. По его объяснению, он задумал маленького героя как способ дать поклонникам образ, который можно рисовать и с которым легко ассоциировать артиста.",
+        "url": "https://magazine.weverse.io/article/view/571?artist=BTS&lang=en"
+      },
+      {
+        "title": "Игрок и кулинар",
+        "text": "В In the SOOP Джин готовил для участников группы, а среди их совместных настольных игр была The Resistance: Avalon. Он рассказывал, что играет в неё и в компании давних друзей.",
+        "url": "https://magazine.weverse.io/article/view/508?lang=en"
+      }
+    ]
+  },
+  {
+    "id": "suga",
+    "name": "SUGA",
+    "realName": "Мин Юнги",
+    "korean": "민윤기",
+    "birth": "1993-03-09",
+    "birthplace": "Тэгу, Республика Корея",
+    "roles": [
+      "Рэпер",
+      "Автор песен",
+      "Продюсер"
+    ],
+    "intro": "Мин Юнги — участник BTS, самостоятельный хип-хоп-артист Agust D и продюсер. Три творческих имени, один человек.",
+    "bio": [
+      "Юнги вырос в Тэгу. Музыка стала важной частью его жизни ещё до дебюта: в Сеул он приехал заниматься созданием песен, а не только выступлениями. В BTS он пишет и исполняет рэп, участвует в создании музыки и в работе над записями.",
+      "В интервью Weverse Юнги объяснил, что различает свои творческие роли: SUGA — участник BTS, Agust D — имя для его личных хип-хоп-проектов, а подпись by SUGA связана с продюсерской работой. Он работает и с другими исполнителями; например, в 2022 году сотрудничал с PSY над That That, выступив также в качестве приглашённого артиста.",
+      "Сольная трилогия Agust D, D-2 и D-DAY охватывает разные этапы его творческой биографии. В ней Юнги обращается к прошлому, взрослению, отношениям между людьми и вопросу о том, что значит быть артистом. D-DAY вышел 21 апреля 2023 года и завершил эту трилогию.",
+      "В 2023 году Юнги первым среди участников BTS провёл сольный мировой тур. В его концертной концепции использовались разные образы и сценическое пространство, которое менялось по ходу выступления. Фанатам, желающим узнать о процессе создания сольных работ подробнее, можно начать с официального отчёта Weverse Magazine о туре и авторского интервью Юнги."
+    ],
+    "milestones": [
+      {
+        "year": 2010,
+        "title": "Из Тэгу в Сеул",
+        "text": "Переехал в Сеул, чтобы продолжить музыкальный путь."
+      },
+      {
+        "year": 2013,
+        "title": "Дебют BTS",
+        "text": "Начал карьеру как рэпер и участник команды."
+      },
+      {
+        "year": 2016,
+        "title": "Agust D",
+        "text": "Первый микстейп под собственным сольным псевдонимом."
+      },
+      {
+        "year": 2020,
+        "title": "D-2",
+        "text": "Второй микстейп, продолжение личной творческой истории."
+      },
+      {
+        "year": 2022,
+        "title": "Продюсерское сотрудничество",
+        "text": "Совместная работа с PSY над That That; опыт, который Юнги подробно обсуждал в интервью."
+      },
+      {
+        "year": 2023,
+        "title": "D-DAY и мировой тур",
+        "text": "21 апреля выпустил первый официальный сольный альбом, а затем стал первым участником BTS с самостоятельным мировым туром."
+      }
+    ],
+    "solo": [
+      {
+        "title": "Agust D",
+        "year": 2016,
+        "kind": "Микстейп",
+        "url": "https://magazine.weverse.io/article/view/700?artist=BTS&category=6&lang=en"
+      },
+      {
+        "title": "D-2",
+        "year": 2020,
+        "kind": "Микстейп",
+        "url": "https://ibighit.com/ko/bts/discography/suga"
+      },
+      {
+        "title": "D-DAY",
+        "year": 2023,
+        "kind": "Альбом",
+        "url": "https://weverse.io/bts/notice/12973"
+      },
+      {
+        "title": "SUGA | Agust D TOUR D-DAY",
+        "year": 2023,
+        "kind": "Концертный проект",
+        "url": "https://magazine.weverse.io/article/view/819?lang=en"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Koreana — профиль Мин Юнги",
+        "url": "https://www.koreana.or.kr/koreana/na/ntt/selectNttInfo.do?bbsId=1114&langTy=KOR&mi=1544&nttSn=52103"
+      },
+      {
+        "label": "Weverse Magazine — интервью о трёх творческих ролях",
+        "url": "https://magazine.weverse.io/article/view/214?artist=BTS&lang=en"
+      },
+      {
+        "label": "Weverse Magazine — SUGA-продюсер",
+        "url": "https://magazine.weverse.io/article/view/275?artist=BTS&lang=en"
+      },
+      {
+        "label": "Weverse Magazine — трилогия Agust D",
+        "url": "https://magazine.weverse.io/article/view/700?artist=BTS&category=6&lang=en"
+      },
+      {
+        "label": "Weverse Magazine — разговор о сотрудничестве с PSY",
+        "url": "https://magazine.weverse.io/article/view/435?artist=BTS&lang=en"
+      },
+      {
+        "label": "Weverse Magazine — репортаж о туре D-DAY",
+        "url": "https://magazine.weverse.io/article/view/819?lang=en"
+      },
+      {
+        "label": "BIGHIT MUSIC — дискография SUGA",
+        "url": "https://ibighit.com/en/bts/discography/suga"
+      }
+    ],
+    "facts": [
+      {
+        "title": "Прослушивание не по шаблону",
+        "text": "На раннем прослушивании в Big Hit Юнги, по рассказу в Weverse Magazine, не ограничился предложенным материалом: он переделал бит и предложил собственную аранжировку.",
+        "url": "https://magazine.weverse.io/article/view/275?artist=BTS&lang=en"
+      },
+      {
+        "title": "Гитара как новое пространство",
+        "text": "В интервью 2021 года о создании BE Юнги рассказал, что начал осваивать гитару и увидел в инструменте дополнительную возможность для написания песен. Его особенно вдохновляли музыканты, которые выходили на сцену со своими гитарами.",
+        "url": "https://magazine.weverse.io/article/view/96?artist=BTS&lang=en"
+      },
+      {
+        "title": "Ведущий SUCHWITA",
+        "text": "В собственном разговорном шоу Юнги принимал не только коллег по BTS, но и других исполнителей, актёров и телеведущих. Создатели программы объясняли её формат желанием Юнги пообщаться с людьми из разных профессий.",
+        "url": "https://magazine.weverse.io/article/view/828?lang=en"
+      },
+      {
+        "title": "Визит IU с условием",
+        "text": "Команда SUCHWITA рассказала, что IU согласилась стать гостем программы, если выпуск её собственного шоу Palette с Юнги наберёт 10 миллионов просмотров. Впоследствии встреча состоялась, несмотря на плотный график обоих артистов.",
+        "url": "https://magazine.weverse.io/article/view/990?artist=BTS&lang=en"
+      }
+    ]
+  },
+  {
+    "id": "jhope",
+    "name": "j-hope",
+    "realName": "Чон Хосок",
+    "korean": "정호석",
+    "birth": "1994-02-18",
+    "birthplace": "Кванджу, Республика Корея",
+    "roles": [
+      "Танцор",
+      "Рэпер",
+      "Автор песен"
+    ],
+    "intro": "Хосок принёс в BTS опыт уличного танца, точную хореографию и большое сценическое мастерство.",
+    "bio": [
+      "Хосок родом из Кванджу, где сформировалась его связь с уличным танцем. В BTS его мастерство помогает создавать выразительную и синхронную хореографию, а рэп-партии и сольные работы раскрывают другие стороны его таланта.",
+      "После микстейпа Hope World он выпустил Jack In The Box, первый официальный сольный альбом. Этот проект стал возможностью отойти от привычного образа и поработать с более контрастной эстетикой. В 2024 году он вновь обратился к собственным танцевальным истокам в HOPE ON THE STREET VOL.1.",
+      "Сопутствующий документальный проект HOPE ON THE STREET посвящён истории танца и людям, которые вдохновляли Хосока. Съёмки в нескольких городах помогли соединить личный путь артиста с культурой стрит-данса. В 2025 году он выступал с сольным туром HOPE ON THE STAGE."
+    ],
+    "milestones": [
+      {
+        "year": 2013,
+        "title": "В составе BTS",
+        "text": "Дебютировал как рэпер и танцор группы."
+      },
+      {
+        "year": 2018,
+        "title": "Hope World",
+        "text": "Выпустил сольный микстейп."
+      },
+      {
+        "year": 2022,
+        "title": "Jack In The Box",
+        "text": "15 июля состоялся цифровой релиз первого сольного альбома."
+      },
+      {
+        "year": 2024,
+        "title": "HOPE ON THE STREET",
+        "text": "29 марта вышел специальный альбом, связанный с одноимённым шестисерийным документальным проектом."
+      },
+      {
+        "year": 2025,
+        "title": "HOPE ON THE STAGE",
+        "text": "Состоялся сольный концертный тур."
+      }
+    ],
+    "solo": [
+      {
+        "title": "Hope World",
+        "year": 2018,
+        "kind": "Микстейп",
+        "url": "https://ibighit.com/ja/bts/discography/j-hope/detail/hope-world"
+      },
+      {
+        "title": "Jack In The Box",
+        "year": 2022,
+        "kind": "Альбом",
+        "url": "https://weverse.io/bts/notice/89"
+      },
+      {
+        "title": "HOPE ON THE STREET VOL.1",
+        "year": 2024,
+        "kind": "Специальный альбом",
+        "url": "https://bts.ibighit.com/eng/discography/j-hope/detail/hope-on-the-street/index.html"
+      },
+      {
+        "title": "HOPE ON THE STAGE",
+        "year": 2025,
+        "kind": "Концертный проект",
+        "url": "https://weverse.io/bts/notice/32395"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Koreana — профиль",
+        "url": "https://www.koreana.or.kr/koreana/na/ntt/selectNttInfo.do?bbsId=1114&langTy=KOR&mi=1544&nttSn=52103"
+      },
+      {
+        "label": "BIGHIT MUSIC — HOPE ON THE STREET",
+        "url": "https://bts.ibighit.com/eng/discography/j-hope/detail/hope-on-the-street/index.html"
+      },
+      {
+        "label": "Weverse — выпуск Jack In The Box",
+        "url": "https://weverse.io/bts/notice/89"
+      },
+      {
+        "label": "BIGHIT MUSIC — дискография j-hope",
+        "url": "https://ibighit.com/en/bts/discography/j-hope"
+      }
+    ],
+    "facts": [
+      {
+        "title": "Танцевальные техники из юности",
+        "text": "Ещё в ранние годы занятий стрит-дансом Хосок осваивал boogaloo и king tut. Это техники с акцентом на характерные движения корпуса и геометрические линии рук.",
+        "url": "https://magazine.weverse.io/article/view/675?lang=en"
+      },
+      {
+        "title": "Три языка в одной коллаборации",
+        "text": "В проекте Chicken Noodle Soup Хосок сотрудничал с Becky G. Корейский, испанский и английский соединились в одной работе; для обоих исполнителей она стала способом отдать дань танцевальной культуре, из которой вырос оригинал.",
+        "url": "https://magazine.weverse.io/article/view/259?artist=BTS&lang=en"
+      },
+      {
+        "title": "Возвращение к своему наставнику",
+        "text": "Для документального проекта HOPE ON THE STREET Хосок отправился в Осаку, Сеул, Париж, Нью-Йорк и Кванджу вместе со своим бывшим преподавателем, чемпионом по поппингу Boogaloo Kin.",
+        "url": "https://bts.ibighit.com/eng/discography/j-hope/detail/hope-on-the-street/index.html"
+      }
+    ]
+  },
+  {
+    "id": "jimin",
+    "name": "Jimin",
+    "realName": "Пак Чимин",
+    "korean": "박지민",
+    "birth": "1995-10-13",
+    "birthplace": "Пусан, Республика Корея",
+    "roles": [
+      "Вокалист",
+      "Танцор",
+      "Автор песен"
+    ],
+    "intro": "Особенное соединение вокала и пластики: Чимин рассказывает истории не только голосом, но и движением.",
+    "bio": [
+      "Чимин родился в Пусане, изучал танец в школе искусств. В составе BTS он сочетает вокальные партии с хореографией, уделяя внимание не только технике, но и выражению эмоций через движение.",
+      "В 2023 году он выпустил свой первый официальный сольный альбом FACE. В центре проекта — личный опыт и поиск себя. Сингл Like Crazy принёс ему историческое достижение: Чимин стал первым южнокорейским сольным артистом, занявшим первое место в Billboard Hot 100.",
+      "В MUSE Чимин сместил акцент на поиск вдохновения и переживания, связанные с любовью. В работе над альбомом он участвовал как творческий соавтор, а продюсеры подчёркивали его внимание к сценическому исполнению и тренировкам."
+    ],
+    "milestones": [
+      {
+        "year": 2013,
+        "title": "Дебют BTS",
+        "text": "Начал официальную карьеру как вокалист и танцор."
+      },
+      {
+        "year": 2023,
+        "title": "FACE",
+        "text": "24 марта вышел первый официальный сольный альбом; Like Crazy поднялся на первую строку Hot 100."
+      },
+      {
+        "year": 2024,
+        "title": "MUSE",
+        "text": "19 июля представил второй сольный альбом."
+      }
+    ],
+    "solo": [
+      {
+        "title": "FACE",
+        "year": 2023,
+        "kind": "Мини-альбом",
+        "url": "https://ibighit.com/legacy/jimin/face-en.html"
+      },
+      {
+        "title": "MUSE",
+        "year": 2024,
+        "kind": "Альбом",
+        "url": "https://ibighit.com/legacy/jimin/muse-en.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Koreana — профиль",
+        "url": "https://www.koreana.or.kr/koreana/na/ntt/selectNttInfo.do?bbsId=1114&langTy=KOR&mi=1544&nttSn=52103"
+      },
+      {
+        "label": "Billboard — сольные достижения Jimin",
+        "url": "https://ca.billboard.com/music/music-news/bts-jimin-second-solo-album-muse-release-date-announced-1235711289/"
+      },
+      {
+        "label": "Weverse Magazine — интервью продюсеров MUSE",
+        "url": "https://magazine.weverse.io/article/view/1170?lang=en"
+      },
+      {
+        "label": "BIGHIT MUSIC — дискография Jimin",
+        "url": "https://ibighit.com/en/bts/discography/jimin"
+      }
+    ],
+    "facts": [
+      {
+        "title": "Куртка из эпохи стажёров",
+        "text": "В интервью к выходу Butter Чимин вспомнил кожаную куртку, которую старшие участники передали ему ещё в период подготовки к дебюту. Он показал эту памятную вещь и в праздничной программе ARMY Corner Store к восьмилетию группы.",
+        "url": "https://magazine.weverse.io/article/view/215?lang=en"
+      },
+      {
+        "title": "Мелодия возникла в студии",
+        "text": "Продюсер Pdogg рассказал, что идея для вступления к альбому FACE появилась, когда Чимин просто сел за клавишный инструмент в студии. Процесс создания альбома задокументирован в Jimin’s Production Diary.",
+        "url": "https://magazine.weverse.io/article/view/1170?lang=en"
+      },
+      {
+        "title": "Два разных альбомных настроения",
+        "text": "По словам команды продюсеров, часть будущего материала MUSE первоначально создавалась одновременно с FACE. Композиции разделили на два релиза, потому что более светлый характер второго проекта не сочетался с темами первого.",
+        "url": "https://magazine.weverse.io/article/view/1170?artist=BTS&lang=en"
+      }
+    ]
+  },
+  {
+    "id": "v",
+    "name": "V",
+    "realName": "Ким Тэхён",
+    "korean": "김태형",
+    "birth": "1995-12-30",
+    "birthplace": "Тэгу, Республика Корея",
+    "roles": [
+      "Вокалист",
+      "Автор песен",
+      "Актёр"
+    ],
+    "intro": "Тэхён узнаваем по глубокому тембру, любви к джазу и особому вниманию к фотографической эстетике.",
+    "bio": [
+      "Тэхён — один из вокалистов BTS. В сценическом образе V заметна любовь к визуальным деталям, выразительным жестам и работе с настроением. Он также интересуется джазом и классическим музыкальным кино.",
+      "В 2016 году Тэхён сыграл Хансона в корейской исторической дораме Hwarang: The Poet Warrior Youth. Эта роль показала его за пределами привычного концертного формата.",
+      "Первый сольный альбом Layover вышел 8 сентября 2023 года. Камерная атмосфера и влияние соула 1970-х помогли раскрыть индивидуальный тембр V. Следующий цифровой сингл FRI(END)S вышел в марте 2024 года."
+    ],
+    "milestones": [
+      {
+        "year": 2013,
+        "title": "Дебют BTS",
+        "text": "Начал карьеру как вокалист группы."
+      },
+      {
+        "year": 2016,
+        "title": "Hwarang",
+        "text": "Сыграл Хансона в исторической дораме канала KBS."
+      },
+      {
+        "year": 2023,
+        "title": "Layover",
+        "text": "8 сентября выпустил первый сольный альбом."
+      },
+      {
+        "year": 2024,
+        "title": "FRI(END)S",
+        "text": "15 марта представил новый цифровой сингл."
+      }
+    ],
+    "solo": [
+      {
+        "title": "Layover",
+        "year": 2023,
+        "kind": "Мини-альбом",
+        "url": "https://weverse.io/bts/notice/14760"
+      },
+      {
+        "title": "FRI(END)S",
+        "year": 2024,
+        "kind": "Сингл",
+        "url": "https://ibighit.com/legacy/v/friends-en.html"
+      },
+      {
+        "title": "Hwarang: The Poet Warrior Youth",
+        "year": 2016,
+        "kind": "Актёрская работа",
+        "url": "https://kbsworld.kbs.co.kr/program/view.php?pg_seq=1077"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Koreana — профиль",
+        "url": "https://www.koreana.or.kr/koreana/na/ntt/selectNttInfo.do?bbsId=1114&langTy=KOR&mi=1544&nttSn=52103"
+      },
+      {
+        "label": "KBS World — Hwarang",
+        "url": "https://kbsworld.kbs.co.kr/program/view.php?pg_seq=1077"
+      },
+      {
+        "label": "Weverse Magazine — визуальный мир V",
+        "url": "https://magazine.weverse.io/article/view/867?lang=en"
+      },
+      {
+        "label": "BIGHIT MUSIC — дискография V",
+        "url": "https://ibighit.com/en/bts/discography/v"
+      }
+    ],
+    "facts": [
+      {
+        "title": "Vante — ещё одно творческое имя",
+        "text": "Тэхён придумал псевдоним Vante для своей фотографии. Позже это имя стало обозначать его более широкий интерес к визуальному искусству и любимым художникам.",
+        "url": "https://magazine.weverse.io/article/view/867?lang=en"
+      },
+      {
+        "title": "Фотографии без фильтров",
+        "text": "В интервью 2022 года V удивил собеседника: некоторые атмосферные кадры, снятые в повседневной жизни, он делал обычной камерой смартфона и не редактировал.",
+        "url": "https://magazine.weverse.io/article/view/436?lang=en"
+      },
+      {
+        "title": "Уроки трубы",
+        "text": "Во втором сезоне In the SOOP он занимался игрой на трубе с помощью видеоуроков. Этот интерес вырос из любви Тэхёна к джазу и старым записям.",
+        "url": "https://magazine.weverse.io/article/view/867?artist=&lang=en"
+      },
+      {
+        "title": "Кино влияет на выступления",
+        "text": "Тэхён рассказал, что при съёмках и на сцене вдохновляется кинообразами, а сцены в лифте в клипе Butter старался сделать похожими на молодёжное кино.",
+        "url": "https://magazine.weverse.io/article/view/212?artist=BTS&lang=en"
+      }
+    ]
+  },
+  {
+    "id": "jungkook",
+    "name": "Jung Kook",
+    "realName": "Чон Чонгук",
+    "korean": "전정국",
+    "birth": "1997-09-01",
+    "birthplace": "Пусан, Республика Корея",
+    "roles": [
+      "Вокалист",
+      "Танцор"
+    ],
+    "intro": "Самый младший участник BTS, которого прозвали Golden Maknae за разнообразие талантов.",
+    "bio": [
+      "Чонгук родом из Пусана и начал выступать в составе BTS ещё подростком. Его знают по вокалу, танцу и умению сочетать их в энергичных выступлениях. Golden Maknae означает «золотой младший»: прозвище подчёркивает разносторонность артиста.",
+      "20 ноября 2022 года Чонгук выступил с Dreamers на открытии чемпионата мира по футболу в Катаре. Это стало заметной самостоятельной международной работой вне концертной программы BTS.",
+      "В июле 2023 года он начал официальный сольный цикл с цифрового сингла Seven. 3 ноября вышел альбом GOLDEN, полностью на английском языке, в котором Чонгук работал с исполнителями и продюсерами международной поп-сцены."
+    ],
+    "milestones": [
+      {
+        "year": 2013,
+        "title": "Дебют BTS",
+        "text": "Самый младший участник коллектива начал официальную артистическую карьеру."
+      },
+      {
+        "year": 2022,
+        "title": "Чемпионат мира FIFA",
+        "text": "20 ноября выступил с Dreamers на церемонии открытия турнира в Катаре."
+      },
+      {
+        "year": 2023,
+        "title": "Seven",
+        "text": "14 июля вышел официальный сольный цифровой сингл."
+      },
+      {
+        "year": 2023,
+        "title": "GOLDEN",
+        "text": "3 ноября выпустил первый сольный альбом из 11 композиций."
+      }
+    ],
+    "solo": [
+      {
+        "title": "Dreamers",
+        "year": 2022,
+        "kind": "Саундтрек FIFA",
+        "url": "https://www.fifa.com/en/articles/join-the-beat-fifa-world-cup-qatar-2022-tm-official-soundtrack-launches"
+      },
+      {
+        "title": "Seven",
+        "year": 2023,
+        "kind": "Сингл",
+        "url": "https://weverse.io/bts/notice/14227"
+      },
+      {
+        "title": "GOLDEN",
+        "year": 2023,
+        "kind": "Альбом",
+        "url": "https://weverse.io/bts/notice/15485?hl=ko"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Koreana — профиль",
+        "url": "https://www.koreana.or.kr/koreana/na/ntt/selectNttInfo.do?bbsId=1114&langTy=KOR&mi=1544&nttSn=52103"
+      },
+      {
+        "label": "FIFA — выступление на церемонии открытия",
+        "url": "https://inside.fifa.com/tournaments/mens/worldcup/qatar2022/news/spectacular-opening-ceremony-signals-the-start-of-fifa-world-cup-qatar-2022"
+      },
+      {
+        "label": "Universal Music — анонс GOLDEN",
+        "url": "https://www.universalmusic.ca/2023/10/04/jung-kook-announces-debut-solo-album-golden-out-november-3/"
+      },
+      {
+        "label": "BIGHIT MUSIC — дискография Jung Kook",
+        "url": "https://ibighit.com/en/bts/discography/jung-kook"
+      }
+    ],
+    "facts": [
+      {
+        "title": "От артиста к режиссёру",
+        "text": "Чонгук выступил режиссёром клипа BTS Life Goes On для альбома BE. В интервью он объяснил, что хотел показать жизнь всех участников и команды целиком, а не только отдельный личный взгляд.",
+        "url": "https://magazine.weverse.io/article/view/61?artist=BTS&lang=en"
+      },
+      {
+        "title": "Golden Closet Film",
+        "text": "Чонгук снимал участников BTS и собирал собственные короткие видео под названием G.C.F. (Golden Closet Film), публиковавшиеся на официальном канале группы. Этот опыт предшествовал его режиссёрской работе над Life Goes On.",
+        "url": "https://magazine.weverse.io/article/view/61?artist=BTS&lang=ko"
+      },
+      {
+        "title": "Рисование по урокам",
+        "text": "В интервью 2021 года Чонгук рассказал, что учится рисовать, в том числе по видеоурокам. Для фотосессии Weverse Magazine он нарисовал иллюстрацию и закончил её уже после того, как сама съёмка завершилась.",
+        "url": "https://magazine.weverse.io/article/view/209?lang=en"
+      }
+    ]
+  }
+]

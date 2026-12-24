@@ -98,3 +98,70 @@
 @media(min-width:2200px){.release-hero{min-height:620px}.release-hero-body{grid-template-columns:minmax(360px,520px) minmax(0,1fr)}.release-description,.release-about p,.release-tracks li{font-size:21px}.release-video-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(max-width:890px){.release-hero-body{grid-template-columns:minmax(160px,35%) 1fr;gap:24px}.release-story{grid-template-columns:1fr}.release-video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.release-emblem-mark{font-size:65px;margin-top:6px}.release-emblem{padding:14px 10px}.release-emblem strong{font-size:26px}}
 @media(max-width:600px){.release-hero{min-height:0;border-radius:18px}.release-hero-body{grid-template-columns:1fr;padding:22px 18px 49px;gap:18px}.release-emblem{width:min(230px,85%);margin:auto}.release-heading h1{font-size:58px}.release-subtitle{font-size:21px}.release-description{font-size:14px}.release-photo-credit{font-size:9px;bottom:6px;right:8px}.release-chips,.release-actions{margin-top:15px}.release-actions .btn{font-size:12px;flex:1;justify-content:center}.release-tracks{grid-template-columns:1fr}.release-video-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.release-video-art strong{font-size:20px;margin-top:10px}.release-video-art{padding:13px 5px 6px}.play-glyph{width:29px;height:29px;font-size:11px}.release-video-info{padding:11px 9px;flex-direction:column;align-items:flex-start;gap:6px}.release-video-info h3{font-size:14px}.release-video-info p{font-size:11px}.release-platform{font-size:10px;padding:4px 6px}.release-video-category{font-size:8px;padding:3px 5px}}
+
+/* Personal editorial palette — night violet, powder blue, blush and berry. */
+:root{--bg:#14101f;--bg2:#1d1930;--panel:#211b32;--panel2:#2b2442;--line:#c3b6e526;--muted:#beb3cb;--soft:#e5ddf3;--text:#f9f4ff;--accent:#c6a9f3;--pink:#f5bdcf;--ice:#a9cbea;--berry:#da6d9d;--shadow:0 20px 70px #08061172}
+body{background:radial-gradient(ellipse at 86% 0%,#26314b 0,transparent 30%),radial-gradient(ellipse at 7% 22%,#3926495e 0,transparent 44%),radial-gradient(ellipse at 88% 73%,#45213c42 0,transparent 36%),var(--bg);background-attachment:fixed}
+.topbar{background:#171223eb;border-color:#cdd5ff1c}
+.brand-icon i{background:linear-gradient(180deg,var(--pink),var(--accent) 45%,var(--ice))}
+.brand-sub{color:var(--ice)}
+.top-inner nav a[aria-current=page]::after{background:linear-gradient(90deg,var(--ice),var(--accent),var(--pink));box-shadow:0 0 12px #b8b2f6}
+.eyebrow{color:var(--ice)}
+.section-head .eyebrow:nth-child(1){letter-spacing:.18em}
+.btn:not(.secondary):not(.release-jump){background:linear-gradient(115deg,#cbb5f6,#f3bfd6);color:#281b36}
+.btn:not(.secondary):not(.release-jump):hover{background:linear-gradient(115deg,#b9d8f6,#f9c8d7)}
+.btn.secondary{border-color:#c6b8eb42;color:#f4e8fb;background:#1f1933a6}
+.btn.secondary:hover{border-color:var(--ice);background:#342c4d}
+.text-link{color:#c3d6f5}
+.text-link:hover{color:#ffd2e4}
+.tag{color:#d9cdf3;border-color:#bbabe943}
+.surface,.mini-card,.timeline-content,.event,.link-card,.news-card,.album{background:linear-gradient(145deg,#2b2340,#201b31);border-color:#b9a9dc24}
+.news-card:nth-child(3n+2),.link-card:nth-child(3n+2){background:linear-gradient(145deg,#263247,#211d30)}
+.news-card:nth-child(3n+3),.link-card:nth-child(3n+3){background:linear-gradient(145deg,#38243e,#251d34)}
+.timeline-year{color:#b9d7f0}
+.timeline-row::before{background:linear-gradient(#b8d5fa,#d7a3d8)}
+.stats{background:linear-gradient(115deg,#2e2441,#272e47,#35253c);border-color:#d6c6ff29}
+.stat:nth-child(2) strong,.stat:nth-child(4) strong{color:var(--ice)}
+.stat:nth-child(3) strong{color:var(--pink)}
+.feature-card{background:radial-gradient(ellipse at 82% 10%,#425a7c,transparent 73%),#27213a}
+.feature-card .eyebrow{color:var(--pink)}
+/* High-resolution group portrait: preserve faces, fade only at text edge. */
+.hero{background:linear-gradient(110deg,#1b1529,#302b46 48%,#293854);border-color:#e4c9f235}
+.hero-media{inset:0 0 0 27%;background:#27283c}
+.hero-media img{object-fit:cover;object-position:center 12%;opacity:1}
+.hero::after{background:linear-gradient(90deg,#181325 0%,#181325f4 22%,#181325bf 35%,#18132529 51%,transparent 73%),linear-gradient(0deg,#181325c7,transparent 42%)}
+.hero h1 span{color:#eac8e9}
+.hero-label{color:#eacff1;border-color:#d5c6e86b;background:#20162f9a}
+.hero-note{color:#f3eafd}
+.hero-credit{color:#f2eaf5;background:#181325bd}
+.hero-body p{color:#f0e2f4}
+.member-card{border-color:#b7c8f148;background:#382b4b}
+.member-card:hover{border-color:var(--pink)}
+.member-card .num{background:#201c33ad;border-color:#bdc8dc50;color:#e8f4ff}
+/* Photographic keepsakes: powder-coloured frame, clean readable captions. */
+.gallery-card{background:#e8dceb;color:#241e33;border:1px solid #e8dceba6;padding:7px 7px 0;border-radius:12px;box-shadow:0 12px 30px #08061140}
+.gallery-card:nth-child(3n+2){background:#dce7f1;border-color:#dce7f1}
+.gallery-card:nth-child(3n+3){background:#f0dce5;border-color:#f0dce5}
+.gallery-card:hover{border-color:#f8cbdf;transform:translateY(-3px)}
+.gallery-card .gallery-image{border-radius:7px;object-position:center 35%;background:#c9bddc}
+.gallery-card .gallery-caption{padding:10px 6px 12px;color:#2d203b}
+.gallery-card .gallery-caption small{color:#63566d}
+.gallery-card .gallery-caption>span{color:#534269;background:#f9f0f8a6;border-radius:6px;padding:3px 6px;font-weight:650}
+/* Keep ARIRANG's warm identity with blue/pink accents around it. */
+.release-page{--release-rose:#f7b7ce;--release-red:#bd537e}
+.release-hero{background:#2c223c;border-color:#d8b8da60}
+.release-overlay{background:linear-gradient(100deg,#191229e8 0%,#2d2040b0 52%,#291d3e40 100%),linear-gradient(0deg,#171125c9,transparent 58%)}
+.release-emblem{background:radial-gradient(ellipse at 45% 45%,#ad537cb0,transparent 58%),linear-gradient(145deg,#38213e,#1f1933)}
+.release-video-art.variant-1{background:radial-gradient(ellipse at 75% 15%,#4c75a6,transparent 75%),#29233e}
+.release-video-art.variant-2{background:radial-gradient(ellipse at 45% 80%,#a65d86,transparent 75%),#342139}
+.release-video-art.variant-3{background:radial-gradient(ellipse at 15% 70%,#7a70ad,transparent 75%),#2b2343}
+.release-video-art.variant-4{background:radial-gradient(ellipse at 80% 70%,#b86c8f,transparent 75%),#342139}
+.release-jump{background:linear-gradient(115deg,#c8b3f2,#efb9d3);color:#281b36;border:none}
+@media(min-width:1440px){.hero-media{inset:0 0 0 29%}.hero-media img{object-position:center 9%}.hero::after{background:linear-gradient(90deg,#181325 0%,#181325f5 24%,#18132580 38%,transparent 54%),linear-gradient(0deg,#18132599,transparent 40%)}}
+@media(max-width:890px){.hero-media{inset:0 0 10% 12%}.hero-media img{object-position:center top}.hero::after{background:linear-gradient(90deg,#181325d4 0%,#18132580 30%,transparent 70%),linear-gradient(0deg,#181325 0%,#181325a0 33%,transparent 70%)}}
+@media(max-width:600px){.hero-media{inset:0 0 auto;height:58%}.hero-media img{object-position:center 6%}.hero::after{background:linear-gradient(0deg,#181325 0%,#181325f8 32%,#181325bc 54%,transparent 81%),linear-gradient(90deg,#18132530,transparent 55%)}.hero-label{left:16px;top:15px}.gallery-card{padding:4px 4px 0}.gallery-card .gallery-caption{padding:8px 3px 10px}.gallery-card .gallery-caption>span{padding:2px 3px;font-size:9px}}
+.link-card,.link-card>div,.gallery-caption>div{min-width:0}
+.link-card .text-link{white-space:normal;overflow-wrap:anywhere;line-height:1.45}
+@media(max-width:600px){.link-card .text-link{font-size:12px}.gallery-card .gallery-caption strong{overflow-wrap:anywhere}}
+@media(min-width:601px){.hero-media{mask-image:linear-gradient(90deg,transparent 0%,#000 19%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 19%)}}
+@media(max-width:600px){body{background-attachment:scroll}.hero-label{display:none}.hero-media{mask-image:linear-gradient(0deg,transparent 0%,#000 19%);-webkit-mask-image:linear-gradient(0deg,transparent 0%,#000 19%)} }

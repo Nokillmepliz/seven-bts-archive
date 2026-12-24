@@ -1,5 +1,32 @@
 [
   {
+    "id": "group-gda-2017",
+    "title": "BTS на Golden Disk Awards, 14 января 2017",
+    "member": null,
+    "category": "Группа и события",
+    "year": 2017,
+    "author": "AJEONG_JM",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BTS_at_the_31st_Golden_Disk_Awards.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/BTS_at_the_31st_Golden_Disk_Awards.jpg",
+    "width": 4000,
+    "height": 2667,
+    "src": "assets/photos/group-gda-2017.jpg",
+    "thumb": "assets/photos/group-gda-2017-thumb.webp",
+    "alt": "BTS на Golden Disk Awards, 14 января 2017",
+    "originalTitle": "BTS at the 31st Golden Disk Awards.jpg",
+    "changes": "Полноразмерный JPEG сохранён без перекодирования; миниатюра уменьшена без увеличения разрешения.",
+    "assetWidth": 4000,
+    "assetHeight": 2667,
+    "assetStatus": "local",
+    "originalWidth": 4000,
+    "originalHeight": 2667,
+    "sourceCredit": "http://ajeongjm951013.tistory.com/30",
+    "thumbWidth": 1100,
+    "thumbHeight": 733
+  },
+  {
     "id": "group-madrid-2026",
     "title": "ARIRANG — Мадрид, второй концерт",
     "member": null,
@@ -22,7 +49,35 @@
     "assetStatus": "local",
     "originalWidth": 4000,
     "originalHeight": 2252,
-    "sourceCredit": "Own work"
+    "sourceCredit": "Own work",
+    "thumbWidth": 860,
+    "thumbHeight": 484
+  },
+  {
+    "id": "group-madrid-stadium-2026",
+    "title": "ARIRANG — панорама стадиона в Мадриде, 28 июня 2026",
+    "member": null,
+    "category": "Концерты",
+    "year": 2026,
+    "author": "Elwin594",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BTS_Arirang_Tour_in_Madrid.jpg",
+    "width": 2048,
+    "height": 1536,
+    "src": "assets/photos/group-madrid-stadium-2026.jpg",
+    "thumb": "assets/photos/group-madrid-stadium-2026-thumb.webp",
+    "alt": "Панорама стадиона на концерте ARIRANG в Мадриде",
+    "originalTitle": "BTS Arirang Tour in Madrid.jpg",
+    "changes": "Полноразмерный JPEG сохранён без перекодирования; миниатюра уменьшена без увеличения разрешения.",
+    "assetWidth": 2048,
+    "assetHeight": 1536,
+    "assetStatus": "local",
+    "originalWidth": 2048,
+    "originalHeight": 1536,
+    "sourceCredit": "Own work",
+    "thumbWidth": 1100,
+    "thumbHeight": 825
   },
   {
     "id": "group-paris-stage-2026",
@@ -47,7 +102,9 @@
     "assetStatus": "local",
     "originalWidth": 4624,
     "originalHeight": 2604,
-    "sourceCredit": "Own work"
+    "sourceCredit": "Own work",
+    "thumbWidth": 860,
+    "thumbHeight": 484
   },
   {
     "id": "group-paris-2026",
@@ -72,7 +129,9 @@
     "assetStatus": "local",
     "originalWidth": 4624,
     "originalHeight": 2604,
-    "sourceCredit": "Own work"
+    "sourceCredit": "Own work",
+    "thumbWidth": 860,
+    "thumbHeight": 484
   },
   {
     "id": "group-stadium-2026",
@@ -97,7 +156,9 @@
     "assetStatus": "local",
     "originalWidth": 3264,
     "originalHeight": 1836,
-    "sourceCredit": "Own work"
+    "sourceCredit": "Own work",
+    "thumbWidth": 860,
+    "thumbHeight": 484
   },
   {
     "id": "group-vegas-2022",
@@ -122,7 +183,9 @@
     "assetStatus": "local",
     "originalWidth": 3520,
     "originalHeight": 1980,
-    "sourceCredit": "Own work"
+    "sourceCredit": "Own work",
+    "thumbWidth": 860,
+    "thumbHeight": 484
   },
   {
     "id": "group-la-2021",
@@ -147,7 +210,9 @@
     "assetStatus": "local",
     "originalWidth": 3520,
     "originalHeight": 1980,
-    "sourceCredit": "Own work"
+    "sourceCredit": "Own work",
+    "thumbWidth": 860,
+    "thumbHeight": 484
   },
   {
     "id": "group-2014",
@@ -172,7 +237,9 @@
     "assetStatus": "local",
     "originalWidth": 2200,
     "originalHeight": 1650,
-    "sourceCredit": "일주년 방탄"
+    "sourceCredit": "일주년 방탄",
+    "thumbWidth": 860,
+    "thumbHeight": 645
   },
   {
     "id": "group-debut-2013",
@@ -197,7 +264,9 @@
     "assetStatus": "local",
     "originalWidth": 1457,
     "originalHeight": 854,
-    "sourceCredit": "http://wasabcon.tistory.com/559"
+    "sourceCredit": "http://wasabcon.tistory.com/559",
+    "thumbWidth": 860,
+    "thumbHeight": 504
   },
   {
     "id": "rm-awards-2022",
@@ -223,7 +292,9 @@
     "originalWidth": 1679,
     "originalHeight": 1795,
     "sourceCredit": "Own work",
-    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом."
+    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом.",
+    "thumbWidth": 804,
+    "thumbHeight": 860
   },
   {
     "id": "rm-love-your-w-2023",
@@ -249,7 +320,9 @@
     "originalWidth": 1316,
     "originalHeight": 1612,
     "sourceCredit": "YouTube  (Time: 26) – View/save archived versions on  archive.org",
-    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом."
+    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом.",
+    "thumbWidth": 702,
+    "thumbHeight": 860
   },
   {
     "id": "rm-kcon-2016",
@@ -274,7 +347,9 @@
     "assetStatus": "local",
     "originalWidth": 1200,
     "originalHeight": 1800,
-    "sourceCredit": "160731 KCON IN LA 랩몬스터"
+    "sourceCredit": "160731 KCON IN LA 랩몬스터",
+    "thumbWidth": 573,
+    "thumbHeight": 860
   },
   {
     "id": "jin-red-bullet-2015",
@@ -300,7 +375,9 @@
     "originalWidth": 3382,
     "originalHeight": 3584,
     "sourceCredit": "150308 THE RED BULLET in Taipei",
-    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом."
+    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом.",
+    "thumbWidth": 812,
+    "thumbHeight": 860
   },
   {
     "id": "jin-tokyo-2026",
@@ -325,7 +402,9 @@
     "assetStatus": "local",
     "originalWidth": 3840,
     "originalHeight": 2160,
-    "sourceCredit": "YouTube :   방탄소년단(BTS), 도쿄 콘서트 출국   BTS WORLD TOUR 'ARIRANG' IN TOKYO   – View/save archived versions on  archive.org"
+    "sourceCredit": "YouTube :   방탄소년단(BTS), 도쿄 콘서트 출국   BTS WORLD TOUR 'ARIRANG' IN TOKYO   – View/save archived versions on  archive.org",
+    "thumbWidth": 860,
+    "thumbHeight": 484
   },
   {
     "id": "jin-kcon-2014",
@@ -351,7 +430,9 @@
     "originalWidth": 5472,
     "originalHeight": 3648,
     "sourceCredit": "https://www.flickr.com/photos/59143760@N00/15332208859/",
-    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом."
+    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом.",
+    "thumbWidth": 860,
+    "thumbHeight": 573
   },
   {
     "id": "jin-fanmeet-2014",
@@ -376,7 +457,9 @@
     "assetStatus": "local",
     "originalWidth": 2778,
     "originalHeight": 3949,
-    "sourceCredit": "140316 종로 팬사인회 김석진"
+    "sourceCredit": "140316 종로 팬사인회 김석진",
+    "thumbWidth": 605,
+    "thumbHeight": 860
   },
   {
     "id": "suga-one-day-2014",
@@ -401,7 +484,9 @@
     "assetStatus": "local",
     "originalWidth": 2176,
     "originalHeight": 3200,
-    "sourceCredit": "슈가의 시선 - 하루만"
+    "sourceCredit": "슈가의 시선 - 하루만",
+    "thumbWidth": 585,
+    "thumbHeight": 860
   },
   {
     "id": "suga-dday-2023",
@@ -426,7 +511,9 @@
     "assetStatus": "local",
     "originalWidth": 2400,
     "originalHeight": 1800,
-    "sourceCredit": "Own work"
+    "sourceCredit": "Own work",
+    "thumbWidth": 860,
+    "thumbHeight": 645
   },
   {
     "id": "suga-music-bank-2014",
@@ -451,7 +538,9 @@
     "assetStatus": "local",
     "originalWidth": 2076,
     "originalHeight": 2678,
-    "sourceCredit": "Own work"
+    "sourceCredit": "Own work",
+    "thumbWidth": 667,
+    "thumbHeight": 860
   },
   {
     "id": "jhope-manila-2025",
@@ -476,7 +565,9 @@
     "assetStatus": "local",
     "originalWidth": 3021,
     "originalHeight": 2973,
-    "sourceCredit": "Self-photographed"
+    "sourceCredit": "Self-photographed",
+    "thumbWidth": 860,
+    "thumbHeight": 846
   },
   {
     "id": "jhope-fact-2022",
@@ -502,7 +593,9 @@
     "originalWidth": 8192,
     "originalHeight": 5464,
     "sourceCredit": "Own work",
-    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом."
+    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом.",
+    "thumbWidth": 860,
+    "thumbHeight": 574
   },
   {
     "id": "jhope-gda-2017",
@@ -527,7 +620,9 @@
     "assetStatus": "local",
     "originalWidth": 1333,
     "originalHeight": 2000,
-    "sourceCredit": "170114 골든디스크"
+    "sourceCredit": "170114 골든디스크",
+    "thumbWidth": 573,
+    "thumbHeight": 860
   },
   {
     "id": "jimin-one-heart-2016",
@@ -552,7 +647,9 @@
     "assetStatus": "local",
     "originalWidth": 2824,
     "originalHeight": 4000,
-    "sourceCredit": "161222 금산 한마음 음악회"
+    "sourceCredit": "161222 금산 한마음 음악회",
+    "thumbWidth": 607,
+    "thumbHeight": 860
   },
   {
     "id": "jimin-wings-2017",
@@ -577,7 +674,9 @@
     "assetStatus": "local",
     "originalWidth": 3157,
     "originalHeight": 4365,
-    "sourceCredit": "170218/170219 WINGS"
+    "sourceCredit": "170218/170219 WINGS",
+    "thumbWidth": 622,
+    "thumbHeight": 860
   },
   {
     "id": "jimin-seo-taiji-2017",
@@ -602,7 +701,9 @@
     "assetStatus": "local",
     "originalWidth": 2026,
     "originalHeight": 3000,
-    "sourceCredit": "170902 서태지 25주년 콘서트"
+    "sourceCredit": "170902 서태지 25주년 콘서트",
+    "thumbWidth": 581,
+    "thumbHeight": 860
   },
   {
     "id": "jimin-edaily-2019",
@@ -628,7 +729,9 @@
     "originalWidth": 1200,
     "originalHeight": 1695,
     "sourceCredit": "YouTube :   [LTE 연예뉴스] 기자 피해 도망가는 승리에게 따끔한 한 마디   – View/save archived versions on  archive.org",
-    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом."
+    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом.",
+    "thumbWidth": 609,
+    "thumbHeight": 860
   },
   {
     "id": "v-one-day-2014",
@@ -653,7 +756,9 @@
     "assetStatus": "local",
     "originalWidth": 2007,
     "originalHeight": 2709,
-    "sourceCredit": "슈가의 시선 - 하루만"
+    "sourceCredit": "슈가의 시선 - 하루만",
+    "thumbWidth": 637,
+    "thumbHeight": 860
   },
   {
     "id": "v-love-your-w-2025",
@@ -679,7 +784,9 @@
     "originalWidth": 1320,
     "originalHeight": 1716,
     "sourceCredit": "YouTube  – View/save archived versions on  archive.org",
-    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом."
+    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом.",
+    "thumbWidth": 662,
+    "thumbHeight": 860
   },
   {
     "id": "v-kcon-2014",
@@ -705,7 +812,9 @@
     "originalWidth": 5472,
     "originalHeight": 3648,
     "sourceCredit": "https://www.flickr.com/photos/59143760@N00/15332370840/",
-    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом."
+    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом.",
+    "thumbWidth": 860,
+    "thumbHeight": 573
   },
   {
     "id": "v-premiere-2017",
@@ -730,7 +839,9 @@
     "assetStatus": "local",
     "originalWidth": 1500,
     "originalHeight": 2252,
-    "sourceCredit": "170807 청년경찰 VIP 시사회"
+    "sourceCredit": "170807 청년경찰 VIP 시사회",
+    "thumbWidth": 573,
+    "thumbHeight": 860
   },
   {
     "id": "v-persona-2019",
@@ -756,7 +867,9 @@
     "originalWidth": 1200,
     "originalHeight": 1706,
     "sourceCredit": "YouTube :   [댓글 뉴스] 뷔 세계 미남 1위 아니다?   – View/save archived versions on  archive.org",
-    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом."
+    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом.",
+    "thumbWidth": 605,
+    "thumbHeight": 860
   },
   {
     "id": "jk-hublot-2026",
@@ -782,7 +895,9 @@
     "originalWidth": 1398,
     "originalHeight": 2010,
     "sourceCredit": "YouTube :   BTS, 전정국 미모가 미래다 | BTS JUNG KOOK HUBLOT PhotoCall   (Time: 26) – View/save archived versions on  archive.org",
-    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом."
+    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом.",
+    "thumbWidth": 598,
+    "thumbHeight": 860
   },
   {
     "id": "jk-red-bullet-2015",
@@ -808,7 +923,9 @@
     "originalWidth": 4512,
     "originalHeight": 3458,
     "sourceCredit": "https://hmoment97.tistory.com/7",
-    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом."
+    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом.",
+    "thumbWidth": 860,
+    "thumbHeight": 659
   },
   {
     "id": "jk-euphoria-2019",
@@ -834,7 +951,9 @@
     "originalWidth": 3840,
     "originalHeight": 2160,
     "sourceCredit": "190505 SPEAK YOURSELF CONCERT IN LA - EUPHORIA 유포리아 방탄소년단 BTS 정국 직캠 JUNGKOOK Focus.",
-    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом."
+    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом.",
+    "thumbWidth": 860,
+    "thumbHeight": 484
   },
   {
     "id": "jk-asian-youth-2015",
@@ -860,6 +979,8 @@
     "originalWidth": 4841,
     "originalHeight": 3494,
     "sourceCredit": "https://hmoment97.tistory.com/23",
-    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом."
+    "rightsNote": "У Commons есть предупреждение о правах на изображение человека; использование только в неофициальном редакционном фан-архиве без намёка на поддержку артистом.",
+    "thumbWidth": 860,
+    "thumbHeight": 621
   }
 ]

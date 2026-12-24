@@ -35,98 +35,159 @@
         "type": "Клип",
         "label": "Official MV",
         "url": "https://www.youtube.com/watch?v=b4iVv91Z6lY",
-        "platform": "YouTube"
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/b4iVv91Z6lY/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed"
       },
       {
         "title": "Hooligan",
         "type": "Клип",
         "label": "Official MV",
         "url": "https://www.youtube.com/watch?v=diBO0gMuTXo",
-        "platform": "YouTube"
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/diBO0gMuTXo/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed"
       },
       {
         "title": "2.0",
         "type": "Клип",
         "label": "Official MV",
         "url": "https://www.youtube.com/watch?v=_gyultVTesk",
-        "platform": "YouTube"
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/_gyultVTesk/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed"
       },
       {
         "title": "NORMAL",
         "type": "Клип",
         "label": "Official MV",
         "url": "https://www.youtube.com/watch?v=GEk4jHwfFTA",
-        "platform": "YouTube"
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/GEk4jHwfFTA/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed"
       },
       {
         "title": "Merry Go Round",
         "type": "Клип",
         "label": "Official MV",
         "url": "https://www.youtube.com/watch?v=eJXL4-4m5nY",
-        "platform": "YouTube"
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/eJXL4-4m5nY/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed"
       },
       {
         "title": "SWIM",
         "type": "Выступление",
         "label": "Official Performance Video",
         "url": "https://www.youtube.com/watch?v=h-Y97xErGL8",
-        "platform": "YouTube"
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/h-Y97xErGL8/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed"
       },
       {
         "title": "Hooligan",
         "type": "Выступление",
         "label": "Official Performance Video",
         "url": "https://www.youtube.com/watch?v=Zv6JKobJyFY",
-        "platform": "YouTube"
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/Zv6JKobJyFY/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed"
       },
       {
         "title": "SWIM",
         "type": "Выступление",
         "label": "Live Clip I · Sunhyewon ver.",
-        "url": "https://weverse.io/bts/media/4-224859644",
-        "platform": "Weverse"
+        "url": "https://www.youtube.com/watch?v=Ztbv7ChTQRM",
+        "platform": "YouTube",
+        "alternateUrl": "https://weverse.io/bts/media/4-224859644",
+        "thumbnail": "https://i.ytimg.com/vi/Ztbv7ChTQRM/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed"
       },
       {
         "title": "SWIM",
         "type": "Выступление",
         "label": "Live Clip II · Swimming Pool ver.",
-        "url": "https://weverse.io/bts/media/2-172239026",
-        "platform": "Weverse"
+        "url": "https://www.youtube.com/watch?v=om6HdemgTKQ",
+        "platform": "YouTube",
+        "alternateUrl": "https://weverse.io/bts/media/2-172239026",
+        "thumbnail": "https://i.ytimg.com/vi/om6HdemgTKQ/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed"
       },
       {
         "title": "SWIM",
         "type": "Тизер",
         "label": "Official Teaser 1",
-        "url": "https://weverse.io/bts/media/0-171447313",
-        "platform": "Weverse"
+        "url": "https://www.youtube.com/watch?v=GuPhSLBYOeg",
+        "platform": "YouTube",
+        "alternateUrl": "https://weverse.io/bts/media/0-171447313",
+        "thumbnail": "https://i.ytimg.com/vi/GuPhSLBYOeg/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed"
       },
       {
         "title": "SWIM",
         "type": "Тизер",
         "label": "Official Teaser 2",
         "url": "https://www.youtube.com/watch?v=fQbEuS9GO3E",
-        "platform": "YouTube"
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/fQbEuS9GO3E/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed"
       },
       {
         "title": "2.0",
         "type": "Тизер",
         "label": "Official Teaser",
-        "url": "https://weverse.io/bts/media/4-225143510",
-        "platform": "Weverse"
+        "url": "https://www.youtube.com/watch?v=O_UAV5Ckr-g",
+        "platform": "YouTube",
+        "alternateUrl": "https://weverse.io/bts/media/4-225143510",
+        "thumbnail": "https://i.ytimg.com/vi/O_UAV5Ckr-g/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed"
       },
       {
         "title": "NORMAL",
         "type": "Тизер",
         "label": "Official Teaser",
-        "url": "https://weverse.io/bts/media/4-235841692",
-        "platform": "Weverse"
+        "url": "https://www.youtube.com/watch?v=5ZLMJyoJIsk",
+        "platform": "YouTube",
+        "alternateUrl": "https://weverse.io/bts/media/4-235841692",
+        "thumbnail": "https://i.ytimg.com/vi/5ZLMJyoJIsk/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed"
       },
       {
         "title": "What Is Your Love Song?",
         "type": "Тизер",
         "label": "ARIRANG Animation Trailer",
         "url": "https://www.youtube.com/watch?v=Exukk6JO9i0",
-        "platform": "YouTube"
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/Exukk6JO9i0/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed"
       }
     ]
   },

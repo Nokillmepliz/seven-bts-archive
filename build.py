@@ -3,7 +3,7 @@ import json,pathlib
 root=pathlib.Path(__file__).parent
 p=root/'data'
 d={}
-for k in ('members','albums','tours','media','news'):
+for k in ('members','albums','tours','media','news','eras'):
     f=p/(k+'.json')
     d[k]=json.loads(f.read_text()) if f.exists() else ([] if k!='tours' else {})
 (p/'catalog.js').write_text('window.SEVEN_DATA = '+json.dumps(d,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf-8')

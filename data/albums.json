@@ -189,6 +189,99 @@
         "thumbnailHeight": 360,
         "thumbnailSource": "YouTube oEmbed"
       }
+    ],
+    "photoCollections": [
+      {
+        "title": "За кадром фотосессии ARIRANG",
+        "category": "Фотосессия",
+        "period": "Март 2026",
+        "platform": "Weverse",
+        "url": "https://weverse.io/bts/media/2-171767813"
+      },
+      {
+        "title": "SWIM — фотодневник со съёмок",
+        "category": "Закулисье",
+        "period": "Март 2026",
+        "platform": "Weverse",
+        "url": "https://weverse.io/bts/media/0-171858232"
+      },
+      {
+        "title": "BTS FESTA — семейный фотоальбом",
+        "category": "Фотосессия",
+        "period": "Июнь 2026",
+        "platform": "Weverse",
+        "url": "https://weverse.io/bts/media/3-231907299"
+      },
+      {
+        "title": "Merry Go Round — фото со съёмок",
+        "category": "Закулисье",
+        "period": "2026",
+        "platform": "Weverse",
+        "url": "https://weverse.io/bts/media/3-233485795"
+      },
+      {
+        "title": "NORMAL — фото со съёмок",
+        "category": "Закулисье",
+        "period": "2026",
+        "platform": "Weverse",
+        "url": "https://weverse.io/bts/media/2-177840911"
+      },
+      {
+        "title": "Лондон — концертные Preview Cuts",
+        "category": "Концерт",
+        "period": "6–7 июля 2026",
+        "platform": "Weverse",
+        "url": "https://weverse.io/bts/media/3-243428939"
+      },
+      {
+        "title": "Нью-Джерси — концертные Preview Cuts",
+        "category": "Концерт",
+        "period": "1–2 августа 2026",
+        "platform": "Weverse",
+        "url": "https://weverse.io/bts/media/2-182124103"
+      },
+      {
+        "title": "ARIRANG — отчёт о мировом туре",
+        "category": "Репортаж",
+        "period": "13 июля 2026",
+        "platform": "Weverse Magazine",
+        "url": "https://magazine.weverse.io/article/view/1899?artist=BTS&lang=en"
+      },
+      {
+        "title": "Все семеро — интервью о возвращении",
+        "category": "Интервью",
+        "period": "16 июля 2026",
+        "platform": "Weverse Magazine",
+        "url": "https://magazine.weverse.io/article/view/1903?artist=BTS&lang=en"
+      },
+      {
+        "title": "Сингапур — кадры заключительного шоу",
+        "category": "Фоторепортаж",
+        "period": "23 декабря 2026",
+        "platform": "CNA · фото BigHit Music",
+        "url": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-arirang-singapore-takeaways-wrap-up-6733426"
+      },
+      {
+        "title": "BTS — закулисье Spotify в Нью-Йорке",
+        "category": "Фоторепортаж",
+        "period": "2026",
+        "platform": "GQ",
+        "url": "https://www.gq.com/story/bts-arirang-spotify-exclusive-backstage-photos"
+      },
+      {
+        "title": "Сеул — концерт возвращения",
+        "category": "Фоторепортаж",
+        "period": "21 марта 2026",
+        "platform": "The Korea Times",
+        "url": "https://www.koreatimes.co.kr/photos/photonews/20260321/photos-bts-returns-with-comeback-concert-arirang"
+      },
+      {
+        "title": "iHeartRadio Music Festival — фоторепортаж",
+        "category": "Выступление",
+        "period": "18 сентября 2026",
+        "platform": "iHeart",
+        "url": "https://www.iheart.com/content/2026-09-18-inside-bts-iheartradio-music-festival-takeover-see-the-photos/"
+      }
     ]
   },
   {

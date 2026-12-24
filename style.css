@@ -173,3 +173,47 @@ body{background:radial-gradient(ellipse at 86% 0%,#26314b 0,transparent 30%),rad
 .release-video-art:has(.release-video-thumb) .play-glyph{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:#201729d9;color:#fff;border:1px solid #fff9;backdrop-filter:blur(8px)}
 .release-video-art:has(.release-video-thumb) .release-video-category{background:#1b152bd9;color:#f8e9f4}
 .release-video-card:hover .release-video-art:has(.release-video-thumb) .play-glyph{background:#cbb6f4;color:#26192f}
+
+/* Cross-fading era carousel: only current and incoming images are mounted. */
+.hero-media{pointer-events:none}
+.hero-media img.hero-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:var(--hero-fit,cover);object-position:var(--hero-position,center 15%);opacity:0;transition:opacity 1.15s ease;filter:none;background:transparent}
+.hero-media img.hero-slide.current{opacity:1}
+.hero-controls{position:absolute;right:22px;bottom:48px;display:grid;gap:8px;max-width:min(420px,46%);padding:11px 13px;border:1px solid #e8d5fa4a;border-radius:14px;background:#1a142aca;backdrop-filter:blur(14px);z-index:3;touch-action:pan-y}
+.hero-era-label{display:flex;flex-direction:column;gap:2px;max-width:100%;line-height:1.2}
+.hero-era-period{font-size:10px;font-weight:650;letter-spacing:.13em;color:var(--ice)}
+.hero-era-label strong{font-size:14px;color:#faecff;overflow-wrap:anywhere}
+.hero-control-row{display:flex;align-items:center;gap:7px;min-width:0}
+.hero-arrow,.hero-toggle{display:grid;place-items:center;flex:0 0 32px;width:32px;height:32px;border-radius:9px;border:1px solid #dbcefa3d;background:#31283e;color:#f8edff;cursor:pointer;font-size:15px}
+.hero-arrow:hover,.hero-toggle:hover{background:#5b467c;border-color:var(--ice)}
+.hero-dots{display:flex;align-items:center;justify-content:center;gap:4px;flex-wrap:wrap}
+.hero-dot{position:relative;display:grid;place-items:center;width:16px;height:25px;padding:0;border:0;background:transparent;cursor:pointer}
+.hero-dot::after{content:"";width:7px;height:7px;border-radius:50%;background:#c9b9df88;transition:background .2s,transform .2s}
+.hero-dot[aria-current=true]::after{background:var(--pink);transform:scale(1.35);box-shadow:0 0 10px #e0b0dd80}
+.hero-dot:focus-visible{outline:2px solid var(--ice);outline-offset:0;border-radius:5px}
+.hero-credit{max-width:70%}
+.hero{touch-action:pan-y}
+@media(min-width:2400px){.hero-controls{right:36px;bottom:56px;padding:14px 18px}.hero-era-label strong{font-size:19px}.hero-arrow,.hero-toggle{width:42px;height:42px;flex-basis:42px}.hero-dot{width:20px;height:28px}.hero-dot::after{width:9px;height:9px}}
+@media(max-width:890px){.hero-controls{right:14px;bottom:42px;max-width:54%}.hero-arrow,.hero-toggle{width:29px;height:29px;flex-basis:29px}.hero-dots{gap:1px}.hero-dot{width:14px}}
+@media(max-width:600px){.hero{min-height:640px;height:auto}.hero-body{padding-bottom:143px}.hero-media{height:51%}.hero-controls{left:16px;right:16px;bottom:45px;max-width:none;padding:9px 10px}.hero-era-label strong{font-size:12px}.hero-control-row{justify-content:space-between;gap:6px}.hero-dot{width:15px;height:28px}.hero-dots{flex:1}.hero-credit{max-width:96%;font-size:9px;bottom:9px}.hero-media img.hero-slide{object-position:center 10%}}
+@media(prefers-reduced-motion:reduce){.hero-media img.hero-slide,.hero-dot::after{transition:none!important}}
+/* ARIRANG fan-designed release card: separate still, no fake album cover. */
+.release-emblem.release-cover{padding:0;display:grid;grid-template-rows:minmax(0,1.35fr) minmax(0,.65fr);gap:0;isolation:isolate;border-color:#e6b3d76b;background:linear-gradient(135deg,#402c4d,#251c36);aspect-ratio:1}
+.release-emblem.release-cover::before,.release-emblem.release-cover::after{display:none}
+.release-cover-photo{display:block;width:100%;height:100%;object-fit:cover;object-position:center 25%;min-height:0}
+.release-cover-label{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:10px;overflow:hidden;background:linear-gradient(130deg,#402442,#241a38)}
+.release-cover-label strong{font-size:clamp(25px,3vw,54px);line-height:1}
+.release-cover-label small,.release-cover-label span{font-size:9px;letter-spacing:.17em}
+@media(max-width:600px){.release-cover-label strong{font-size:28px}.release-cover-label small,.release-cover-label span{font-size:8px}}
+.release-collection-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.release-photo-collection{display:flex;flex-direction:column;min-width:0;background:linear-gradient(145deg,#2c2540,#1d1b32);border:1px solid #d5c9f236;border-radius:15px;overflow:hidden;transition:border-color .2s,transform .2s}
+.release-photo-collection:hover{border-color:var(--pink);transform:translateY(-3px)}
+.collection-tab{display:flex;gap:8px;align-items:center;padding:11px 15px;background:#d9c9ed;color:#2c233f;font-weight:650}
+.collection-tab small{font-size:11px}.collection-tab .collection-index{margin-left:auto;font-size:12px;color:#625472}
+.release-photo-collection:nth-child(3n+2) .collection-tab{background:#d2e3f1}.release-photo-collection:nth-child(3n+3) .collection-tab{background:#efd2df}
+.collection-content{padding:18px;display:grid;gap:8px;flex:1}
+.collection-content h3{line-height:1.35;font-size:18px;overflow-wrap:anywhere}
+.collection-content .text-link{font-size:12px;line-height:1.45;white-space:normal;overflow-wrap:anywhere;align-self:end}
+@media(min-width:1440px){.release-collection-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:2400px){.release-collection-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:890px){.release-collection-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.release-collection-grid{grid-template-columns:1fr;gap:10px}.collection-content{padding:15px}}

@@ -1,0 +1,78 @@
+[
+  {
+    "id": "school",
+    "title": "Первые годы · School Trilogy",
+    "period": "2013–2014",
+    "photoId": "group-fanmeeting-2014",
+    "position": "center 15%"
+  },
+  {
+    "id": "hyyh",
+    "title": "The Most Beautiful Moment in Life",
+    "period": "2015–2016",
+    "photoId": "group-hyyh-fansign-2015",
+    "position": "center 12%"
+  },
+  {
+    "id": "wings",
+    "title": "Wings",
+    "period": "2016–2017",
+    "photoId": "group-gda-2017",
+    "position": "center 9%"
+  },
+  {
+    "id": "love-yourself",
+    "title": "Love Yourself",
+    "period": "2017–2019",
+    "photoId": "group-love-yourself-la-2018",
+    "position": "center 15%",
+    "fit": "contain"
+  },
+  {
+    "id": "map-of-the-soul",
+    "title": "Map of the Soul",
+    "period": "2019–2020",
+    "photoId": "group-mots-metlife-2019",
+    "position": "center 42%",
+    "fit": "contain"
+  },
+  {
+    "id": "be",
+    "title": "BE",
+    "period": "2020",
+    "photoId": null,
+    "position": "center 15%"
+  },
+  {
+    "id": "butter",
+    "title": "Butter · Permission to Dance",
+    "period": "2021–2022",
+    "photoId": "group-la-2021",
+    "position": "center 40%",
+    "fit": "contain"
+  },
+  {
+    "id": "proof",
+    "title": "Proof · Yet to Come",
+    "period": "2022",
+    "photoId": "jhope-fact-2022",
+    "position": "center 18%",
+    "fit": "cover"
+  },
+  {
+    "id": "chapter-2",
+    "title": "Глава 2 · Сольные проекты",
+    "period": "2022–2025",
+    "photoId": "suga-dday-2023",
+    "position": "center 48%",
+    "fit": "contain"
+  },
+  {
+    "id": "arirang",
+    "title": "ARIRANG",
+    "period": "2026–2027",
+    "photoId": "group-fifa-final-2026",
+    "position": "center 20%",
+    "fit": "cover"
+  }
+]

@@ -355,3 +355,38 @@ body{background:radial-gradient(ellipse at 86% 0%,#26314b 0,transparent 30%),rad
   .profile-story-info .kv{gap:12px}
   .profile-story-nav{margin-top:22px}
 }
+
+/* Solo release archive: original theme, real contextual images, linked official media. */
+.solo-release.indigo{--solo-dark:#14223f;--solo-ink:#8fb4e8;--solo-pale:#d7e7fa}
+.solo-release.rpwp{--solo-dark:#242c24;--solo-ink:#bac79a;--solo-pale:#e7ecd5}
+.solo-release .release-hero{background:var(--solo-dark)}
+.solo-release .release-overlay{background:linear-gradient(90deg,rgba(8,12,22,.86),rgba(8,12,22,.58) 50%,rgba(8,12,22,.18)),linear-gradient(0deg,#080b16a0,transparent 55%)}
+.solo-release.rpwp .release-overlay{background:linear-gradient(90deg,#181c18e8,#252d24ad 65%,#323c2c33)}
+.solo-art-background{position:absolute;inset:0;background:radial-gradient(ellipse at 75% 15%,#b4bd8580,transparent 48%),repeating-linear-gradient(124deg,transparent 0 70px,#e6ecc90b 70px 72px,transparent 72px 140px),linear-gradient(135deg,#151b17,#59694b)}
+.solo-release .release-cover-photo{object-position:center 25%}
+.solo-release .release-cover-label strong{font-size:clamp(23px,2.1vw,48px);line-height:1.04;overflow-wrap:anywhere}
+.solo-release .release-heading h1{text-wrap:balance;font-size:clamp(46px,6vw,120px);overflow-wrap:anywhere}
+.solo-release .release-kicker,.solo-release .eyebrow,.solo-release .release-subtitle{color:var(--solo-pale)}
+.solo-release .release-jump{background:var(--solo-ink);color:#171a22;border-color:transparent}
+.solo-release .release-about,.solo-release .release-track-panel{background:linear-gradient(135deg,var(--solo-dark),#1a1726)}
+.solo-sources{margin-top:20px}.solo-sources summary{cursor:pointer;color:var(--solo-pale);font-weight:650}.solo-sources .text-link{display:block;margin:10px 0;font-size:14px}
+.solo-audio-grid,.solo-link-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.solo-audio-link,.solo-link{padding:18px;border:1px solid #ffffff20;border-radius:12px;color:var(--solo-pale);background:#ffffff07;text-decoration:none}
+.solo-audio-link:hover{background:#ffffff15}
+.solo-link{display:flex;flex-direction:column;gap:8px}.solo-link small,.solo-link p{color:var(--muted);font-size:13px;margin:0}.solo-link .text-link{margin-top:auto}
+@media(max-width:600px){.solo-release .release-heading h1{font-size:clamp(35px,10vw,52px)}.solo-release .release-cover-label strong{font-size:24px}}
+.solo-art-background{z-index:-2}
+.solo-release .release-hero-body{position:relative;z-index:0}
+.solo-release .release-cover{grid-template-rows:minmax(0,1.15fr) minmax(0,.85fr)}
+.solo-release .release-cover-label{background:linear-gradient(130deg,var(--solo-dark),#171723);gap:5px;text-align:center}
+.solo-release .release-cover-label strong{font-size:clamp(20px,1.8vw,42px)}
+.solo-release .release-cover-label small,.solo-release .release-cover-label span{color:var(--solo-pale);letter-spacing:.08em}
+@media(max-width:600px){.solo-release .release-cover-label strong{font-size:20px}.solo-release .release-cover-label span{font-size:7px}}
+.solo-release .release-cover{grid-template-columns:minmax(0,1fr);align-items:stretch;justify-items:stretch}
+.solo-release .release-cover-label{width:100%;height:100%}
+.solo-release .release-bg{opacity:.83;z-index:-2}
+.solo-release.indigo .release-overlay{background:linear-gradient(90deg,#0b172ac2,#0e1e37b0 52%,#10244145),linear-gradient(0deg,#080b16a0,transparent 55%)}
+.solo-album-art{position:relative;isolation:isolate;overflow:hidden;background:var(--a)}
+.solo-album-art-photo{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;object-position:center 25%;z-index:-2}
+.solo-album-art::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#101018f0,transparent 72%),linear-gradient(160deg,#12122070,transparent 50%);z-index:-1}
+.solo-album-art strong,.solo-album-art .album-label,.solo-album-art .album-year{color:#fff;text-shadow:0 1px 5px #000}

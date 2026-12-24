@@ -470,7 +470,437 @@
     "colors": [
       "#344132",
       "#bdc59a"
-    ]
+    ],
+    "subtitle": "Свобода. Неуместность. Свой собственный язык.",
+    "aboutTitle": "Альбом, созданный как открытая творческая мастерская",
+    "about": [
+      "Вместо того чтобы строить второй альбом вокруг нескольких громких имён, RM собрал авторскую команду со своей особой эстетикой. В основе проекта оказался San Yawn из Balming Tiger; JNKYRD стал одним из ключевых продюсеров. Альтернативный R&B-артист Mokyo участвовал в создании пяти композиций, а музыканты HYUKOH принесли в проект отдельные творческие идеи. Например, OHHYUK и Kuo из Sunset Rollercoaster работали над Come back to me, а INWOO сыграл перкуссию в Nuts и Domodachi.",
+      "Здесь визуальная сторона не сводится к единой стилистике рекламной кампании. Для Come back to me привлекли Ли Сон Джина, создателя сериала Beef, а режиссёром LOST! стал Aube Perrie. Другие ролики снял Pennacky, в том числе Groin и Nuts Live. Такой выбор позволяет разным частям одного альбома иметь собственный киноязык. Сначала зрители получили несколько работ в течение мая и июня, а в декабре вышел клип Around the world in a day, основанный на материале фильма.",
+      "Экспериментальный характер релиза не помешал его признанию: в рейтинге Billboard 200 за 8 июня 2024 года альбом дебютировал на пятой позиции. На UK Music Video Awards 2024 клип LOST! победил, в частности, в категориях международного альтернативного видео и художественного оформления. Это свидетельство интереса не только к музыке RM, но и к экспериментальной визуальной стороне проекта."
+    ],
+    "sources": [
+      {
+        "label": "BIGHIT — официальное объявление альбома",
+        "url": "https://weverse.io/bts/notice/19131"
+      },
+      {
+        "label": "Weverse Magazine — альтернативные артисты и творческие сотрудничества",
+        "url": "https://magazine.weverse.io/article/view/1134?artist=BTS&lang=en"
+      },
+      {
+        "label": "Weverse Magazine — режиссёры и визуальный язык альбома",
+        "url": "https://magazine.weverse.io/article/view/1143?lang=en"
+      },
+      {
+        "label": "Billboard — чарт от 8 июня 2024",
+        "url": "https://ca.billboard.com/charts/billboard-200/2024-06-08"
+      },
+      {
+        "label": "UK Music Video Awards — официальный архив победителей 2024",
+        "url": "https://awards.ukmva.com/years/2024"
+      },
+      {
+        "label": "Weverse Magazine — интервью режиссёров документального фильма",
+        "url": "https://magazine.weverse.io/article/view/1297?artist=BTS&lang=en"
+      },
+      {
+        "label": "BIFF — карточка документальной премьеры",
+        "url": "https://biff.kr/eng/html/archive/arc_history_view.asp?kind=history&m_idx=75976&pyear=2024"
+      }
+    ],
+    "photoCollections": [
+      {
+        "title": "Concept Photo 1",
+        "category": "Фотосессия",
+        "period": "Май 2024",
+        "platform": "Weverse",
+        "url": "https://weverse.io/bts/media/2-140681218",
+        "coverLabel": "CONCEPT 01",
+        "mode": "link-only",
+        "eraLabel": "RPWP"
+      },
+      {
+        "title": "Concept Photo 2",
+        "category": "Фотосессия",
+        "period": "Май 2024",
+        "platform": "Weverse",
+        "url": "https://weverse.io/bts/media/1-140780665",
+        "coverLabel": "CONCEPT 02",
+        "mode": "link-only",
+        "eraLabel": "RPWP"
+      },
+      {
+        "title": "Concept Photo 3",
+        "category": "Фотосессия",
+        "period": "Май 2024",
+        "platform": "Weverse",
+        "url": "https://weverse.io/bts/media/3-163741558",
+        "coverLabel": "CONCEPT 03",
+        "mode": "link-only",
+        "eraLabel": "RPWP"
+      },
+      {
+        "title": "Right Place, Wrong Person — Photo Sketch",
+        "category": "Закулисье",
+        "period": "2024",
+        "platform": "Weverse",
+        "url": "https://weverse.io/bts/media/2-143367509",
+        "coverLabel": "PHOTO SKETCH",
+        "mode": "link-only",
+        "eraLabel": "RPWP"
+      },
+      {
+        "title": "Альтернативные артисты, с которыми работал RM",
+        "category": "Съёмки и коллаборации",
+        "period": "Июнь 2024",
+        "platform": "Weverse",
+        "url": "https://weverse.io/bts/media/4-168667049",
+        "coverLabel": "TEAM RM",
+        "mode": "link-only",
+        "eraLabel": "RPWP"
+      },
+      {
+        "title": "Фильм RM: Right People, Wrong Place — Official Photo",
+        "category": "Документальный фильм",
+        "period": "2024–2025",
+        "platform": "Weverse",
+        "url": "https://weverse.io/bts/media/3-194594191",
+        "coverLabel": "FILM PHOTO",
+        "mode": "link-only",
+        "eraLabel": "RPWP"
+      },
+      {
+        "title": "За кадром документального фильма",
+        "category": "Закулисье",
+        "period": "Декабрь 2024",
+        "platform": "Weverse",
+        "url": "https://weverse.io/bts/media/3-187708058",
+        "coverLabel": "BEHIND",
+        "mode": "link-only",
+        "eraLabel": "RPWP"
+      },
+      {
+        "title": "Галерея фильма — Busan International Film Festival",
+        "category": "Кинофестиваль",
+        "period": "Октябрь 2024",
+        "platform": "BIFF",
+        "url": "https://biff.kr/eng/html/archive/arc_history_view.asp?kind=history&m_idx=75976&pyear=2024",
+        "coverLabel": "BIFF 2024",
+        "mode": "link-only",
+        "eraLabel": "RPWP"
+      }
+    ],
+    "externalLinks": [
+      {
+        "title": "Альбом на официальной странице релиза",
+        "url": "https://rm.lnk.to/rightplacewrongperson",
+        "platform": "BIGHIT / официальный переход к площадкам",
+        "mode": "link-only"
+      },
+      {
+        "title": "RM: Right People, Wrong Place — фильм в Weverse",
+        "url": "https://weverse.io/bts/media/3-193947813",
+        "platform": "Weverse",
+        "note": "Платный VOD, может потребоваться вход; не бесплатный просмотр.",
+        "mode": "link-only"
+      },
+      {
+        "title": "Официальные условия VOD",
+        "url": "https://weverse.io/bts/notice/26100",
+        "platform": "Weverse",
+        "note": "Субтитры: корейские, английские, японские и китайские; русские не подтверждены.",
+        "mode": "link-only"
+      },
+      {
+        "title": "Пролог к фильму",
+        "url": "https://weverse.io/bts/live/3-194389392",
+        "platform": "Weverse",
+        "note": "Официальный материал о процессе записи. Возможно потребуется аккаунт.",
+        "mode": "link-only"
+      }
+    ],
+    "mediaPolicy": "Все ролики/аудио и официальные фотоальбомы — только внешние ссылки; статичные превью по URL из YouTube oEmbed; не встраивать плеер, не скачивать аудио/видео, не копировать защищённые фото.",
+    "videos": [
+      {
+        "title": "Come back to me",
+        "type": "Клип",
+        "label": "Official MV",
+        "url": "https://www.youtube.com/watch?v=NrfikKxF4Ps",
+        "platform": "YouTube",
+        "youtubeId": "NrfikKxF4Ps",
+        "channel": "HYBE LABELS",
+        "description": "Предрелизный клип режиссёра Ли Сон Джина.",
+        "mode": "link-only",
+        "thumbnail": "https://i.ytimg.com/vi/NrfikKxF4Ps/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "RM 'Come back to me' Official MV",
+        "oembedAuthor": "HYBE LABELS",
+        "oembedAuthorUrl": "https://www.youtube.com/@HYBELABELS"
+      },
+      {
+        "title": "LOST!",
+        "type": "Клип",
+        "label": "Official MV",
+        "url": "https://www.youtube.com/watch?v=kq6UVL3H6SI",
+        "platform": "YouTube",
+        "youtubeId": "kq6UVL3H6SI",
+        "channel": "HYBE LABELS",
+        "description": "Заглавный трек; режиссёр Aube Perrie.",
+        "mode": "link-only",
+        "thumbnail": "https://i.ytimg.com/vi/kq6UVL3H6SI/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "RM 'LOST!' Official MV",
+        "oembedAuthor": "HYBE LABELS",
+        "oembedAuthorUrl": "https://www.youtube.com/@HYBELABELS"
+      },
+      {
+        "title": "Groin",
+        "type": "Клип",
+        "label": "Official MV",
+        "url": "https://www.youtube.com/watch?v=ChAXAFqzBpw",
+        "platform": "YouTube",
+        "youtubeId": "ChAXAFqzBpw",
+        "channel": "HYBE LABELS",
+        "description": "Клип режиссёра Pennacky.",
+        "mode": "link-only",
+        "thumbnail": "https://i.ytimg.com/vi/ChAXAFqzBpw/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "RM 'Groin' Official MV",
+        "oembedAuthor": "HYBE LABELS",
+        "oembedAuthorUrl": "https://www.youtube.com/@HYBELABELS"
+      },
+      {
+        "title": "Domodachi (feat. Little Simz)",
+        "type": "Клип",
+        "label": "Official MV",
+        "url": "https://www.youtube.com/watch?v=bZPQImItCEg",
+        "platform": "YouTube",
+        "youtubeId": "bZPQImItCEg",
+        "channel": "HYBE LABELS",
+        "description": "Совместная работа с Little Simz.",
+        "mode": "link-only",
+        "thumbnail": "https://i.ytimg.com/vi/bZPQImItCEg/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "RM 'Domodachi (feat. Little Simz)' Official MV",
+        "oembedAuthor": "HYBE LABELS",
+        "oembedAuthorUrl": "https://www.youtube.com/@HYBELABELS"
+      },
+      {
+        "title": "ㅠㅠ (Credit Roll)",
+        "type": "Клип",
+        "label": "Official MV",
+        "url": "https://www.youtube.com/watch?v=p6w64hIPloI",
+        "platform": "YouTube",
+        "youtubeId": "p6w64hIPloI",
+        "channel": "HYBE LABELS",
+        "description": "Клип режиссёра Pennacky.",
+        "mode": "link-only",
+        "thumbnail": "https://i.ytimg.com/vi/p6w64hIPloI/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "RM 'ㅠㅠ (Credit Roll)' Official MV",
+        "oembedAuthor": "HYBE LABELS",
+        "oembedAuthorUrl": "https://www.youtube.com/@HYBELABELS"
+      },
+      {
+        "title": "Around the world in a day (feat. Moses Sumney)",
+        "type": "Клип",
+        "label": "Official MV",
+        "url": "https://www.youtube.com/watch?v=4iHUTm1kpyU",
+        "platform": "YouTube",
+        "youtubeId": "4iHUTm1kpyU",
+        "channel": "HYBE LABELS",
+        "description": "Видеоработа на основе материала документального фильма.",
+        "mode": "link-only",
+        "thumbnail": "https://i.ytimg.com/vi/4iHUTm1kpyU/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "RM 'Around the world in a day (feat. Moses Sumney)' Official MV",
+        "oembedAuthor": "HYBE LABELS",
+        "oembedAuthorUrl": "https://www.youtube.com/@HYBELABELS"
+      },
+      {
+        "title": "Nuts",
+        "type": "Выступление",
+        "label": "Live Video",
+        "url": "https://www.youtube.com/watch?v=z7FiZTE1NiI",
+        "platform": "YouTube",
+        "youtubeId": "z7FiZTE1NiI",
+        "channel": "BANGTANTV",
+        "description": "Официальное живое исполнение, режиссёр Pennacky; не концертный тур.",
+        "mode": "link-only",
+        "thumbnail": "https://i.ytimg.com/vi/z7FiZTE1NiI/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "RM 'Nuts' Live Video",
+        "oembedAuthor": "BANGTANTV",
+        "oembedAuthorUrl": "https://www.youtube.com/@BTS"
+      },
+      {
+        "title": "Come back to me",
+        "type": "Тизер",
+        "label": "Official Teaser",
+        "url": "https://www.youtube.com/watch?v=1Q7O8eS5OLk",
+        "platform": "YouTube",
+        "youtubeId": "1Q7O8eS5OLk",
+        "channel": "HYBE LABELS",
+        "description": "Предрелизный тизер.",
+        "mode": "link-only",
+        "thumbnail": "https://i.ytimg.com/vi/1Q7O8eS5OLk/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "RM 'Come back to me' Official Teaser",
+        "oembedAuthor": "HYBE LABELS",
+        "oembedAuthorUrl": "https://www.youtube.com/@HYBELABELS"
+      },
+      {
+        "title": "LOST!",
+        "type": "Тизер",
+        "label": "Official Teaser",
+        "url": "https://www.youtube.com/watch?v=f1WPZG8Kc4o",
+        "platform": "YouTube",
+        "youtubeId": "f1WPZG8Kc4o",
+        "channel": "HYBE LABELS",
+        "description": "Тизер заглавного клипа.",
+        "mode": "link-only",
+        "thumbnail": "https://i.ytimg.com/vi/f1WPZG8Kc4o/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "RM 'LOST!' Official Teaser",
+        "oembedAuthor": "HYBE LABELS",
+        "oembedAuthorUrl": "https://www.youtube.com/@HYBELABELS"
+      },
+      {
+        "title": "RM: Right People, Wrong Place",
+        "type": "Документальный фильм",
+        "label": "Special Trailer",
+        "url": "https://www.youtube.com/watch?v=2qepS30_wdA",
+        "platform": "YouTube",
+        "youtubeId": "2qepS30_wdA",
+        "channel": "BANGTANTV",
+        "description": "Специальный трейлер для премьеры на BIFF.",
+        "mode": "link-only",
+        "thumbnail": "https://i.ytimg.com/vi/2qepS30_wdA/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "'RM: Right People, Wrong Place' Special Trailer",
+        "oembedAuthor": "BANGTANTV",
+        "oembedAuthorUrl": "https://www.youtube.com/@BTS"
+      },
+      {
+        "title": "RM: Right People, Wrong Place",
+        "type": "Документальный фильм",
+        "label": "Official Trailer",
+        "url": "https://www.youtube.com/watch?v=I1L775W4Y5w",
+        "platform": "YouTube",
+        "youtubeId": "I1L775W4Y5w",
+        "channel": "BANGTANTV",
+        "description": "Официальный трейлер международного кинопроката.",
+        "mode": "link-only",
+        "thumbnail": "https://i.ytimg.com/vi/I1L775W4Y5w/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "'RM: Right People, Wrong Place' Official Trailer",
+        "oembedAuthor": "BANGTANTV",
+        "oembedAuthorUrl": "https://www.youtube.com/@BTS"
+      },
+      {
+        "title": "Right People, Wrong Place",
+        "type": "Аудио",
+        "label": "Official Audio · BIGHIT MUSIC",
+        "url": "https://www.youtube.com/watch?v=uARrDKH_M8s",
+        "platform": "YouTube",
+        "youtubeId": "uARrDKH_M8s",
+        "channel": "RM - Topic",
+        "description": "Автоматически созданная официальная музыкальная публикация.",
+        "mode": "link-only",
+        "thumbnail": "https://i.ytimg.com/vi/uARrDKH_M8s/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "Right People, Wrong Place",
+        "oembedAuthor": "RM - Topic",
+        "oembedAuthorUrl": "https://www.youtube.com/channel/UCJCAlMsCuld3v96t-9SffdA"
+      },
+      {
+        "title": "out of love",
+        "type": "Аудио",
+        "label": "Official Audio · BIGHIT MUSIC",
+        "url": "https://www.youtube.com/watch?v=rnPZ4WSlBPY",
+        "platform": "YouTube",
+        "youtubeId": "rnPZ4WSlBPY",
+        "channel": "RM - Topic",
+        "description": "Автоматически созданная официальная музыкальная публикация.",
+        "mode": "link-only",
+        "thumbnail": "https://i.ytimg.com/vi/rnPZ4WSlBPY/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "out of love",
+        "oembedAuthor": "RM - Topic",
+        "oembedAuthorUrl": "https://www.youtube.com/channel/UCJCAlMsCuld3v96t-9SffdA"
+      },
+      {
+        "title": "? (Interlude)",
+        "type": "Аудио",
+        "label": "Official Audio · BIGHIT MUSIC",
+        "url": "https://www.youtube.com/watch?v=eC1txOJS_pc",
+        "platform": "YouTube",
+        "youtubeId": "eC1txOJS_pc",
+        "channel": "RM - Topic",
+        "description": "Автоматически созданная официальная музыкальная публикация, RM, DOMi & JD BECK.",
+        "mode": "link-only",
+        "thumbnail": "https://i.ytimg.com/vi/eC1txOJS_pc/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "? (Interlude)",
+        "oembedAuthor": "RM - Topic",
+        "oembedAuthorUrl": "https://www.youtube.com/channel/UCJCAlMsCuld3v96t-9SffdA"
+      },
+      {
+        "title": "Heaven",
+        "type": "Аудио",
+        "label": "Official Audio · BIGHIT MUSIC",
+        "url": "https://www.youtube.com/watch?v=VlIboHAuDDY",
+        "platform": "YouTube",
+        "youtubeId": "VlIboHAuDDY",
+        "channel": "RM - Topic",
+        "description": "Автоматически созданная официальная музыкальная публикация.",
+        "mode": "link-only",
+        "thumbnail": "https://i.ytimg.com/vi/VlIboHAuDDY/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "Heaven",
+        "oembedAuthor": "RM - Topic",
+        "oembedAuthorUrl": "https://www.youtube.com/channel/UCJCAlMsCuld3v96t-9SffdA"
+      }
+    ],
+    "releasePage": true,
+    "theme": "rpwp",
+    "coverPhoto": "rm-love-your-w-2023",
+    "backgroundPhoto": null,
+    "galleryIds": [
+      "rm-love-your-w-2023"
+    ],
+    "photoNote": "RM на мероприятии Love Your W в 2023 году, в период подготовки второго альбома. Это не официальная фотосессия или обложка Right Place, Wrong Person.",
+    "titleTrack": "LOST!"
   },
   {
     "id": "jhope-hope-on-the-street",
@@ -676,7 +1106,353 @@
     "colors": [
       "#29345e",
       "#92a4d5"
-    ]
+    ],
+    "releasePage": true,
+    "theme": "indigo",
+    "subtitle": "Память. Искусство. Поиски себя.",
+    "aboutTitle": "Личный архив десятилетия",
+    "about": [
+      "Indigo можно воспринимать как личный архив Ким Намджуна на пороге нового этапа. Он вышел 2 декабря 2022 года, спустя четыре года после микстейпа mono., и собрал десять композиций о переживаниях, взрослении и непростом соседстве публичной жизни с личной. Вместо единственного жанра RM выбрал диалог с девятью приглашёнными исполнителями.",
+      "Композиция Yun отсылает к корейскому художнику Юн Хёнгыну. Первые три трека возвращают RM к истокам его интереса к хип-хопу, а средняя часть смещает фокус к любви, одиночеству и переменам. В финале Wild Flower с youjeen и No.2 с parkjiyoon образуют эмоциональное завершение: оглядываясь на прожитое, артист продолжает искать собственное направление.",
+      "Необычайно важна и визуальная концепция. Студия Sparks Edition использовала цианотипию — фотографическую печать, при которой свет оставляет на обработанной поверхности синие силуэты. Это объясняет глубокий синий цвет и ощущение следов, оставленных временем. RM представил песни и в пространстве художественного центра Dia Beacon, и в камерном клубе Rolling Hall."
+    ],
+    "sources": [
+      {
+        "label": "BIGHIT MUSIC — объявление о релизе",
+        "url": "https://weverse.io/bts/notice/9917"
+      },
+      {
+        "label": "Weverse Magazine — история и структура альбома",
+        "url": "https://magazine.weverse.io/article/view/600?lang=en"
+      },
+      {
+        "label": "Weverse Magazine — создание дизайна Indigo, A ji-hye (Sparks Edition)",
+        "url": "https://magazine.weverse.io/article/view/639?lang=en"
+      },
+      {
+        "label": "Официальный треклист",
+        "url": "https://weverse.io/bts/media/3-108268334"
+      },
+      {
+        "label": "Официальные варианты издания",
+        "url": "https://weverse.io/bts/notice/9953"
+      }
+    ],
+    "photoCollections": [
+      {
+        "id": "indigo-photo",
+        "title": "Indigo — официальная фотосессия",
+        "category": "Фотосессия",
+        "period": "Ноябрь–декабрь 2022",
+        "platform": "Weverse",
+        "url": "https://weverse.io/bts/media/0-108976842",
+        "coverLabel": "CONCEPT PHOTO",
+        "eraLabel": "INDIGO"
+      },
+      {
+        "id": "indigo-photo-sketch",
+        "title": "Indigo — за кадром фотосессии",
+        "category": "Фотосессия",
+        "period": "Ноябрь–декабрь 2022",
+        "platform": "Weverse",
+        "url": "https://weverse.io/bts/media/0-109008786",
+        "coverLabel": "PHOTO SKETCH",
+        "eraLabel": "INDIGO"
+      },
+      {
+        "id": "indigo-live-photos",
+        "title": "Indigo — фотографии с выступлений",
+        "category": "Концерт",
+        "period": "Декабрь 2022",
+        "platform": "Weverse",
+        "url": "https://weverse.io/bts/media/2-110070651",
+        "coverLabel": "LIVE PHOTO SKETCH",
+        "eraLabel": "INDIGO"
+      },
+      {
+        "id": "indigo-wild-flower-photos",
+        "title": "Wild Flower — фотографии со съёмок",
+        "category": "За кадром",
+        "period": "Декабрь 2022",
+        "platform": "Weverse",
+        "url": "https://weverse.io/bts/media/1-109408432",
+        "coverLabel": "WILD FLOWER",
+        "eraLabel": "INDIGO"
+      },
+      {
+        "id": "indigo-still-life-photos",
+        "title": "Still Life — фотографии со съёмок",
+        "category": "За кадром",
+        "period": "Декабрь 2022",
+        "platform": "Weverse",
+        "url": "https://weverse.io/bts/media/2-109744198",
+        "coverLabel": "STILL LIFE",
+        "eraLabel": "INDIGO"
+      },
+      {
+        "id": "indigo-design",
+        "title": "Как создавали визуальную концепцию Indigo",
+        "category": "Дизайн",
+        "period": "Эпоха Indigo",
+        "platform": "Weverse Magazine",
+        "url": "https://magazine.weverse.io/article/view/639?lang=en",
+        "coverLabel": "DESIGN NOTES",
+        "eraLabel": "INDIGO"
+      }
+    ],
+    "videos": [
+      {
+        "id": "indigo-wild-flower-mv",
+        "title": "Wild Flower (with youjeen)",
+        "type": "Клип",
+        "label": "Official MV",
+        "channel": "HYBE LABELS",
+        "date": "2022-12-02",
+        "url": "https://www.youtube.com/watch?v=u18be_kRmC0",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/u18be_kRmC0/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "RM '들꽃놀이 (with 조유진)' Official MV",
+        "oembedAuthor": "HYBE LABELS"
+      },
+      {
+        "id": "indigo-still-life-mv",
+        "title": "Still Life (with Anderson .Paak)",
+        "type": "Клип",
+        "label": "Official MV",
+        "channel": "HYBE LABELS",
+        "date": "2022-12-07",
+        "url": "https://www.youtube.com/watch?v=2vfmL4q2koo",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/2vfmL4q2koo/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "RM 'Still Life (with Anderson .Paak)' Official MV",
+        "oembedAuthor": "HYBE LABELS"
+      },
+      {
+        "id": "indigo-dia-beacon",
+        "title": "RM Live in New York @ Dia Beacon",
+        "type": "Выступление",
+        "label": "Live Performance",
+        "channel": "BANGTANTV",
+        "date": "2022-12-08",
+        "url": "https://www.youtube.com/watch?v=gduuajhODOU",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/gduuajhODOU/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "RM Live in New York @ Dia Beacon",
+        "oembedAuthor": "BANGTANTV"
+      },
+      {
+        "id": "indigo-rolling-hall",
+        "title": "RM Live in Seoul @ Rolling Hall",
+        "type": "Выступление",
+        "label": "Live Performance",
+        "channel": "BANGTANTV",
+        "date": "2022-12-15",
+        "url": "https://www.youtube.com/watch?v=6ZIh3ZLbUv8",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/6ZIh3ZLbUv8/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "RM Live in Seoul @ 롤링홀",
+        "oembedAuthor": "BANGTANTV"
+      },
+      {
+        "id": "indigo-tiny-desk",
+        "title": "RM of BTS: Tiny Desk (Home) Concert",
+        "type": "Выступление",
+        "label": "NPR Music",
+        "channel": "NPR Music",
+        "date": "2022-12-02",
+        "url": "https://www.youtube.com/watch?v=CKg3FV5gwMc",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/CKg3FV5gwMc/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "RM of BTS: Tiny Desk (Home) Concert",
+        "oembedAuthor": "NPR Music"
+      },
+      {
+        "id": "indigo-identity-film",
+        "title": "Indigo — Identity Film",
+        "type": "Концепт",
+        "label": "Identity Film",
+        "channel": "HYBE LABELS",
+        "date": null,
+        "url": "https://www.youtube.com/watch?v=ka1cfP1qiXs",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/ka1cfP1qiXs/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "RM 'Indigo' Identity Film",
+        "oembedAuthor": "HYBE LABELS"
+      },
+      {
+        "id": "indigo-magazine-film",
+        "title": "Indigo — Album Magazine Film",
+        "type": "Документальный фильм",
+        "label": "Album Magazine Film",
+        "channel": "BANGTANTV",
+        "date": "2022-12-03",
+        "url": "https://www.youtube.com/watch?v=lRy8OYhLO-A",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/lRy8OYhLO-A/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "RM 'Indigo' Album Magazine Film",
+        "oembedAuthor": "BANGTANTV"
+      },
+      {
+        "id": "indigo-wild-flower-behind",
+        "title": "Wild Flower — за кадром клипа",
+        "type": "За кадром",
+        "label": "MV Shoot Sketch",
+        "channel": "BANGTANTV",
+        "date": "2022-12-08",
+        "url": "https://www.youtube.com/watch?v=q6AE2RC9tCA",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/q6AE2RC9tCA/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "[EPISODE] RM ‘들꽃놀이 (with 조유진)’ MV Shoot Sketch - BTS (방탄소년단)",
+        "oembedAuthor": "BANGTANTV"
+      },
+      {
+        "id": "indigo-still-life-behind",
+        "title": "Still Life — за кадром клипа",
+        "type": "За кадром",
+        "label": "MV Shoot Sketch",
+        "channel": "BANGTANTV",
+        "date": null,
+        "url": "https://www.youtube.com/watch?v=lPRLgAMro8k",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/lPRLgAMro8k/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "[EPISODE] RM ‘Still Life (with Anderson .Paak)’ MV Shoot Sketch - BTS (방탄소년단)",
+        "oembedAuthor": "BANGTANTV"
+      },
+      {
+        "id": "indigo-dia-beacon-behind",
+        "title": "Live in New York — за кадром",
+        "type": "За кадром",
+        "label": "Shoot Sketch",
+        "channel": "BANGTANTV",
+        "date": null,
+        "url": "https://www.youtube.com/watch?v=sHqE8Av0GCA",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/sHqE8Av0GCA/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "[EPISODE] RM ‘Live in New York’ Shoot Sketch - BTS (방탄소년단)",
+        "oembedAuthor": "BANGTANTV"
+      },
+      {
+        "id": "indigo-rolling-hall-behind",
+        "title": "Live in Seoul — за кадром",
+        "type": "За кадром",
+        "label": "Concert Sketch",
+        "channel": "BANGTANTV",
+        "date": "2023-03-16",
+        "url": "https://www.youtube.com/watch?v=I9e2s24HqPg",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/I9e2s24HqPg/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailSource": "YouTube oEmbed",
+        "officialTitle": "[EPISODE] RM 'Live in Seoul' Concert Sketch - BTS (방탄소년단)",
+        "oembedAuthor": "BANGTANTV"
+      },
+      {
+        "id": "indigo-wild-flower-teaser",
+        "title": "Wild Flower — тизер",
+        "type": "Тизер",
+        "label": "Official Teaser",
+        "channel": "BTS · Weverse",
+        "date": null,
+        "url": "https://weverse.io/bts/media/0-109255949",
+        "platform": "Weverse",
+        "thumbnail": null
+      },
+      {
+        "id": "indigo-still-life-teaser",
+        "title": "Still Life — тизер",
+        "type": "Тизер",
+        "label": "Official Teaser",
+        "channel": "BTS · Weverse",
+        "date": null,
+        "url": "https://weverse.io/bts/media/0-109635746",
+        "platform": "Weverse",
+        "thumbnail": null
+      },
+      {
+        "id": "indigo-magazine-teaser",
+        "title": "Indigo — тизер фильма об альбоме",
+        "type": "Тизер",
+        "label": "Album Magazine Film Teaser",
+        "channel": "BTS · Weverse",
+        "date": null,
+        "url": "https://weverse.io/bts/media/4-108368233",
+        "platform": "Weverse",
+        "thumbnail": null
+      },
+      {
+        "id": "indigo-rolling-hall-teaser1",
+        "title": "RM Live in Seoul — тизер 1",
+        "type": "Тизер",
+        "label": "Rolling Hall Teaser",
+        "channel": "BTS · Weverse",
+        "date": null,
+        "url": "https://weverse.io/bts/media/4-109293429",
+        "platform": "Weverse",
+        "thumbnail": null
+      },
+      {
+        "id": "indigo-rolling-hall-teaser2",
+        "title": "RM Live in Seoul — тизер 2",
+        "type": "Тизер",
+        "label": "Rolling Hall Teaser 2",
+        "channel": "BTS · Weverse",
+        "date": null,
+        "url": "https://weverse.io/bts/media/1-110075236",
+        "platform": "Weverse",
+        "thumbnail": null
+      }
+    ],
+    "externalLinks": [
+      {
+        "title": "Слушать альбом на официальных площадках",
+        "url": "https://ingrv.es/Indigo",
+        "platform": "BIGHIT"
+      },
+      {
+        "title": "История выступления в Dia Beacon",
+        "url": "https://diaart.org/about/rmatdiabeacon",
+        "platform": "Dia Art Foundation"
+      }
+    ],
+    "coverPhoto": "rm-awards-2022",
+    "backgroundPhoto": "dia-beacon-2016",
+    "galleryIds": [
+      "rm-awards-2022",
+      "dia-beacon-2016"
+    ],
+    "photoNote": "Портрет RM на The Fact Music Awards, октябрь 2022; музей Dia Beacon (2016), где артист записал специальное выступление Indigo в 2022. Это не официальные обложка или промофотосессия.",
+    "titleTrack": "Wild Flower (with youjeen)"
   },
   {
     "id": "jin-astronaut",

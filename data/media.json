@@ -1435,5 +1435,32 @@
     "thumbWidth": 727,
     "thumbHeight": 1000,
     "preserveFrame": true
+  },
+  {
+    "id": "dia-beacon-2016",
+    "title": "Музей Dia Beacon, Нью-Йорк — место съёмки Indigo Live (здание, 2016)",
+    "member": null,
+    "category": "Места и искусство",
+    "year": 2016,
+    "author": "Acroterion",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dia_Beacon_NY1.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Dia_Beacon_NY1.jpg",
+    "width": 5147,
+    "height": 3353,
+    "src": "assets/photos/dia-beacon-2016.webp",
+    "thumb": "assets/photos/dia-beacon-2016-thumb.webp",
+    "alt": "Здание музея Dia Beacon в 2016 году",
+    "originalTitle": "Dia Beacon NY1.jpg",
+    "changes": "Преобразование в WebP; уменьшение до 4096 px и миниатюры, без увеличения разрешения.",
+    "assetWidth": 4096,
+    "assetHeight": 2668,
+    "assetStatus": "local",
+    "originalWidth": 5147,
+    "originalHeight": 3353,
+    "sourceCredit": "Own work",
+    "thumbWidth": 1000,
+    "thumbHeight": 651
   }
 ]

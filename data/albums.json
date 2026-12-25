@@ -379,7 +379,15 @@
         "previewHeight": 720
       }
     ],
-    "galleryIds": []
+    "galleryIds": [],
+    "coverVideo": {
+      "title": "SWIM — официальный клип",
+      "url": "https://www.youtube.com/watch?v=b4iVv91Z6lY",
+      "thumbnail": "https://i.ytimg.com/vi/b4iVv91Z6lY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "credit": "HYBE LABELS · публичное превью YouTube"
+    }
   },
   {
     "id": "permission-to-dance-live",

@@ -1,0 +1,507 @@
+# Медиапробелы участников
+
+Для каждой главы и детали проверена возможность использовать фото. Источники остаются ссылками, даже когда нельзя публиковать изображение.
+
+## Jin
+- **До BTS: учиться с самого начала**: Снимок именно периода стажировки с подтверждённой лицензией пока не найден.
+  - [Weverse Magazine — интервью Jin о годах стажировки](https://magazine.weverse.io/article/view/211?lang=en)
+- **2020: Moon и Abyss — две стороны одного голоса**: Не подтверждена лицензия на точные кадры Moon, Abyss или их фотосессию.
+  - [BIGHIT — MAP OF THE SOUL : 7](https://ibighit.com/en/bts/discography/detail/map_of_the_soul-7)
+  - [Weverse Magazine — сольная музыка Jin](https://magazine.weverse.io/article/view/570?lang=en)
+  - [Weverse Magazine — восемь сторон личности Jin](https://magazine.weverse.io/article/view/571?lang=en)
+  - [Weverse Magazine — интервью Jin о годах стажировки](https://magazine.weverse.io/article/view/211?lang=en)
+- **The Astronaut и Coldplay: первый официальный сингл**: Фото Jin непосредственно с Coldplay в Буэнос-Айресе с подтверждёнными правами не найдено.
+  - [BIGHIT MUSIC — The Astronaut](https://ibighit.com/legacy/jin/astronaut-en.html)
+  - [Coldplay — выступление в Буэнос-Айресе](https://www.coldplay.com/jin-of-bts-announced-as-special-guest-for-buenos-aires-broadcast/)
+- **Пауза: обязательная служба**: Открыто лицензированный снимок выхода 12 июня 2024 найден кандидатом; требуется загрузка. Не использовать частные материалы сослуживцев.
+  - [BIGHIT — официальный анонс начала службы](https://weverse.io/bts/notice/10145)
+  - [BIGHIT — официальный анонс завершения службы](https://weverse.io/bts/notice/20145)
+  - [Weverse Magazine — интервью после возвращения](https://magazine.weverse.io/article/view/1148?lang=en)
+- **Возвращение к ARMY**: Фото именно встречи FESTA с подтверждённой лицензией пока не подтверждено. Не заменять кадром с военной службы.
+  - [BIGHIT — официальный анонс завершения службы](https://weverse.io/bts/notice/20145)
+  - [BIGHIT — программа FESTA с Jin](https://weverse.io/bts/notice/19921)
+  - [Weverse Magazine — интервью после возвращения](https://magazine.weverse.io/article/view/1148?lang=en)
+- **Happy: первый сольный мини-альбом**: Официальные концепт-фото Happy доступны по ссылке, но разрешение перепубликации не подтверждено.
+  - [BIGHIT — Happy](https://ibighit.com/legacy/jin/happy-en.html)
+  - [Weverse Magazine — музыкальная концепция Happy](https://magazine.weverse.io/article/view/1290?lang=en)
+  - [Weverse Magazine — плейлист Jin и комментарии об альбоме](https://magazine.weverse.io/article/view/1272?lang=en)
+- **Echo: не одно настроение, а целый спектр**: Открытая лицензия на точную фотосессию Echo не подтверждена.
+  - [BIGHIT — Echo](https://ibighit.com/legacy/jin/echo-en.html)
+  - [Weverse Magazine — музыкальная концепция Echo](https://magazine.weverse.io/article/view/1476?lang=en)
+  - [Weverse Magazine — комментарии Jin к Echo](https://magazine.weverse.io/article/view/1468?lang=en)
+- **RUNSEOKJIN_EP.TOUR: концерт как игра со зрителями**: Точный концертный кадр сольного тура с открытой лицензией не подтверждён.
+  - [Weverse Magazine — интервью команды Run Jin](https://magazine.weverse.io/article/view/1341?artist=BTS&lang=en)
+  - [BIGHIT — официальный анонс тура](https://weverse.io/bts/notice/26462)
+  - [Weverse Magazine — репортаж тура](https://magazine.weverse.io/article/view/1586?artist=BTS&lang=en)
+- **Рыбалка, ставшая хитом**: Кадр с рыбалки и съёмок Super Tuna — только из официальных источников без подтверждённого разрешения.
+  - [Weverse Magazine — история Super Tuna](https://magazine.weverse.io/article/view/355?lang=en)
+  - [Weverse Magazine — интервью Jin к Proof](https://magazine.weverse.io/article/view/431?lang=en)
+- **Маленькие герои, созданные Jin**: Проверить лицензию на конкретный рисунок Wootteo или RJ; не подменять чужой иллюстрацией.
+  - [Weverse Magazine — восемь сторон личности Jin](https://magazine.weverse.io/article/view/571?lang=en)
+- **Кулинария и EatJin**: Нет подтверждённого фото именно этого эпизода; не подставлять случайный портрет.
+  - [Weverse Magazine — восемь сторон личности Jin](https://magazine.weverse.io/article/view/571?lang=en)
+- **Теннис — хобби, которое оказалось серьёзным**: Подлинный видеоматериал Jin’s Tennis Practice доступен у BANGTANTV; свободный фотооригинал не найден.
+  - [Weverse Magazine — восемь сторон личности Jin](https://magazine.weverse.io/article/view/571?lang=en)
+- **Геймер, который не бросил любимое занятие**: Использовать только подтверждённые фотографии игровых событий; пока нет.
+  - [Weverse Magazine — восемь сторон личности Jin](https://magazine.weverse.io/article/view/571?lang=en)
+- **Worldwide Handsome — шутка, ставшая знакомым образом**: Нет подтверждённого фото именно этого эпизода; не подставлять случайный портрет.
+  - [Weverse Magazine — восемь сторон личности Jin](https://magazine.weverse.io/article/view/571?lang=en)
+- **Не громкость, а эмоция**: Фото на репетиции вокала с подтверждённой лицензией не найдено.
+  - [Weverse Magazine — интервью Jin о годах стажировки](https://magazine.weverse.io/article/view/211?lang=en)
+  - [Weverse Magazine — сольная музыка Jin](https://magazine.weverse.io/article/view/570?lang=en)
+- **Олимпийский огонь в Париже**: Фото самого Джина с факелом пока не подтверждено для свободного распространения; доступен кандидат аэропорта 11 июля (до эстафеты).
+  - [Korea.net — репортаж очевидца об олимпийской эстафете](https://french.korea.net/NewsFocus/HonoraryReporters/view?articleId=255485)
+- **От сценического костюма к работе в гостевом доме**: Подтверждена открытая лицензия на кадр пресс-конференции 15 апреля 2025; требуется загрузка. Это не кадр серии.
+  - [Netflix — Kian’s Bizarre B&B](https://about.netflix.com/en/news/kian-bizzare-bnb-premiere)
+
+## SUGA
+- **Из Тэгу в Сеул**: Точного свободно лицензированного кадра Юнги до дебюта пока нет.
+  - [Weverse Magazine — трилогия Agust D](https://magazine.weverse.io/article/view/700?artist=BTS&lang=en)
+  - [Weverse Magazine — путь продюсера SUGA](https://magazine.weverse.io/article/view/275?artist=BTS&lang=en)
+- **Пауза, необходимая для восстановления**: Уместное публичное фото именно периода восстановления не подтверждено.
+  - [BIGHIT — объявление об операции и восстановлении](https://weverse.io/bts/notice/829)
+  - [Weverse Magazine — интервью SUGA, декабрь 2020](https://magazine.weverse.io/article/view/96?artist=BTS&lang=en)
+- **That That вместе с PSY**: Подтверждено видео PSY; отдельно разрешённое фото со съёмок не обнаружено.
+  - [Weverse Magazine — интервью о сотрудничестве с PSY](https://magazine.weverse.io/article/view/435?artist=BTS&lang=en)
+- **Время вне сцены и возвращение**: Подлинного кадра SUGA при завершении службы с подтверждённой лицензией пока нет.
+  - [BIGHIT — начало службы](https://weverse.io/bts/notice/14749)
+  - [BIGHIT — завершение службы](https://weverse.io/bts/notice/27861)
+  - [SUGA — обращение после службы](https://weverse.io/bts/artist/1-160802801)
+- **На прослушивании он придумал своё решение**: Точного фото прослушивания нет.
+  - [Weverse Magazine — путь продюсера SUGA](https://magazine.weverse.io/article/view/275?artist=BTS&lang=en)
+- **Что скрывается в имени Agust D**: Отдельное фото, относящееся именно к выбору имени, не найдено.
+  - [Weverse Magazine — трилогия Agust D](https://magazine.weverse.io/article/view/700?artist=BTS&lang=en)
+  - [Weverse Magazine — интервью SUGA о музыке](https://magazine.weverse.io/article/view/214?artist=BTS&lang=en)
+  - [Apple Music — профиль Agust D](https://music.apple.com/us/artist/agust-d/1633387333)
+- **Гитара как новый музыкальный инструмент**: Нужен снимок Юнги с гитарой с подтверждённой открытой лицензией.
+  - [Weverse Magazine — интервью SUGA, декабрь 2020](https://magazine.weverse.io/article/view/96?artist=BTS&lang=en)
+- **Eight: работать на расстоянии**: Фото точного процесса совместной работы пока нет.
+  - [Weverse Magazine — интервью SUGA, декабрь 2020](https://magazine.weverse.io/article/view/96?artist=BTS&lang=en)
+  - [Weverse Magazine — путь продюсера SUGA](https://magazine.weverse.io/article/view/275?artist=BTS&lang=en)
+- **Собеседник в собственном шоу**: Официальные кадры шоу доступны по ссылке, открытая лицензия на фото не подтверждена.
+  - [Weverse Magazine — как создаётся SUCHWITA](https://magazine.weverse.io/article/view/828?lang=en)
+- **Обещание IU, которого не стали ждать**: Нужен разрешённый кадр конкретного выпуска.
+  - [Weverse Magazine — история приглашения IU](https://magazine.weverse.io/article/view/990?artist=BTS&lang=en)
+- **Два смысла слова Haegeum**: Точный открытый кадр инструмента в контексте релиза пока не найден.
+  - [BIGHIT MUSIC — D-DAY](https://bts.ibighit.com/eng/discography/suga/detail/d-day/)
+- **Музыка как способ общения**: Фото волонтёрской работы с пациентами не используется; официальные сообщения больницы сохранены как ссылки.
+  - [Severance — создание центра](https://sev.severance.healthcare/sev/news/press/report.do?articleNo=126594&mode=view)
+  - [Severance — открытие центра](https://sev.severance.healthcare/sev/news/press/report.do?articleNo=127402&mode=view)
+- **None**: Искали Commons Suga 2010–2012; нет подтверждённого изображения именно этого периода.
+- **None**: Имеется только открытое фото премии в феврале 2016, не промо.
+- **None**: Нет открыто лицензированного кадра этой работы; Dispatch — снимок соответствующего года.
+- **None**: Источник текста подтверждён, подходящего изображения с лицензией нет.
+- **None**: Официальное видео и интервью есть, лицензия фото не подтверждена.
+- **None**: Портреты Marie Claire 2023 — контекст, не промофото.
+- **None**: Нет подходящего открытого фото; личное обращение доступно.
+- **None**: Нет точного кадра.
+- **None**: Нет подтверждённой лицензии, официальный источник текста сохранён.
+- **None**: Нет подтверждённого свободного фото процесса.
+- **None**: Официальные видео и статьи существуют; права на фото не подтверждены.
+- **None**: Нет подтверждённой открытой лицензии.
+- **None**: Нет подтверждённой открытой фотографии, относящейся к релизу.
+- **None**: Пресс-релизы больницы доступны; разрешение использования фото не подтверждено. Фото детей не подбирались.
+
+## j-hope
+- **Кванджу: улица становится сценой**: Ищется проверенный снимок команды NEURON и Хосока до дебюта.
+  - [Weverse Magazine — танцевальные истоки Хосока](https://magazine.weverse.io/article/view/675?lang=en)
+- **Hope World — мир собственного цвета**: Нужны оригинальные снимки периода микстейпа; официальные клипы сохранены как источники.
+  - [BIGHIT MUSIC — Hope World](https://ibighit.com/ja/bts/discography/j-hope/detail/hope-world)
+- **Один танец, три языка**: Нужна официально разрешённая фотография Хосока и Becky G со съёмки.
+  - [Weverse Magazine — Chicken Noodle Soup](https://magazine.weverse.io/article/view/259?lang=en)
+- **Ego, Dis-ease: свет и усталость**: Точный подтверждённый кадр к Ego или Dis-ease пока отсутствует.
+  - [BIGHIT MUSIC — MAP OF THE SOUL : 7](https://ibighit.com/en/bts/discography/detail/map_of_the_soul-7)
+  - [Weverse Magazine — интервью Хосока, 2021](https://magazine.weverse.io/article/view/210?lang=en)
+- **Jack In The Box: не только свет**: Точное промофото Jack In The Box пока не подтверждено; источники в реестре.
+  - [BIGHIT MUSIC — Jack In The Box](https://weverse.io/bts/notice/89)
+  - [Weverse Magazine — история Jack In The Box](https://magazine.weverse.io/article/view/484?lang=en)
+- **Lollapalooza — один перед огромной сценой**: Не найдено точное лицензированное фото концерта в Чикаго.
+  - [Weverse Magazine — история Jack In The Box](https://magazine.weverse.io/article/view/484?lang=en)
+  - [Weverse Magazine — интервью о новом начале](https://magazine.weverse.io/article/view/1308?lang=en)
+- **Музыка перед паузой**: Ищутся точные разрешённые снимки съёмок on the street и периода начала службы.
+  - [Weverse Magazine — танцевальные истоки Хосока](https://magazine.weverse.io/article/view/675?lang=en)
+  - [Korea.net — начало службы Хосока](https://www.korea.net/NewsFocus/Culture/view?articleId=231484)
+- **HOPE ON THE STREET — назад к корням**: Нужны точные разрешённые фото документальных съёмок и альбомной фотосессии.
+  - [BIGHIT MUSIC — HOPE ON THE STREET](https://bts.ibighit.com/eng/discography/j-hope/detail/hope-on-the-street/index.html)
+  - [Weverse Magazine — танцевальный документальный проект](https://magazine.weverse.io/article/view/1097?lang=en)
+- **Возвращение из службы**: Найден точный лицензированный кадр возвращения 17 октября 2024; ожидается добавление.
+  - [Korea.net — завершение службы](https://french.korea.net/NewsFocus/Culture/view?articleId=260073)
+  - [Weverse Magazine — интервью о новом начале](https://magazine.weverse.io/article/view/1308?lang=en)
+- **Boogaloo и king tut — язык рук и корпуса**: Нужна точная фотография занятия или танцевального мастер-класса.
+  - [Weverse Magazine — танцевальные истоки Хосока](https://magazine.weverse.io/article/view/675?lang=en)
+- **Фотографии как личные воспоминания**: Снимок фотосессии 2014 есть у Bangtan Blog, но он не показывает его личные фотографии.
+  - [Weverse Magazine — интервью Хосока, 2022](https://magazine.weverse.io/article/view/430?lang=en)
+- **Поддержка детей через Green Noble Club**: Ищется разрешённое фото мероприятия фонда; без произвольного портрета.
+  - [ChildFund Korea — отчёт фонда о пожертвованиях](https://childfund.or.kr/STH2/upload/srook_pdfs/GREEN_REPORT_PDF/greenUmbrella/GREEN_UMBRELLA_NO_205.pdf#page=29)
+- **Ритм начинается ещё до слов**: Нужен соответствующий кадр из студии.
+  - [Weverse Magazine — интервью Хосока, 2022](https://magazine.weverse.io/article/view/430?lang=en)
+  - [Weverse Magazine — танцевальные истоки Хосока](https://magazine.weverse.io/article/view/675?lang=en)
+- **Как движение стало рисунком MONA LISA**: Нужна разрешённая фотография репетиции MONA LISA.
+  - [Weverse Magazine — создание танца MONA LISA](https://magazine.weverse.io/article/view/1550?lang=en)
+- **Сценографический конструктор**: Точные снимки конструкции сцены на сольном туре пока не найдены.
+  - [Weverse Magazine — создание сценического шоу](https://magazine.weverse.io/article/view/1443?lang=en)
+- **Blue Side — музыка, к которой вернулся автор**: Нужны разрешённые материалы к релизу Blue Side.
+  - [BIGHIT MUSIC — Hope World](https://ibighit.com/ja/bts/discography/j-hope/detail/hope-world)
+  - [Weverse Magazine — интервью Хосока, 2021](https://magazine.weverse.io/article/view/210?lang=en)
+- **Танцевать рядом с наставником**: Нужен точный лицензированный совместный кадр Хосока и Boogaloo Kin.
+  - [BIGHIT MUSIC — HOPE ON THE STREET](https://bts.ibighit.com/eng/discography/j-hope/detail/hope-on-the-street/index.html)
+  - [Weverse Magazine — танцевальный документальный проект](https://magazine.weverse.io/article/view/1097?lang=en)
+- **Кванджу: улица становится сценой**: Ищется проверенный снимок команды NEURON и Хосока до дебюта.
+  - [Weverse Magazine — танцевальные истоки Хосока](https://magazine.weverse.io/article/view/675?lang=en)
+- **Из танцора в рэпера**: Подходящий точный кадр найден в архиве Bangtan Blog за февраль 2013; отдельно проверяется добавление.
+  - [Weverse Magazine — танцевальные истоки Хосока](https://magazine.weverse.io/article/view/675?lang=en)
+  - [TIME — интервью основателя BTS](https://time.com/5681494/bts-bang-si-hyuk-interview/)
+- **Hope World — мир собственного цвета**: Нужны оригинальные снимки периода микстейпа; официальные клипы сохранены как источники.
+  - [BIGHIT MUSIC — Hope World](https://ibighit.com/ja/bts/discography/j-hope/detail/hope-world)
+- **Один танец, три языка**: Нужна официально разрешённая фотография Хосока и Becky G со съёмки.
+  - [Weverse Magazine — Chicken Noodle Soup](https://magazine.weverse.io/article/view/259?lang=en)
+- **Ego, Dis-ease: свет и усталость**: Точный подтверждённый кадр к Ego или Dis-ease пока отсутствует.
+  - [BIGHIT MUSIC — MAP OF THE SOUL : 7](https://ibighit.com/en/bts/discography/detail/map_of_the_soul-7)
+  - [Weverse Magazine — интервью Хосока, 2021](https://magazine.weverse.io/article/view/210?lang=en)
+- **Jack In The Box: не только свет**: Точное промофото Jack In The Box пока не подтверждено; источники в реестре.
+  - [BIGHIT MUSIC — Jack In The Box](https://weverse.io/bts/notice/89)
+  - [Weverse Magazine — история Jack In The Box](https://magazine.weverse.io/article/view/484?lang=en)
+- **Lollapalooza — один перед огромной сценой**: Не найдено точное лицензированное фото концерта в Чикаго.
+  - [Weverse Magazine — история Jack In The Box](https://magazine.weverse.io/article/view/484?lang=en)
+  - [Weverse Magazine — интервью о новом начале](https://magazine.weverse.io/article/view/1308?lang=en)
+- **Музыка перед паузой**: Ищутся точные разрешённые снимки съёмок on the street и периода начала службы.
+  - [Weverse Magazine — танцевальные истоки Хосока](https://magazine.weverse.io/article/view/675?lang=en)
+  - [Korea.net — начало службы Хосока](https://www.korea.net/NewsFocus/Culture/view?articleId=231484)
+- **HOPE ON THE STREET — назад к корням**: Нужны точные разрешённые фото документальных съёмок и альбомной фотосессии.
+  - [BIGHIT MUSIC — HOPE ON THE STREET](https://bts.ibighit.com/eng/discography/j-hope/detail/hope-on-the-street/index.html)
+  - [Weverse Magazine — танцевальный документальный проект](https://magazine.weverse.io/article/view/1097?lang=en)
+- **Возвращение из службы**: Найден точный лицензированный кадр возвращения 17 октября 2024; ожидается добавление.
+  - [Korea.net — завершение службы](https://french.korea.net/NewsFocus/Culture/view?articleId=260073)
+  - [Weverse Magazine — интервью о новом начале](https://magazine.weverse.io/article/view/1308?lang=en)
+- **Boogaloo и king tut — язык рук и корпуса**: Нужна точная фотография занятия или танцевального мастер-класса.
+  - [Weverse Magazine — танцевальные истоки Хосока](https://magazine.weverse.io/article/view/675?lang=en)
+- **Фотографии как личные воспоминания**: Снимок фотосессии 2014 есть у Bangtan Blog, но он не показывает его личные фотографии.
+  - [Weverse Magazine — интервью Хосока, 2022](https://magazine.weverse.io/article/view/430?lang=en)
+- **Поддержка детей через Green Noble Club**: Ищется разрешённое фото мероприятия фонда; без произвольного портрета.
+  - [ChildFund Korea — отчёт фонда о пожертвованиях](https://childfund.or.kr/STH2/upload/srook_pdfs/GREEN_REPORT_PDF/greenUmbrella/GREEN_UMBRELLA_NO_205.pdf#page=29)
+- **Ритм начинается ещё до слов**: Нужен соответствующий кадр из студии.
+  - [Weverse Magazine — интервью Хосока, 2022](https://magazine.weverse.io/article/view/430?lang=en)
+  - [Weverse Magazine — танцевальные истоки Хосока](https://magazine.weverse.io/article/view/675?lang=en)
+- **Как движение стало рисунком MONA LISA**: Нужна разрешённая фотография репетиции MONA LISA.
+  - [Weverse Magazine — создание танца MONA LISA](https://magazine.weverse.io/article/view/1550?lang=en)
+- **Сценографический конструктор**: Точные снимки конструкции сцены на сольном туре пока не найдены.
+  - [Weverse Magazine — создание сценического шоу](https://magazine.weverse.io/article/view/1443?lang=en)
+- **Blue Side — музыка, к которой вернулся автор**: Нужны разрешённые материалы к релизу Blue Side.
+  - [BIGHIT MUSIC — Hope World](https://ibighit.com/ja/bts/discography/j-hope/detail/hope-world)
+  - [Weverse Magazine — интервью Хосока, 2021](https://magazine.weverse.io/article/view/210?lang=en)
+- **Танцевать рядом с наставником**: Нужен точный лицензированный совместный кадр Хосока и Boogaloo Kin.
+  - [BIGHIT MUSIC — HOPE ON THE STREET](https://bts.ibighit.com/eng/discography/j-hope/detail/hope-on-the-street/index.html)
+  - [Weverse Magazine — танцевальный документальный проект](https://magazine.weverse.io/article/view/1097?lang=en)
+
+## Jimin
+- **От школьной сцены к BTS**: Подлинный снимок именно этого события с подтверждёнными правами пока не найден; источники доступны отдельно.
+  - [Koreana — Корейский фонд, профиль Чимина](https://www.koreana.or.kr/koreana/na/ntt/selectNttInfo.do?bbsId=1114&nttSn=52147)
+  - [Weverse Magazine — хореография и творческая история Чимина](https://magazine.weverse.io/article/view/953?lang=en)
+- **Promise: маленькая песня для себя**: Подлинный снимок именно этого события с подтверждёнными правами пока не найден; источники доступны отдельно.
+  - [Weverse Magazine — сольная история Чимина](https://magazine.weverse.io/article/view/690?lang=en)
+  - [Weverse Magazine — интервью Чимина 2022](https://magazine.weverse.io/article/view/437?lang=en)
+- **Filter и Black Swan**: Подлинный снимок именно этого события с подтверждёнными правами пока не найден; источники доступны отдельно.
+  - [BIGHIT — Map of the Soul: 7](https://ibighit.com/en/bts/discography/detail/map_of_the_soul-7)
+  - [Weverse Magazine — интервью Чимина 2020](https://magazine.weverse.io/article/view/56?lang=en)
+- **MUSE в период военной службы**: Подлинный снимок именно этого события с подтверждёнными правами пока не найден; источники доступны отдельно.
+  - [BIGHIT — объявление о зачислении на службу](https://weverse.io/bts/notice/16721)
+  - [BIGHIT — объявление Closer Than This](https://weverse.io/bts/notice/16757)
+  - [BIGHIT — анонс MUSE](https://weverse.io/bts/notice/20329)
+  - [BIGHIT — MUSE](https://ibighit.com/legacy/jimin/muse-en.html)
+  - [Weverse Magazine — интервью продюсеров Pdogg и GHSTLOOP](https://magazine.weverse.io/article/view/1170?lang=en)
+- **Куртка, которая переходила от одного участника к другому**: Точного снимка с подтверждённой открытой лицензией пока нет.
+  - [Weverse Magazine — интервью Чимина 2021](https://magazine.weverse.io/article/view/215?lang=en)
+- **Костюм меняет рисунок движения**: Точного снимка с подтверждённой открытой лицензией пока нет.
+  - [Weverse Magazine — интервью Чимина 2021](https://magazine.weverse.io/article/view/215?lang=en)
+- **Прозвища с корейским характером**: Точного снимка с подтверждённой открытой лицензией пока нет.
+  - [Koreana — Корейский фонд, профиль Чимина](https://www.koreana.or.kr/koreana/na/ntt/selectNttInfo.do?bbsId=1114&nttSn=52147)
+- **Почему Set Me Free Pt.2 — не обычное продолжение**: Точного снимка с подтверждённой открытой лицензией пока нет.
+  - [Weverse Magazine — хореография и творческая история Чимина](https://magazine.weverse.io/article/view/953?lang=en)
+- **Случайное начало Rebirth**: Точного снимка с подтверждённой открытой лицензией пока нет.
+  - [Weverse Magazine — интервью продюсеров Pdogg и GHSTLOOP](https://magazine.weverse.io/article/view/1170?lang=en)
+- **Вымышленный оркестр Smeraldo**: Точного снимка с подтверждённой открытой лицензией пока нет.
+  - [Weverse Magazine — интервью продюсеров Pdogg и GHSTLOOP](https://magazine.weverse.io/article/view/1170?lang=en)
+- **Эксперимент со звучанием голоса**: Точного снимка с подтверждённой открытой лицензией пока нет.
+  - [Weverse Magazine — интервью продюсеров Pdogg и GHSTLOOP](https://magazine.weverse.io/article/view/1170?lang=en)
+- **Живая группа в Slow Dance**: Точного снимка с подтверждённой открытой лицензией пока нет.
+  - [Weverse Magazine — интервью продюсеров Pdogg и GHSTLOOP](https://magazine.weverse.io/article/view/1170?lang=en)
+- **От школьной сцены к BTS**: Подлинная открыто лицензированная фотография конкретного события
+  - [Koreana — Корейский фонд, профиль Чимина](https://www.koreana.or.kr/koreana/na/ntt/selectNttInfo.do?bbsId=1114&nttSn=52147)
+  - [Weverse Magazine — хореография и творческая история Чимина](https://magazine.weverse.io/article/view/953?lang=en)
+- **Promise: маленькая песня для себя**: Подлинная открыто лицензированная фотография конкретного события
+  - [Weverse Magazine — сольная история Чимина](https://magazine.weverse.io/article/view/690?lang=en)
+  - [Weverse Magazine — интервью Чимина 2022](https://magazine.weverse.io/article/view/437?lang=en)
+- **Filter и Black Swan**: Подлинная открыто лицензированная фотография конкретного события
+  - [BIGHIT — Map of the Soul: 7](https://ibighit.com/en/bts/discography/detail/map_of_the_soul-7)
+  - [Weverse Magazine — интервью Чимина 2020](https://magazine.weverse.io/article/view/56?lang=en)
+- **FACE: встреча с собой**: Подлинная открыто лицензированная фотография конкретного события
+  - [BIGHIT — FACE](https://ibighit.com/legacy/jimin/face-en.html)
+  - [Billboard — результаты FACE и анонс MUSE](https://ca.billboard.com/music/music-news/bts-jimin-second-solo-album-muse-release-date-announced-1235711289/)
+  - [Weverse Magazine — сольная история Чимина](https://magazine.weverse.io/article/view/690?lang=en)
+- **MUSE в период военной службы**: Подлинная открыто лицензированная фотография конкретного события
+  - [BIGHIT — объявление о зачислении на службу](https://weverse.io/bts/notice/16721)
+  - [BIGHIT — объявление Closer Than This](https://weverse.io/bts/notice/16757)
+  - [BIGHIT — анонс MUSE](https://weverse.io/bts/notice/20329)
+  - [BIGHIT — MUSE](https://ibighit.com/legacy/jimin/muse-en.html)
+  - [Weverse Magazine — интервью продюсеров Pdogg и GHSTLOOP](https://magazine.weverse.io/article/view/1170?lang=en)
+- **Куртка, которая переходила от одного участника к другому**: Подлинная открыто лицензированная фотография конкретного события
+  - [Weverse Magazine — интервью Чимина 2021](https://magazine.weverse.io/article/view/215?lang=en)
+- **Костюм меняет рисунок движения**: Подлинная открыто лицензированная фотография конкретного события
+  - [Weverse Magazine — интервью Чимина 2021](https://magazine.weverse.io/article/view/215?lang=en)
+- **Прозвища с корейским характером**: Подлинная открыто лицензированная фотография конкретного события
+  - [Koreana — Корейский фонд, профиль Чимина](https://www.koreana.or.kr/koreana/na/ntt/selectNttInfo.do?bbsId=1114&nttSn=52147)
+- **Почему Set Me Free Pt.2 — не обычное продолжение**: Подлинная открыто лицензированная фотография конкретного события
+  - [Weverse Magazine — хореография и творческая история Чимина](https://magazine.weverse.io/article/view/953?lang=en)
+- **Случайное начало Rebirth**: Подлинная открыто лицензированная фотография конкретного события
+  - [Weverse Magazine — интервью продюсеров Pdogg и GHSTLOOP](https://magazine.weverse.io/article/view/1170?lang=en)
+- **Вымышленный оркестр Smeraldo**: Подлинная открыто лицензированная фотография конкретного события
+  - [Weverse Magazine — интервью продюсеров Pdogg и GHSTLOOP](https://magazine.weverse.io/article/view/1170?lang=en)
+- **Эксперимент со звучанием голоса**: Подлинная открыто лицензированная фотография конкретного события
+  - [Weverse Magazine — интервью продюсеров Pdogg и GHSTLOOP](https://magazine.weverse.io/article/view/1170?lang=en)
+- **Живая группа в Slow Dance**: Подлинная открыто лицензированная фотография конкретного события
+  - [Weverse Magazine — интервью продюсеров Pdogg и GHSTLOOP](https://magazine.weverse.io/article/view/1170?lang=en)
+
+## V
+- **Всё началось с саксофона и случайного прослушивания**: Нужен проверенный ранний снимок до дебюта; доступной публикации с лицензией не найдено.
+  - [Rolling Stone — интервью BTS и Бан Шихёка](https://au.rollingstone.com/music/music-features/the-triumph-of-bts-25951)
+  - [Rolling Stone India — интервью V о Layover](https://rollingstoneindia.com/v-shares-the-journey-that-led-to-layover-and-how-his-bts-members-helped-get-him-there/)
+- **Хансон: дебют за пределами сцены**: Нужен точный кадр Hwarang или пресс-конференции сериала; не заменять кадром другой премьеры.
+  - [KBS World — Hwarang](https://kbsworld.kbs.co.kr/program/view.php?pg_seq=1077)
+  - [Weverse Magazine — творческая история V](https://magazine.weverse.io/article/view/366?artist=BTS&lang=en)
+- **Inner Child и Sweet Night: две интонации одной весны**: Нет проверенного свободного снимка этой конкретной сольной работы.
+  - [Weverse Magazine — творческая история V](https://magazine.weverse.io/article/view/366?artist=BTS&lang=en)
+  - [BIGHIT MUSIC — Map of the Soul: 7](https://ibighit.com/en/bts/discography/detail/map_of_the_soul-7)
+- **Blue & Grey и Snow Flower**: Требуется свободная фотография периода BE либо записи Snow Flower.
+  - [Weverse Magazine — интервью V, BE](https://magazine.weverse.io/article/view/58?lang=en)
+  - [Weverse Magazine — интервью V, Butter](https://magazine.weverse.io/article/view/212?lang=en)
+  - [Weverse Magazine — творческая история V](https://magazine.weverse.io/article/view/366?artist=BTS&lang=en)
+  - [BIGHIT MUSIC — сольная дискография V](https://ibighit.com/en/bts/discography/v)
+- **Layover: путешествие в собственном ритме**: Подтверждённого свободного фото с промосъёмки Layover пока нет; официальные материалы доступны по ссылкам.
+  - [BIGHIT MUSIC — объявление Layover](https://weverse.io/bts/notice/14760)
+  - [Rolling Stone India — интервью V о Layover](https://rollingstoneindia.com/v-shares-the-journey-that-led-to-layover-and-how-his-bts-members-helped-get-him-there/)
+  - [Weverse Magazine — визуальный мир V](https://magazine.weverse.io/article/view/867?lang=en)
+- **Музыка продолжает выходить во время службы**: Фотографии промосъёмок FRI(END)S и Winter Ahead — только официальные ссылки; открытая лицензия не подтверждена.
+  - [BIGHIT MUSIC — поступление на службу](https://weverse.io/bts/notice/17261)
+  - [BIGHIT MUSIC — FRI(END)S](https://ibighit.com/legacy/v/friends-en.html)
+  - [BIGHIT MUSIC — сольная дискография V](https://ibighit.com/en/bts/discography/v)
+- **Vante — фотографический взгляд**: Нужна фотография V с камерой или оригинальный пример его работы с разрешением.
+  - [Weverse Magazine — визуальный мир V](https://magazine.weverse.io/article/view/867?lang=en)
+- **Камера без сложных фильтров**: Нужен подтверждённый свободный снимок с камеры или за фотосъёмкой.
+  - [Weverse Magazine — интервью V, Proof](https://magazine.weverse.io/article/view/436?lang=en)
+- **Джаз как увлечение, а не только жанр**: Нужен точный снимок с трубой; права на кадры шоу не подтверждены.
+  - [Weverse Magazine — визуальный мир V](https://magazine.weverse.io/article/view/867?lang=en)
+- **Как фиолетовый стал знаком близости**: Нужен свободный точный снимок события, где впервые произнесена фраза.
+  - [Weverse Magazine — визуальный мир V](https://magazine.weverse.io/article/view/867?lang=en)
+- **Винтажная одежда и старые киноленты**: Обложки и фото фотопроекта защищены; ссылка на оригинальный материал сохранена.
+  - [Weverse Magazine — визуальный мир V](https://magazine.weverse.io/article/view/867?lang=en)
+- **Мелодии, сохранённые на потом**: Нет свободного точного снимка процесса сочинения.
+  - [Weverse Magazine — интервью V, Butter](https://magazine.weverse.io/article/view/212?lang=en)
+- **Гольф как непривычный ритм**: Нужен реальный снимок этого увлечения с ясными правами.
+  - [Weverse Magazine — интервью V, Proof](https://magazine.weverse.io/article/view/436?lang=en)
+- **TYPE 1: не только сцена**: Официальная фотокнига; разрешение на копирование отдельных изображений не найдено.
+  - [BIGHIT MUSIC — V TYPE 1](https://weverse.io/bts/notice/20490?hl=ko)
+- **Всё началось с саксофона и случайного прослушивания**: Нужен проверенный ранний снимок до дебюта; доступной публикации с лицензией не найдено.
+  - [Rolling Stone — интервью BTS и Бан Шихёка](https://au.rollingstone.com/music/music-features/the-triumph-of-bts-25951)
+  - [Rolling Stone India — интервью V о Layover](https://rollingstoneindia.com/v-shares-the-journey-that-led-to-layover-and-how-his-bts-members-helped-get-him-there/)
+- **Хансон: дебют за пределами сцены**: Нужен точный кадр Hwarang или пресс-конференции сериала; не заменять кадром другой премьеры.
+  - [KBS World — Hwarang](https://kbsworld.kbs.co.kr/program/view.php?pg_seq=1077)
+  - [Weverse Magazine — творческая история V](https://magazine.weverse.io/article/view/366?artist=BTS&lang=en)
+- **Inner Child и Sweet Night: две интонации одной весны**: Нет проверенного свободного снимка этой конкретной сольной работы.
+  - [Weverse Magazine — творческая история V](https://magazine.weverse.io/article/view/366?artist=BTS&lang=en)
+  - [BIGHIT MUSIC — Map of the Soul: 7](https://ibighit.com/en/bts/discography/detail/map_of_the_soul-7)
+- **Blue & Grey и Snow Flower**: Требуется свободная фотография периода BE либо записи Snow Flower.
+  - [Weverse Magazine — интервью V, BE](https://magazine.weverse.io/article/view/58?lang=en)
+  - [Weverse Magazine — интервью V, Butter](https://magazine.weverse.io/article/view/212?lang=en)
+  - [Weverse Magazine — творческая история V](https://magazine.weverse.io/article/view/366?artist=BTS&lang=en)
+  - [BIGHIT MUSIC — сольная дискография V](https://ibighit.com/en/bts/discography/v)
+- **Layover: путешествие в собственном ритме**: Подтверждённого свободного фото с промосъёмки Layover пока нет; официальные материалы доступны по ссылкам.
+  - [BIGHIT MUSIC — объявление Layover](https://weverse.io/bts/notice/14760)
+  - [Rolling Stone India — интервью V о Layover](https://rollingstoneindia.com/v-shares-the-journey-that-led-to-layover-and-how-his-bts-members-helped-get-him-there/)
+  - [Weverse Magazine — визуальный мир V](https://magazine.weverse.io/article/view/867?lang=en)
+- **Музыка продолжает выходить во время службы**: Фотографии промосъёмок FRI(END)S и Winter Ahead — только официальные ссылки; открытая лицензия не подтверждена.
+  - [BIGHIT MUSIC — поступление на службу](https://weverse.io/bts/notice/17261)
+  - [BIGHIT MUSIC — FRI(END)S](https://ibighit.com/legacy/v/friends-en.html)
+  - [BIGHIT MUSIC — сольная дискография V](https://ibighit.com/en/bts/discography/v)
+- **Vante — фотографический взгляд**: Нужна фотография V с камерой или оригинальный пример его работы с разрешением.
+  - [Weverse Magazine — визуальный мир V](https://magazine.weverse.io/article/view/867?lang=en)
+- **Камера без сложных фильтров**: Нужен подтверждённый свободный снимок с камеры или за фотосъёмкой.
+  - [Weverse Magazine — интервью V, Proof](https://magazine.weverse.io/article/view/436?lang=en)
+- **Джаз как увлечение, а не только жанр**: Нужен точный снимок с трубой; права на кадры шоу не подтверждены.
+  - [Weverse Magazine — визуальный мир V](https://magazine.weverse.io/article/view/867?lang=en)
+- **Как фиолетовый стал знаком близости**: Нужен свободный точный снимок события, где впервые произнесена фраза.
+  - [Weverse Magazine — визуальный мир V](https://magazine.weverse.io/article/view/867?lang=en)
+- **Винтажная одежда и старые киноленты**: Обложки и фото фотопроекта защищены; ссылка на оригинальный материал сохранена.
+  - [Weverse Magazine — визуальный мир V](https://magazine.weverse.io/article/view/867?lang=en)
+- **Мелодии, сохранённые на потом**: Нет свободного точного снимка процесса сочинения.
+  - [Weverse Magazine — интервью V, Butter](https://magazine.weverse.io/article/view/212?lang=en)
+- **Гольф как непривычный ритм**: Нужен реальный снимок этого увлечения с ясными правами.
+  - [Weverse Magazine — интервью V, Proof](https://magazine.weverse.io/article/view/436?lang=en)
+- **TYPE 1: не только сцена**: Официальная фотокнига; разрешение на копирование отдельных изображений не найдено.
+  - [BIGHIT MUSIC — V TYPE 1](https://weverse.io/bts/notice/20490?hl=ko)
+- **Фотографии эпохи и фон шапки**: Официальные промофото доступны для просмотра, но открытая лицензия для публикации отсутствует; оригиналы и обложку не копировать. Для ссылочных карточек допускается отдельное официальное статическое превью с честной подписью.
+  - [Weverse — официальная фотоподборка](https://weverse.io/bts/media/2-123698877)
+  - [Weverse — официальная фотоподборка](https://weverse.io/bts/media/3-128652191)
+  - [Weverse — официальная фотоподборка](https://weverse.io/bts/media/0-124894858)
+  - [Weverse — официальная фотоподборка](https://weverse.io/bts/media/3-131822148)
+- **Фотографии эпохи и фон шапки**: Официальные промофото доступны для просмотра, но открытая лицензия для публикации отсутствует; оригиналы и обложку не копировать. Для ссылочных карточек допускается отдельное официальное статическое превью с честной подписью.
+  - [Weverse — официальная фотоподборка](https://weverse.io/bts/media/1-137198190)
+  - [Weverse — официальная фотоподборка](https://weverse.io/bts/media/0-137181918)
+  - [Weverse — официальная фотоподборка](https://weverse.io/bts/media/3-156258689)
+
+## Jung Kook
+- **Из Пусана в мир музыки**: Подлинный лицензированный кадр довыступительного периода не подтверждён.
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/209?lang=en)
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/490?lang=en)
+- **Golden Closet Film: взгляд за камерой**: Точные фотографии со съёмки G.C.F in Tokyo не подтверждены для публикации.
+  - [BTS — G.C.F in Tokyo](https://weverse.io/bts/media/0-42328)
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/61?lang=en)
+- **My Time и собственное время**: Нет подтверждённого точного снимка работы над My Time или Still With You.
+  - [BIGHIT MUSIC — Map of the Soul: 7](https://ibighit.com/en/bts/discography/detail/map_of_the_soul-7)
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/490?lang=en)
+  - [BIGHIT MUSIC — дискография Jung Kook](https://ibighit.com/en/bts/discography/jung-kook)
+- **BE: не только перед камерой**: Кадры бэкстейджа режиссуры найдены в официальных материалах, разрешение на перепубликацию не подтверждено.
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/61?lang=en)
+  - [BIGHIT MUSIC — дискография BTS](https://ibighit.com/en/bts/discography/)
+- **Dreamers: голос на чемпионате мира**: Официальные фотографии FIFA доступны по источнику; независимая лицензия на конкретное фото выступления не подтверждена.
+  - [FIFA — церемония открытия](https://inside.fifa.com/tournaments/mens/worldcup/qatar2022/news/spectacular-opening-ceremony-signals-the-start-of-fifa-world-cup-qatar-2022)
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/825?lang=en)
+- **Seven и 3D: начало официальной сольной эры**: Подтверждённые официальные фотосессии есть в Weverse; требуется разрешение на их копирование.
+  - [BIGHIT MUSIC — Seven](https://weverse.io/bts/notice/14227)
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/825?lang=en)
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/937?lang=en)
+  - [Billboard — 3D в мировых чартах](https://ca.billboard.com/music/chart-beat/jung-kook-jack-harlow-3d-number-one-debut-global-charts-1235437392/)
+- **GOLDEN: одиннадцать граней голоса**: Фотографии альбома и сольного шоу существуют, свободная лицензия пока не подтверждена.
+  - [BIGHIT MUSIC — GOLDEN](https://weverse.io/bts/notice/15485)
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/937?lang=en)
+  - [BIGHIT MUSIC — GOLDEN Live On Stage](https://weverse.io/bts/notice/15664)
+- **Пауза, Never Let Go и документальная история**: Официальные кадры фильма и выставки требуют подтверждения прав.
+  - [BIGHIT MUSIC — военная служба](https://weverse.io/bts/notice/16721)
+  - [BIGHIT MUSIC — Never Let Go](https://weverse.io/bts/notice/19878)
+  - [BIGHIT MUSIC — I AM STILL](https://weverse.io/bts/notice/21578)
+  - [BIGHIT MUSIC — документальный сериал](https://weverse.io/bts/notice/23503)
+- **Возвращение после службы**: Фото возвращения размещены в официальном репортаже; необходимо проверить лицензию конкретных оригиналов.
+  - [Korea.net — репортаж о завершении службы](https://www.korea.net/NewsFocus/Korea_in_photos/view?articleId=273078)
+  - [Korea.net — финальные концерты HOPE ON THE STAGE](https://www.korea.net/NewsFocus/Culture/view?articleId=273373&koreanId=273318)
+- **Рисунок, который он не хотел бросать**: Нужен подлинный снимок с иллюстрацией или процесса рисования.
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/209?lang=en)
+- **Час для своего голоса**: Фотография вокальной тренировки не подтверждена.
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/209?lang=en)
+- **Между Пусаном и английским произношением**: Точный открыто лицензированный снимок не найден.
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/209?lang=en)
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/433?lang=en)
+- **Stay: идея, выросшая внутри группы**: Нет точного свободного снимка создания Stay.
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/61?lang=en)
+- **Что звучит в его собственных наушниках**: Точный открыто лицензированный снимок не найден.
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/209?lang=en)
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/908?lang=en)
+- **Общение без большой сцены**: Точный открыто лицензированный снимок не найден.
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/825?lang=en)
+- **Сто восемь дней для миллиарда**: Точный открыто лицензированный снимок не найден.
+  - [Guinness World Records — 1 миллиард](https://www.guinnessworldrecords.com/world-records/758773-fastest-time-for-a-music-track-to-reach-1-billion-streams-on-spotify-male)
+  - [Guinness World Records — 100 миллионов](https://www.guinnessworldrecords.com/world-records/756432-fastest-time-for-a-music-track-to-reach-100-million-streams-on-spotify-male)
+- **Из Пусана в мир музыки**: Подлинный лицензированный кадр довыступительного периода не подтверждён.
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/209?lang=en)
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/490?lang=en)
+- **Golden Closet Film: взгляд за камерой**: Точные фотографии со съёмки G.C.F in Tokyo не подтверждены для публикации.
+  - [BTS — G.C.F in Tokyo](https://weverse.io/bts/media/0-42328)
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/61?lang=en)
+- **My Time и собственное время**: Нет подтверждённого точного снимка работы над My Time или Still With You.
+  - [BIGHIT MUSIC — Map of the Soul: 7](https://ibighit.com/en/bts/discography/detail/map_of_the_soul-7)
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/490?lang=en)
+  - [BIGHIT MUSIC — дискография Jung Kook](https://ibighit.com/en/bts/discography/jung-kook)
+- **BE: не только перед камерой**: Кадры бэкстейджа режиссуры найдены в официальных материалах, разрешение на перепубликацию не подтверждено.
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/61?lang=en)
+  - [BIGHIT MUSIC — дискография BTS](https://ibighit.com/en/bts/discography/)
+- **Dreamers: голос на чемпионате мира**: Официальные фотографии FIFA доступны по источнику; независимая лицензия на конкретное фото выступления не подтверждена.
+  - [FIFA — церемония открытия](https://inside.fifa.com/tournaments/mens/worldcup/qatar2022/news/spectacular-opening-ceremony-signals-the-start-of-fifa-world-cup-qatar-2022)
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/825?lang=en)
+- **Seven и 3D: начало официальной сольной эры**: Подтверждённые официальные фотосессии есть в Weverse; требуется разрешение на их копирование.
+  - [BIGHIT MUSIC — Seven](https://weverse.io/bts/notice/14227)
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/825?lang=en)
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/937?lang=en)
+  - [Billboard — 3D в мировых чартах](https://ca.billboard.com/music/chart-beat/jung-kook-jack-harlow-3d-number-one-debut-global-charts-1235437392/)
+- **GOLDEN: одиннадцать граней голоса**: Фотографии альбома и сольного шоу существуют, свободная лицензия пока не подтверждена.
+  - [BIGHIT MUSIC — GOLDEN](https://weverse.io/bts/notice/15485)
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/937?lang=en)
+  - [BIGHIT MUSIC — GOLDEN Live On Stage](https://weverse.io/bts/notice/15664)
+- **Пауза, Never Let Go и документальная история**: Официальные кадры фильма и выставки требуют подтверждения прав.
+  - [BIGHIT MUSIC — военная служба](https://weverse.io/bts/notice/16721)
+  - [BIGHIT MUSIC — Never Let Go](https://weverse.io/bts/notice/19878)
+  - [BIGHIT MUSIC — I AM STILL](https://weverse.io/bts/notice/21578)
+  - [BIGHIT MUSIC — документальный сериал](https://weverse.io/bts/notice/23503)
+- **Возвращение после службы**: Фото возвращения размещены в официальном репортаже; необходимо проверить лицензию конкретных оригиналов.
+  - [Korea.net — репортаж о завершении службы](https://www.korea.net/NewsFocus/Korea_in_photos/view?articleId=273078)
+  - [Korea.net — финальные концерты HOPE ON THE STAGE](https://www.korea.net/NewsFocus/Culture/view?articleId=273373&koreanId=273318)
+- **Рисунок, который он не хотел бросать**: Нужен подлинный снимок с иллюстрацией или процесса рисования.
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/209?lang=en)
+- **Час для своего голоса**: Фотография вокальной тренировки не подтверждена.
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/209?lang=en)
+- **Между Пусаном и английским произношением**: Нет точного лицензированного кадра по теме.
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/209?lang=en)
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/433?lang=en)
+- **Stay: идея, выросшая внутри группы**: Нет точного свободного снимка создания Stay.
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/61?lang=en)
+- **Что звучит в его собственных наушниках**: Нет точного лицензированного кадра по теме.
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/209?lang=en)
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/908?lang=en)
+- **Общение без большой сцены**: Нет точного лицензированного кадра по теме.
+  - [Weverse Magazine — интервью и история](https://magazine.weverse.io/article/view/825?lang=en)
+- **Сто восемь дней для миллиарда**: Нет точного лицензированного кадра по теме.
+  - [Guinness World Records — 1 миллиард](https://www.guinnessworldrecords.com/world-records/758773-fastest-time-for-a-music-track-to-reach-1-billion-streams-on-spotify-male)
+  - [Guinness World Records — 100 миллионов](https://www.guinnessworldrecords.com/world-records/756432-fastest-time-for-a-music-track-to-reach-100-million-streams-on-spotify-male)
+- **Never Let Go — главная иллюстрация, фотографии эпохи и точные обложки подборок**: Самостоятельный клип и подтверждённая официальная фотосессия к синглу не найдены. Не подменять общими портретами; использовать типографическую обложку и официальные ссылки.
+  - [BIGHIT — анонс Never Let Go](https://weverse.io/bts/notice/19878)
+  - [BIGHIT — дискография](https://ibighit.com/en/bts/discography/jung-kook)
+- **GOLDEN — главная иллюстрация, фотографии эпохи и точные обложки подборок**: Официальные фотосессии найдены; разрешение на копирование не подтверждено. Ссылки на первоисточники сохранены.
+  - [BIGHIT — альбом GOLDEN](https://weverse.io/bts/notice/15485)
+  - [Universal Music — анонс](https://www.universalmusic.ca/2023/10/04/jung-kook-announces-debut-solo-album-golden-out-november-3/)
+  - [Weverse Magazine — музыкальная история](https://magazine.weverse.io/article/view/937?lang=en)
+  - [Weverse — GOLDEN Live On Stage](https://weverse.io/bts/notice/15664)
+  - [Weverse — I AM STILL](https://weverse.io/bts/notice/21578)
+  - [GOLDEN — SHINE](https://weverse.io/bts/media/0-127374037)
+  - [GOLDEN — SOLID](https://weverse.io/bts/media/2-127391410)
+  - [GOLDEN — SUBSTANCE](https://weverse.io/bts/media/4-135484163)
+  - [GOLDEN — за кадром фотосессии](https://weverse.io/bts/media/4-139000018)
+  - [Standing Next to You — кадры съёмок](https://weverse.io/bts/media/3-139445138)
+  - [3D — фотографии кампании](https://weverse.io/bts/media/4-135195394)
+- **Seven — главная иллюстрация, фотографии эпохи и точные обложки подборок**: Официальные фотосессии найдены; разрешение на копирование не подтверждено. Ссылки на первоисточники сохранены.
+  - [BIGHIT — анонс Seven](https://weverse.io/bts/notice/14227)
+  - [Weverse Magazine — интервью Чонгука](https://magazine.weverse.io/article/view/825?lang=en)
+  - [Guinness World Records — исторический рекорд](https://www.guinnessworldrecords.com/world-records/758773-fastest-time-for-a-music-track-to-reach-1-billion-streams-on-spotify-male)
+  - [Seven — официальная фотосессия](https://weverse.io/bts/media/0-121598963)
+  - [Seven — фотографии со съёмок клипа](https://weverse.io/bts/media/4-124951785)
+
+## Загруженные/недоступные кандидаты
+- v-hyyh-kobe-2016: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:V_%28Kim_Tae-hyung%29_at_The_Mood_For_Love_Concert_in_Kobe_in_March_2016_02.jpg). Повторить после разрешённого интервала.
+- suga-yeouido-2014: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:Suga_at_an_fansign_in_Yeouido,_in_September_2014_01.jpg). Повторить после разрешённого интервала.
+- suga-fanmeet-july-2013: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:Suga_at_a_fanmeet_in_Cheongnyangni_on_July_6,_2013.jpg). Повторить после разрешённого интервала.
+- suga-trb-seoul-2014: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:Suga_performing_at_the_TRB_in_Seoul,_in_October_2014_02.jpg). Повторить после разрешённого интервала.
+- v-dream-concert-2015: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:V_%28Kim_Tae-hyung%29_at_Dream_Concert_2015_01.jpg). Повторить после разрешённого интервала.
+- jhope-photography-2014: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:J-Hope_during_a_photography_session%2C_May_2014_01.jpg). Повторить после разрешённого интервала.
+- v-hwarang-2016: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:Kim_Tae-hyung_at_Hwarang_Press_Conference_01.png). Повторить после разрешённого интервала.
+- v-dispatch-las-vegas-2019: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:V_during_a_photoshoot_for_Korea_Dispatch_in_Las_Vegas%2C_May_2019_01.jpg). Повторить после разрешённого интервала.
+- jhope-jeonju-2013: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:J-Hope_at_the_Jeonju_Vivid_Rock_Festival_in_August_2013.jpg). Повторить после разрешённого интервала.
+- jhope-darkwild-2014: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:J-Hope_at_%22DARK%26WILD%22_Showcase_in_August_2014_14.jpg). Повторить после разрешённого интервала.
+- jhope-wings-jakarta-2017: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:J-Hope_at_The_Wings_Tour_in_Jakarta.jpg). Повторить после разрешённого интервала.
+- jhope-persona-2019: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:J-Hope_for_Dispatch_%22Boy_With_Luv%22_MV_behind_the_scene_shooting%2C_15_March_2019_01.jpg). Повторить после разрешённого интервала.
+- jhope-love-yourself-seoul-2018: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:180825-26_J-Hope_LOVE_YOURSELF_tour_in_Seoul_%282%29.jpg). Повторить после разрешённого интервала.
+- jhope-hyyh-nanjing-2016: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:J-Hope_at_The_Mood_For_Love_On_Stage_Epilogue_in_Nanjing%2C_in_July_2016_09.jpg). Повторить после разрешённого интервала.
+- jhope-fansign-2017: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:J-Hope_at_a_fanmeet_in_Myeongdong_on_September%2C_30_2017_%281%29.jpg). Повторить после разрешённого интервала.
+- jhope-november-2024: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:J-Hope_of_BTS%2C_November_22%2C_2024.png). Повторить после разрешённого интервала.
+- jhope-discharge-2024: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:BTS_J-Hope_military_discharge%2C_17_October_2024_01.png). Повторить после разрешённого интервала.
+- jin-sinchon-2014: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:Jin_at_a_fansigning_in_Sinchon%2C_11_September_2014.jpg). Повторить после разрешённого интервала.
+- jin-fansign-2013: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:Kim_Seok-jin_at_an_fansign_on_July_14%2C_2013.jpg). Повторить после разрешённого интервала.
+- jin-kian-bnb-2025: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:BTS_Jin_at_%22Kian%27s_Bizarre_B%26B%22_press_conference%2C_15_April_2025_01.png). Повторить после разрешённого интервала.
+- jin-melon-2016: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:Jin_performing_at_Melon_Music_Awards%2C_19_November_2016_01.jpg). Повторить после разрешённого интервала.
+- jin-discharge-2024: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:BTS_Jin_on_June_12%2C_2024_%281%29.jpg). Повторить после разрешённого интервала.
+- jin-fred-2025: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:BTS_Jin_at_Maison_Fred%2C_13_March_2025_04.png). Повторить после разрешённого интервала.
+- jin-wings-hk-2017: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:170514_Jin_at_the_BTS_Live_Trilogy_Episode_III_The_Wings_Tour_in_Hong_Kong.png). Повторить после разрешённого интервала.
+- jimin-kcon-2014: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:Park_Ji-min_performing_at_KCON_2014%2C_10_August_2014.jpg). Повторить после разрешённого интервала.
+- jimin-busan-fansign-2013: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:Park_Ji-min_at_an_fansign_in_Busan_on_July_27%2C_2013.jpg). Повторить после разрешённого интервала.
+- jimin-hongdae-2017: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:Park_Ji-min_at_a_fanmeet_in_Hongdae_on_February_26%2C_2017_01.jpg). Повторить после разрешённого интервала.
+- jimin-red-bullet-2015: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:Park_Ji-min_during_The_Red_Bullet_concert_in_Taipei%2C_8_March_2015.jpg). Повторить после разрешённого интервала.
+- jimin-kstar-road-2015: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:Park_Ji-min_at_K-Star_Road_Opening_Ceremony_03.jpg). Повторить после разрешённого интервала.
+- jimin-dispatch-la-2018: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:Jimin_for_BTS_5th_anniversary_party_in_LA_photoshoot_by_Dispatch%2C_May_2018_02.jpg). Повторить после разрешённого интервала.
+- jimin-paris-fashion-2025: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:Jimin_at_the_Paris_Fashion_Week%2C_1_October_2025.png). Повторить после разрешённого интервала.
+- jimin-jk-discharge-2025: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:BTS_Jung_Kook_and_Jimin_military_discharge%2C_11_June_2025.png). Повторить после разрешённого интервала.
+- jimin-taemin-singapore-2017: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:Lee_Tae-min_and_Park_Ji-min_at_Music_Bank_in_Singapore_01.jpg). Повторить после разрешённого интервала.

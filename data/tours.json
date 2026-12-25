@@ -119,7 +119,8 @@
       "tour": "BTS WORLD TOUR ‘ARIRANG’",
       "status": "past",
       "url": "https://ibighit.com/en/bts/tour/",
-      "description": "Техасский этап тура."
+      "description": "Техасский этап тура.",
+      "photoIds": []
     },
     {
       "id": "mexico-city-2026-05-07",
@@ -371,7 +372,12 @@
       "tour": "BTS WORLD TOUR ‘ARIRANG’",
       "status": "past",
       "url": "https://ibighit.com/en/bts/tour/",
-      "description": "Финальные даты европейской части в опубликованном графике."
+      "description": "Финальные даты европейской части в опубликованном графике.",
+      "photoIds": [
+        "group-paris-stage-2026",
+        "group-paris-2026",
+        "group-stadium-2026"
+      ]
     },
     {
       "id": "paris-2026-07-18",
@@ -623,7 +629,8 @@
       "tour": "BTS WORLD TOUR ‘ARIRANG’",
       "status": "past",
       "url": "https://ibighit.com/en/bts/tour/",
-      "description": "Три даты в столице Перу."
+      "description": "Три даты в столице Перу.",
+      "photoIds": []
     },
     {
       "id": "lima-2026-10-10",
@@ -1378,147 +1385,1496 @@
       "category": "Официальное",
       "year": 2026,
       "description": "Профили участников и официальный каталог группы.",
-      "url": "https://ibighit.com/en/bts/"
+      "url": "https://ibighit.com/en/bts/",
+      "photoId": "group-mexico-palace-2026",
+      "mediaId": "group-mexico-palace-2026",
+      "visualKind": "archive-photo",
+      "visualCaption": "BTS в Национальном дворце Мехико, 2026. Архивная иллюстрация официального портала.",
+      "visualCredit": "Eneas De Troya · CC BY 4.0",
+      "visualSource": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_y_BTS_en_Palacio_Nacional.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
       "title": "ARIRANG — расписание мирового тура",
       "category": "Концерты",
       "year": 2026,
       "description": "Официальные даты и площадки. Перед поездкой сверяйте актуальные анонсы и продажу билетов.",
-      "url": "https://ibighit.com/en/bts/tour/"
+      "url": "https://ibighit.com/en/bts/tour/",
+      "photoId": "group-madrid-stadium-2026",
+      "mediaId": "group-madrid-stadium-2026",
+      "visualKind": "archive-photo",
+      "visualCaption": "Панорама стадиона в Мадриде, 2026. Архив тура.",
+      "visualCredit": "Elwin594 · CC0 1.0",
+      "visualSource": "https://commons.wikimedia.org/wiki/File:BTS_Arirang_Tour_in_Madrid.jpg",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
     {
       "title": "Weverse Spot: ARIRANG",
       "category": "Концерты",
       "year": 2026,
       "description": "Официальный гид по городам и событиям тура.",
-      "url": "https://spot.weverse.io/tour/bts-world-tour-arirang"
+      "url": "https://spot.weverse.io/tour/bts-world-tour-arirang",
+      "photoId": "group-stadium-2026",
+      "mediaId": "group-stadium-2026",
+      "visualKind": "archive-photo",
+      "visualCaption": "Стадион в Париже, 2026. Архив тура.",
+      "visualCredit": "Chiyako92 · CC BY-SA 4.0",
+      "visualSource": "https://commons.wikimedia.org/wiki/File:BTS_Arirang_World_Tour_in_Paris_(17_July_2026)_-_stadium_view.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "title": "Сингапур — BTS THE CITY ARIRANG",
       "category": "Концерты",
       "year": 2026,
       "description": "Памятный официальный гид по декабрьским концертам и фан-событиям города.",
-      "url": "https://weverse.io/bts/notice/40721"
+      "url": "https://weverse.io/bts/notice/40721",
+      "visualKind": "archive-photo",
+      "visualCaption": "Архивный вид площадки в Сингапуре, 2014.",
+      "visualCredit": "Deoma12 · CC BY-SA 3.0",
+      "visualSource": "https://commons.wikimedia.org/wiki/File:New_Singapore_National_Stadium.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "title": "ARIRANG — репортаж о туре",
       "category": "Статьи",
       "year": 2026,
       "description": "Weverse Magazine о постановке концертов и творческом замысле тура.",
-      "url": "https://magazine.weverse.io/article/view/1899?artist=BTS&lang=en"
+      "url": "https://magazine.weverse.io/article/view/1899?artist=BTS&lang=en",
+      "photoId": "group-paris-2026",
+      "mediaId": "group-paris-2026",
+      "visualKind": "archive-photo",
+      "visualCaption": "ARIRANG — концерт в Париже, 2026. Архивный кадр.",
+      "visualCredit": "Chiyako92 · CC BY-SA 4.0",
+      "visualSource": "https://commons.wikimedia.org/wiki/File:BTS_Arirang_World_Tour_in_Paris_(17_July_2026)_-_final_ment.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "title": "BTS: THE RETURN",
       "category": "Документальное",
       "year": 2026,
       "description": "Документальный фильм о возвращении группы и записи ARIRANG. Внешняя страница Netflix; требуется подписка и региональная доступность.",
-      "url": "https://www.netflix.com/title/82158609"
+      "url": "https://www.netflix.com/title/82158609",
+      "visualKind": "official-video-preview",
+      "previewUrl": "https://i.ytimg.com/vi/jRig7JvOpWg/maxresdefault.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/jRig7JvOpWg/hqdefault.jpg",
+      "thumbnailWidth": 480,
+      "thumbnailHeight": 360,
+      "previewWidth": 1280,
+      "previewHeight": 720,
+      "visualCaption": "Официальный трейлер документального фильма.",
+      "visualCredit": "Netflix · публичное превью YouTube",
+      "previewCredit": "Netflix · YouTube",
+      "previewSource": "https://www.youtube.com/watch?v=jRig7JvOpWg",
+      "visualSource": "https://www.youtube.com/watch?v=jRig7JvOpWg",
+      "license": "Публичное превью внешней ссылки; не заявляется лицензия на перепубликацию. HTTP статического превью проверить.",
+      "relatedVideoUrl": "https://www.youtube.com/watch?v=jRig7JvOpWg"
     },
     {
       "title": "BTS THE COMEBACK LIVE | ARIRANG",
       "category": "Концерты",
       "year": 2026,
       "description": "Официальный материал Netflix о выступлении 21 марта на площади Кванхвамун. Внешняя страница, доступ зависит от подписки и региона.",
-      "url": "https://www.netflix.com/tudum/features/how-to-watch-bts-the-comeback-live-on-netflix-date-time"
+      "url": "https://www.netflix.com/tudum/features/how-to-watch-bts-the-comeback-live-on-netflix-date-time",
+      "visualKind": "official-video-preview",
+      "previewUrl": "https://i.ytimg.com/vi/X6EHtzcmiPw/maxresdefault.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/X6EHtzcmiPw/hqdefault.jpg",
+      "thumbnailWidth": 480,
+      "thumbnailHeight": 360,
+      "previewWidth": 1280,
+      "previewHeight": 720,
+      "visualCaption": "Официальный трейлер BTS THE COMEBACK LIVE | ARIRANG.",
+      "visualCredit": "Netflix · публичное превью YouTube",
+      "previewCredit": "Netflix · YouTube",
+      "previewSource": "https://www.youtube.com/watch?v=X6EHtzcmiPw",
+      "visualSource": "https://www.youtube.com/watch?v=X6EHtzcmiPw",
+      "license": "Публичное превью внешней ссылки; не заявляется лицензия на перепубликацию. HTTP статического превью проверить.",
+      "relatedVideoUrl": "https://www.youtube.com/watch?v=X6EHtzcmiPw"
     },
     {
       "title": "BANGTANTV",
       "category": "Видео",
       "year": 2026,
       "description": "Официальный YouTube-канал: сценические материалы, короткие BANGTAN BOMB, влоги, интервью и BTS EPISODE. Ссылка открывает YouTube.",
-      "url": "https://www.youtube.com/channel/UCLkAepWjdylmXSltofFvsYQ"
+      "url": "https://www.youtube.com/channel/UCLkAepWjdylmXSltofFvsYQ",
+      "photoId": "group-fifa-final-2026",
+      "mediaId": "group-fifa-final-2026",
+      "visualKind": "archive-photo",
+      "visualCaption": "BTS на финале FIFA World Cup, 2026. Архивная иллюстрация канала.",
+      "visualCredit": "Daniel Torok · The White House · Public Domain (US government)",
+      "visualSource": "https://www.whitehouse.gov/gallery/president-donald-j-trump-and-first-lady-melania-trump-attend-the-fifa-world-cup-final-july-19-2026/",
+      "license": "Public Domain (US government)",
+      "licenseUrl": "https://www.whitehouse.gov/copyright/"
     },
     {
       "title": "BTS Community Media",
       "category": "Видео",
       "year": 2026,
       "description": "Официальная медиатека Weverse с клипами, влогами и интервью; часть материалов может требовать входа или покупки.",
-      "url": "https://weverse.io/bts/media?hl=en"
+      "url": "https://weverse.io/bts/media?hl=en",
+      "visualKind": "official-video-preview",
+      "previewUrl": "https://i.ytimg.com/vi/xEDzDYmVXlg/maxresdefault.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/xEDzDYmVXlg/hqdefault.jpg",
+      "thumbnailWidth": 480,
+      "thumbnailHeight": 360,
+      "previewWidth": 1280,
+      "previewHeight": 720,
+      "visualCaption": "Официальное превью BTS in Toronto Preview.",
+      "visualCredit": "BANGTANTV · публичное превью YouTube",
+      "previewCredit": "BANGTANTV · YouTube",
+      "previewSource": "https://www.youtube.com/watch?v=xEDzDYmVXlg",
+      "visualSource": "https://www.youtube.com/watch?v=xEDzDYmVXlg",
+      "license": "Публичное превью внешней ссылки; не заявляется лицензия на перепубликацию. HTTP статического превью проверить.",
+      "relatedVideoUrl": "https://www.youtube.com/watch?v=xEDzDYmVXlg"
     },
     {
       "title": "BTS in Toronto — EP. 1",
       "category": "Шоу",
       "year": 2026,
       "description": "Первый выпуск серии о поездке BTS в Торонто. Официальная страница Weverse.",
-      "url": "https://weverse.io/bts/media/3-242207484"
+      "url": "https://weverse.io/bts/media/3-242207484",
+      "visualKind": "official-video-preview",
+      "previewUrl": "https://i.ytimg.com/vi/qmp3RB7qbN4/maxresdefault.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/qmp3RB7qbN4/hqdefault.jpg",
+      "thumbnailWidth": 480,
+      "thumbnailHeight": 360,
+      "previewWidth": 1280,
+      "previewHeight": 720,
+      "visualCaption": "Официальное превью BTS in Toronto EP. 1.",
+      "visualCredit": "BANGTANTV · публичное превью YouTube",
+      "previewCredit": "BANGTANTV · YouTube",
+      "previewSource": "https://www.youtube.com/watch?v=qmp3RB7qbN4",
+      "visualSource": "https://www.youtube.com/watch?v=qmp3RB7qbN4",
+      "license": "Публичное превью внешней ссылки; не заявляется лицензия на перепубликацию. HTTP статического превью проверить.",
+      "relatedVideoUrl": "https://www.youtube.com/watch?v=qmp3RB7qbN4"
     },
     {
       "title": "BTS in Toronto — EP. 2",
       "category": "Шоу",
       "year": 2026,
       "description": "Вторая серия о приключениях участников в Торонто.",
-      "url": "https://weverse.io/bts/media/3-242310070"
+      "url": "https://weverse.io/bts/media/3-242310070",
+      "visualKind": "official-video-preview",
+      "previewUrl": "https://i.ytimg.com/vi/pfUnfbaNarg/maxresdefault.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/pfUnfbaNarg/hqdefault.jpg",
+      "thumbnailWidth": 480,
+      "thumbnailHeight": 360,
+      "previewWidth": 1280,
+      "previewHeight": 720,
+      "visualCaption": "Официальное превью BTS in Toronto EP. 2.",
+      "visualCredit": "BANGTANTV · публичное превью YouTube",
+      "previewCredit": "BANGTANTV · YouTube",
+      "previewSource": "https://www.youtube.com/watch?v=pfUnfbaNarg",
+      "visualSource": "https://www.youtube.com/watch?v=pfUnfbaNarg",
+      "license": "Публичное превью внешней ссылки; не заявляется лицензия на перепубликацию. HTTP статического превью проверить.",
+      "relatedVideoUrl": "https://www.youtube.com/watch?v=pfUnfbaNarg"
     },
     {
       "title": "ARIRANG in Europe — Sketch",
       "category": "Закулисье",
       "year": 2026,
       "description": "Официальный взгляд за кулисы европейского этапа тура.",
-      "url": "https://weverse.io/bts/media/1-180638414"
+      "url": "https://weverse.io/bts/media/1-180638414",
+      "visualKind": "official-video-preview",
+      "previewUrl": "https://i.ytimg.com/vi/qhB30FChG18/maxresdefault.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/qhB30FChG18/hqdefault.jpg",
+      "thumbnailWidth": 480,
+      "thumbnailHeight": 360,
+      "previewWidth": 1280,
+      "previewHeight": 720,
+      "visualCaption": "Официальное превью европейского закулисья ARIRANG.",
+      "visualCredit": "BANGTANTV · публичное превью YouTube",
+      "previewCredit": "BANGTANTV · YouTube",
+      "previewSource": "https://www.youtube.com/watch?v=qhB30FChG18",
+      "visualSource": "https://www.youtube.com/watch?v=qhB30FChG18",
+      "license": "Публичное превью внешней ссылки; не заявляется лицензия на перепубликацию. HTTP статического превью проверить.",
+      "relatedVideoUrl": "https://www.youtube.com/watch?v=qhB30FChG18"
     },
     {
       "title": "10 Years & 10 Things That Changed the World",
       "category": "Статьи",
       "year": 2023,
       "description": "Большой интерактивный материал Weverse Magazine о десятилетии BTS и развитии их творчества.",
-      "url": "https://magazine.weverse.io/article/view/779?lang=en"
+      "url": "https://magazine.weverse.io/article/view/779?lang=en",
+      "photoId": "group-hyyh-fansign-2015",
+      "mediaId": "group-hyyh-fansign-2015",
+      "visualKind": "archive-photo",
+      "visualCaption": "Архивная встреча BTS с поклонниками в Сеуле, 2015. Не снимок из статьи.",
+      "visualCredit": "JinTime · CC BY 4.0",
+      "visualSource": "https://commons.wikimedia.org/wiki/File:BTS_at_a_fansigning_event,_16_May_2015.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "title": "BTS Monuments: Beyond The Star",
       "category": "Документальное",
       "year": 2023,
       "description": "Восьмисерийный документальный проект Disney+ о десяти годах группы. Информация от правообладателя; просмотр зависит от подписки и региона.",
-      "url": "https://press.disneyplus.com/news/disney-plus-bts-monuments-beyond-the-star-debuts-december-20"
+      "url": "https://press.disneyplus.com/news/disney-plus-bts-monuments-beyond-the-star-debuts-december-20",
+      "visualKind": "official-video-preview",
+      "previewUrl": "https://i.ytimg.com/vi/eXUZ0hEtEFs/maxresdefault.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/eXUZ0hEtEFs/hqdefault.jpg",
+      "thumbnailWidth": 480,
+      "thumbnailHeight": 360,
+      "previewWidth": 1280,
+      "previewHeight": 720,
+      "visualCaption": "Официальный специальный трейлер BTS Monuments: Beyond The Star.",
+      "visualCredit": "BANGTANTV · публичное превью YouTube",
+      "previewCredit": "BANGTANTV · YouTube",
+      "previewSource": "https://www.youtube.com/watch?v=eXUZ0hEtEFs",
+      "visualSource": "https://www.youtube.com/watch?v=eXUZ0hEtEFs",
+      "license": "Публичное превью внешней ссылки; не заявляется лицензия на перепубликацию. HTTP статического превью проверить.",
+      "relatedVideoUrl": "https://www.youtube.com/watch?v=eXUZ0hEtEFs"
     },
     {
       "title": "SUGA: интервью к релизу Proof",
       "category": "Интервью",
       "year": 2022,
       "description": "Юнги рассказывает о работе над антологией, возвращении к ранним записям и отношении к поклонникам. Официальное интервью Weverse Magazine.",
-      "url": "https://magazine.weverse.io/article/view/435?lang=en"
+      "url": "https://magazine.weverse.io/article/view/435?lang=en",
+      "photoId": "suga-music-bank-2014",
+      "mediaId": "suga-music-bank-2014",
+      "visualKind": "archive-photo",
+      "visualCaption": "Архивный портрет SUGA на пресс-конференции Music Bank, 2014. Не фотография интервью Proof.",
+      "visualCredit": "Musiclover1086 · CC BY-SA 4.0",
+      "visualSource": "https://commons.wikimedia.org/wiki/File:Sugabts2014.JPG",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "title": "BTS Proof — интервью и фотографии",
       "category": "Интервью",
       "year": 2022,
       "description": "Официальная публикация с материалами релизного цикла Proof и переходами к интервью участников.",
-      "url": "https://magazine.weverse.io/article/view/439?artist=BTS&lang=en"
+      "url": "https://magazine.weverse.io/article/view/439?artist=BTS&lang=en",
+      "photoId": "jhope-fact-2022",
+      "mediaId": "jhope-fact-2022",
+      "visualKind": "archive-photo",
+      "visualCaption": "Архивный кадр j-hope на The Fact Music Awards, 2022. Не фотография интервью Proof.",
+      "visualCredit": "Btspurplegalaxy · CC BY-SA 4.0",
+      "visualSource": "https://commons.wikimedia.org/wiki/File:J-Hope_at_the_2022_Fact_Music_Awards_on_October_8,_2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "title": "Run BTS! — первый выпуск",
       "category": "Шоу",
       "year": 2015,
       "description": "Начало развлекательного шоу с заданиями, играми и совместными приключениями участников.",
-      "url": "https://weverse.io/bts/media/4-104694022"
+      "url": "https://weverse.io/bts/media/4-104694022",
+      "visualKind": "official-video-preview",
+      "previewUrl": "https://i.ytimg.com/vi/5XisXVcbZEw/maxresdefault.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/5XisXVcbZEw/hqdefault.jpg",
+      "thumbnailWidth": 480,
+      "thumbnailHeight": 360,
+      "previewWidth": 1280,
+      "previewHeight": 720,
+      "visualCaption": "Официальное превью первого выпуска Run BTS! 2015.",
+      "visualCredit": "BANGTANTV · публичное превью YouTube",
+      "previewCredit": "BANGTANTV · YouTube",
+      "previewSource": "https://www.youtube.com/watch?v=5XisXVcbZEw",
+      "visualSource": "https://www.youtube.com/watch?v=5XisXVcbZEw",
+      "license": "Публичное превью внешней ссылки; не заявляется лицензия на перепубликацию. HTTP статического превью проверить.",
+      "relatedVideoUrl": "https://www.youtube.com/watch?v=5XisXVcbZEw"
     },
     {
       "title": "Run BTS — как создаётся шоу",
       "category": "Статьи",
       "year": 2021,
       "description": "Weverse Magazine о развитии Run BTS, экспериментах с форматами и работе съёмочной команды.",
-      "url": "https://magazine.weverse.io/article/view/109?artist=1&category=6&lang=en&query="
+      "url": "https://magazine.weverse.io/article/view/109?artist=1&category=6&lang=en&query=",
+      "photoId": "group-fanmeeting-2014",
+      "mediaId": "group-fanmeeting-2014",
+      "visualKind": "archive-photo",
+      "visualCaption": "Архивный снимок фан-встречи BTS 2014; иллюстрация истории шоу, не кадр съёмочной площадки.",
+      "visualCredit": "SugaTime · CC BY 4.0",
+      "visualSource": "https://commons.wikimedia.org/wiki/File:BTS_at_a_fanmeeting_outside_%22Music_Bank%22_studios,_12_September_2014.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "title": "BTS — интервью перед Grammy",
       "category": "Интервью",
       "year": 2021,
       "description": "Разговор с участниками перед их первой номинацией Grammy.",
-      "url": "https://www.grammy.com/news/bts-interview-2021-grammys-meet-the-first-time-grammy-nominee/"
+      "url": "https://www.grammy.com/news/bts-interview-2021-grammys-meet-the-first-time-grammy-nominee/",
+      "photoId": "group-la-2021",
+      "mediaId": "group-la-2021",
+      "visualKind": "archive-photo",
+      "visualCaption": "BTS на концерте в Лос-Анджелесе, 2021. Не снимок из интервью Recording Academy.",
+      "visualCredit": "Monbmon · CC BY-SA 4.0",
+      "visualSource": "https://commons.wikimedia.org/wiki/File:BTS_Permission_to_Dance_On_Stage_Dec_1,_2021.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "title": "LOVE MYSELF — BTS и UNICEF",
       "category": "Статьи",
       "year": 2024,
       "description": "Официальная информация о благотворительном сотрудничестве и влиянии кампании на молодых людей.",
-      "url": "https://www.unicef.org/bts-and-unicef-celebrate-love-myself-campaign-renewed-support-unicefs-onmymind-initiative"
+      "url": "https://www.unicef.org/bts-and-unicef-celebrate-love-myself-campaign-renewed-support-unicefs-onmymind-initiative",
+      "photoId": "group-white-house-2022",
+      "mediaId": "group-white-house-2022",
+      "visualKind": "archive-photo",
+      "visualCaption": "BTS в Белом доме, 2022. Архивный кадр социальной деятельности, не фото события UNICEF.",
+      "visualCredit": "The White House · Public Domain (US government)",
+      "visualSource": "https://commons.wikimedia.org/wiki/File:BTS_at_the_White_House_on_May_31%2C_2022.jpg",
+      "license": "Public Domain (US government)",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-POTUS"
     },
     {
       "title": "BTS — Grammy Awards & Nominations",
       "category": "Официальное",
       "year": 2026,
       "description": "Профиль группы и история номинаций на сайте Recording Academy.",
-      "url": "https://www.grammy.com/artists/bts/287749/"
+      "url": "https://www.grammy.com/artists/bts/287749/",
+      "photoId": "group-gda-2017",
+      "mediaId": "group-gda-2017",
+      "visualKind": "archive-photo",
+      "visualCaption": "BTS на Golden Disk Awards, 2017. Архивный кадр, не съемка Grammy.",
+      "visualCredit": "AJEONG_JM · CC BY 4.0",
+      "visualSource": "https://commons.wikimedia.org/wiki/File:BTS_at_the_31st_Golden_Disk_Awards.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "title": "BTS in Toronto — Preview",
+      "category": "Шоу",
+      "year": 2026,
+      "description": "Официальное превью серии о путешествии в Торонто.",
+      "url": "https://www.youtube.com/watch?v=xEDzDYmVXlg",
+      "visualKind": "official-video-preview",
+      "previewUrl": "https://i.ytimg.com/vi/xEDzDYmVXlg/maxresdefault.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/xEDzDYmVXlg/hqdefault.jpg",
+      "thumbnailWidth": 480,
+      "thumbnailHeight": 360,
+      "previewWidth": 1280,
+      "previewHeight": 720,
+      "visualCaption": "Официальное превью BTS in Toronto.",
+      "visualCredit": "BANGTANTV · публичное превью YouTube",
+      "previewCredit": "BANGTANTV · YouTube",
+      "previewSource": "https://www.youtube.com/watch?v=xEDzDYmVXlg",
+      "visualSource": "https://www.youtube.com/watch?v=xEDzDYmVXlg",
+      "license": "Публичное превью внешней ссылки; не заявляется лицензия на перепубликацию. HTTP статического превью проверить."
+    },
+    {
+      "title": "BTS WORLD TOUR ARIRANG IN NEW JERSEY — SPOT",
+      "category": "Концерты",
+      "year": 2026,
+      "description": "Официальный проморолик концертного издания, а не полная запись.",
+      "url": "https://www.youtube.com/watch?v=cn48ZpDjQUM",
+      "visualKind": "official-video-preview",
+      "previewUrl": "https://i.ytimg.com/vi/cn48ZpDjQUM/maxresdefault.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/cn48ZpDjQUM/hqdefault.jpg",
+      "thumbnailWidth": 480,
+      "thumbnailHeight": 360,
+      "previewWidth": 1280,
+      "previewHeight": 720,
+      "visualCaption": "Официальный проморолик издания New Jersey.",
+      "visualCredit": "BANGTANTV · публичное превью YouTube",
+      "previewCredit": "BANGTANTV · YouTube",
+      "previewSource": "https://www.youtube.com/watch?v=cn48ZpDjQUM",
+      "visualSource": "https://www.youtube.com/watch?v=cn48ZpDjQUM",
+      "license": "Публичное превью внешней ссылки; не заявляется лицензия на перепубликацию. HTTP статического превью проверить."
+    },
+    {
+      "title": "ARIRANG — Kaohsiung & Jakarta Live Viewing",
+      "category": "Концерты",
+      "year": 2026,
+      "description": "Официальный трейлер кинотеатральных показов.",
+      "url": "https://www.youtube.com/watch?v=xzTFYPnoum8",
+      "visualKind": "official-video-preview",
+      "previewUrl": "https://i.ytimg.com/vi/xzTFYPnoum8/maxresdefault.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/xzTFYPnoum8/hqdefault.jpg",
+      "thumbnailWidth": 480,
+      "thumbnailHeight": 360,
+      "previewWidth": 1280,
+      "previewHeight": 720,
+      "visualCaption": "Официальный трейлер Kaohsiung & Jakarta.",
+      "visualCredit": "Официальная публикация трейлера · публичное превью YouTube",
+      "previewCredit": "Официальная публикация трейлера · YouTube",
+      "previewSource": "https://www.youtube.com/watch?v=xzTFYPnoum8",
+      "visualSource": "https://www.youtube.com/watch?v=xzTFYPnoum8",
+      "license": "Публичное превью внешней ссылки; не заявляется лицензия на перепубликацию. HTTP статического превью проверить."
+    }
+  ],
+  "richHistory": {
+    "title": "История BTS",
+    "subtitle": "Семь голосов. От первой мечты до новой эпохи.",
+    "intro": "Музыкальный и человеческий путь семерых участников: от тренировочного зала, первых концертов и поиска собственного языка до мировой сцены, отдельных творческих маршрутов и возвращения BTS.",
+    "chapters": [
+      {
+        "id": "history-forming",
+        "year": 2010,
+        "period": "2010–2013",
+        "title": "До BTS: семеро собираются в одну группу",
+        "status": "occurred",
+        "category": "Истоки",
+        "text": "В 2010 году в молодой компании Big Hit Entertainment появился юный рэпер Ким Намджун. Бан Шихёк рассказывал, что продюсер Pdogg познакомил его с демозаписью RM; артист стал первым участником будущей команды. Изначальная идея хип-хоп-проекта постепенно расширилась до формата группы, в которой рядом существуют рэп, пение и хореография.\n\nСледующие годы заняла работа с будущими участниками. В коллектив пришли ещё шесть молодых людей с разным музыкальным опытом: SUGA, j-hope, Jin, Jimin, V и Jung Kook. Каждый перевёз с собой свою биографию, амбиции и музыкальный вкус. В отличие от крупнейших компаний корейской индустрии, Big Hit тогда не располагала сопоставимыми ресурсами.\n\nТак появился коллектив, которому предстояло научиться создавать одну историю из семи голосов. Возможность писать о собственном опыте и близость к слушателям становятся важными принципами уже на этом этапе.",
+        "significance": "BTS возникли не из готового образа: группу постепенно сформировали вокруг музыки и разных творческих характеров.",
+        "sources": [
+          {
+            "label": "Rolling Stone — интервью участников и Бан Шихёка",
+            "url": "https://au.rollingstone.com/music/music-features/the-triumph-of-bts-25951"
+          },
+          {
+            "label": "TIME — интервью Бан Шихёка",
+            "url": "https://time.com/5681494/bts-bang-si-hyuk-interview/"
+          }
+        ],
+        "mediaIds": [],
+        "imageNote": "Фотография общего состава до дебюта с подтверждёнными правами пока не найдена.",
+        "galleries": []
+      },
+      {
+        "id": "history-debut",
+        "year": 2013,
+        "period": "12–13 июня 2013",
+        "title": "Семь имён слышит мир",
+        "status": "occurred",
+        "category": "Дебют",
+        "text": "12 июня 2013 года вышел 2 COOL 4 SKOOL, на следующий день группа дебютировала на телевизионной сцене. В условиях насыщенной корейской индустрии новая команда сделала ставку на резкий хип-хоп, настойчивый рэп и синхронную хореографию. Семеро начинающих артистов уже участвуют в создании музыки.\n\nNo More Dream задаёт вопрос о собственных мечтах, We Are Bulletproof Pt.2 показывает энергию дебютного коллектива, а более спокойная Like обозначает возможность ещё одной музыкальной интонации. Молодому слушателю предлагают увидеть себя в этих песнях, а не только наблюдать за тщательно выстроенным шоу.",
+        "significance": "Первый релиз заложил принцип: рассказывать о молодости голосом людей, которые сами её проживают.",
+        "sources": [
+          {
+            "label": "Источник — Начало истории",
+            "url": "https://bts.ibighit.com/kor/discography/detail/2_cool_4_school.html"
+          },
+          {
+            "label": "Официальная дискография — 2 COOL 4 SKOOL",
+            "url": "https://bts-official.jp/discography/262ae044bd32"
+          },
+          {
+            "label": "Weverse Magazine — история десятилетия BTS",
+            "url": "https://magazine.weverse.io/article/view/983?artist=BTS&lang=en"
+          }
+        ],
+        "mediaIds": [
+          "group-debut-2013"
+        ],
+        "imageNote": "Групповой снимок с фестиваля культуры и искусства 2013 года, не с дебютного шоу.",
+        "galleries": []
+      },
+      {
+        "id": "history-school",
+        "year": 2014,
+        "period": "Сентябрь 2013 – февраль 2014",
+        "title": "Школьная трилогия: мечты, счастье, первая любовь",
+        "status": "occurred",
+        "category": "Музыка",
+        "text": "Первые три релиза образуют музыкальную школьную историю. В O!RUL8,2? BTS размышляют о давлении системы образования, о необходимости соответствовать чужим ожиданиям и о том, кто вправе решать, что значит жить счастливо. В Skool Luv Affair на передний план выходит первая любовь.\n\nЭта ранняя серия показывает не только темы, но и способ организации альбомов: участники выстраивают связный разговор через несколько релизов, где эмоциональные композиции, рэп-секции и разговорные скиты дополняют друг друга. Резкая Boy In Luv и мягкая Just One Day демонстрируют неожиданный контраст.",
+        "significance": "Сформировался узнаваемый характер BTS: музыка говорит о том, что волнует ровесников, не ограничиваясь одним настроением.",
+        "sources": [
+          {
+            "label": "Официальная дискография — O!RUL8,2?",
+            "url": "https://bts-official.jp/discography/9c4e8b7c9c7d"
+          },
+          {
+            "label": "Официальная дискография — SKOOL LUV AFFAIR",
+            "url": "https://ibighit.com/zh/bts/discography/detail/skool_luv_affair"
+          },
+          {
+            "label": "Big Hit — школьная трилогия",
+            "url": "https://ibighit.com/zh/bts/discography/detail/skool_luv_affair"
+          }
+        ],
+        "mediaIds": [
+          "group-2014"
+        ],
+        "imageNote": "Фотография двух участников в мае 2014 относится к ранней эпохе, а не к оригинальной промосъёмке школьного цикла.",
+        "galleries": []
+      },
+      {
+        "id": "history-red-bullet",
+        "year": 2014,
+        "period": "Июнь–октябрь 2014",
+        "title": "Япония, первый альбом и первые собственные концерты",
+        "status": "occurred",
+        "category": "Сцена",
+        "text": "В июне BTS выпустили японский дебют NO MORE DREAM -Japanese Ver.- и начали знакомиться с новой аудиторией. В августе выходит DARK & WILD — первый полноформатный корейский альбом. Он расширяет пространство хип-хопа, R&B и гитарных интонаций.\n\n17 октября в сеульском AX Hall стартовал The Red Bullet. Это ещё не концертный гигант будущих мировых туров, а выступление в относительно небольшом зале, где группа видит зрителей почти вблизи. Собственная программа дала BTS возможность показать музыкальные и танцевальные номера за рамками короткого телеэфира.",
+        "significance": "Появилась первая собственная концертная глава и новая зарубежная аудитория.",
+        "sources": [
+          {
+            "label": "Официальная дискография — DARK & WILD",
+            "url": "https://bts-official.jp/discography/2e21a3f26376"
+          },
+          {
+            "label": "Официальная дискография — NO MORE DREAM – Japanese Ver.",
+            "url": "https://bts-official.jp/discography/27582c983e2c?categoryId=61&page=5"
+          },
+          {
+            "label": "Официальный архив — The Red Bullet",
+            "url": "https://magazine.weverse.io/article/view/779?lang=en"
+          },
+          {
+            "label": "Weverse Magazine — история десятилетия BTS",
+            "url": "https://magazine.weverse.io/article/view/983?artist=BTS&lang=en"
+          }
+        ],
+        "mediaIds": [
+          "group-fanmeeting-2014"
+        ],
+        "imageNote": "Фан-встреча Music Bank 12 сентября 2014, не концерт The Red Bullet.",
+        "galleries": []
+      },
+      {
+        "id": "history-hyyh",
+        "year": 2015,
+        "period": "Апрель–ноябрь 2015",
+        "title": "HYYH: самый прекрасный и самый хрупкий момент",
+        "status": "occurred",
+        "category": "Музыка",
+        "text": "Весной 2015 года BTS выпустили The Most Beautiful Moment in Life Pt.1. Визуальные истории семи героев соединяются с песнями о дружбе, стремлении жить и страхе перед взрослым будущим. В I NEED U слышны более мягкая мелодическая подача и сильное эмоциональное напряжение. Группа впервые заняла первое место в музыкальной телепрограмме.\n\nОсенью продолжение Pt.2 переносит акцент на движение вперёд. RUN, Never Mind и Butterfly предлагают разные стороны переживания юности. Вместо отдельных независимых клипов появляются переплетающиеся мотивы, которые поклонники могут исследовать как единую историю.",
+        "significance": "Эта эпоха стала одним из первых больших переломов: BTS приобрели новый творческий язык и аудиторию, для которой важна история за песнями.",
+        "sources": [
+          {
+            "label": "Официальная дискография — The Most Beautiful Moment in Life Pt.1",
+            "url": "https://bts.ibighit.com/eng/discography/detail/hwayangyeonhwa-pt1.html"
+          },
+          {
+            "label": "Официальная дискография — The Most Beautiful Moment in Life Pt.2",
+            "url": "https://bts-official.jp/discography/99339ca3a29e"
+          },
+          {
+            "label": "TIME — интервью RM о первых успехах BTS",
+            "url": "https://time.com/4833807/rap-monster-bts-interview/"
+          },
+          {
+            "label": "Weverse Magazine — история десятилетия BTS",
+            "url": "https://magazine.weverse.io/article/view/983?artist=BTS&lang=en"
+          }
+        ],
+        "mediaIds": [
+          "group-hyyh-fansign-2015"
+        ],
+        "imageNote": "Фан-сайн HYYH pt.1 16 мая 2015 — подлинное событие этой эпохи.",
+        "galleries": []
+      },
+      {
+        "id": "history-hyyh-epilogue",
+        "year": 2016,
+        "period": "Май–август 2016",
+        "title": "Young Forever: последняя глава юности",
+        "status": "occurred",
+        "category": "Тур и релиз",
+        "text": "2 мая 2016 года выходит специальный альбом Young Forever, который завершает серию The Most Beautiful Moment in Life. Он возвращает слушателя к уже знакомым песням, добавляет новые композиции и другие версии, превращая два мини-альбома в завершённый музыкальный цикл.\n\nОдновременно BTS растут как концертная группа: этап On Stage: Epilogue в Азии включил 14 шоу в десяти городах. От небольшого первого зала они пришли к крупным площадкам, на которых совместная история оживает через песни, сценические переходы и реакцию ARMY.",
+        "significance": "HYYH стала полноценным миром: музыкальные релизы, визуальные сюжеты и концерты рассказывали одну историю.",
+        "sources": [
+          {
+            "label": "BIGHIT — Young Forever",
+            "url": "https://ibighit.com/legacy/bts/hwayangyeonhwa-young_forever-en.html"
+          },
+          {
+            "label": "Официальный архив — The Most Beautiful Moment in Life on Stage: Epilogue",
+            "url": "https://bts-official.jp/news/n3SRZ2-Uukr8%3D"
+          }
+        ],
+        "mediaIds": [],
+        "imageNote": "Точная групповая фотография Young Forever или On Stage: Epilogue с подтверждённой свободной лицензией пока не найдена.",
+        "galleries": []
+      },
+      {
+        "id": "history-wings",
+        "year": 2016,
+        "period": "Октябрь–декабрь 2016",
+        "title": "WINGS: каждый участник рассказывает свою историю",
+        "status": "occurred",
+        "category": "Музыка",
+        "text": "В октябре 2016 года выходит Wings. Альбом развивает мотивы взросления через тему искушения, личных конфликтов и свободы выбора. Каждому из семи участников отведена отдельная композиция, благодаря которой в едином проекте проявляются их самостоятельные музыкальные характеры.\n\nBlood Sweat & Tears сочетает музыку и визуальные метафоры в сложном художественном образе. В конце года BTS получили Artist of the Year на церемонии MAMA. Это было признанием не одного удачного сингла, а постепенно накопленного творческого и сценического опыта.",
+        "significance": "WINGS показал, что семь непохожих артистов могут быть частью общего замысла, не теряя индивидуальности.",
+        "sources": [
+          {
+            "label": "Официальная дискография — WINGS",
+            "url": "https://bts-official.jp/discography/612faa0485ed"
+          },
+          {
+            "label": "Weverse Magazine — десять лет истории и концертной эволюции BTS",
+            "url": "https://magazine.weverse.io/article/view/779?lang=en"
+          }
+        ],
+        "mediaIds": [
+          "group-gda-2017"
+        ],
+        "imageNote": "BTS на Golden Disc Awards 14 января 2017 — ближайший подтверждённый снимок сезона WINGS, не церемония MAMA 2016.",
+        "galleries": []
+      },
+      {
+        "id": "history-global-2017",
+        "year": 2017,
+        "period": "Май–ноябрь 2017",
+        "title": "BTS впервые на крупнейших американских церемониях",
+        "status": "occurred",
+        "category": "Признание",
+        "text": "В 2017 году BTS впервые появились на Billboard Music Awards, где выиграли Top Social Artist. Победа показала силу сообщества поклонников: их внимание к группе давно выходило за пределы одной страны или одной музыкальной платформы.\n\nВ том же году American Music Awards стали следующей важной вехой. На американскую сцену артисты принесли свой собственный формат — корейскую музыку, энергичную хореографию и привычку открыто общаться со зрителями. Тем временем Wings Tour расширял географию их концертов.",
+        "significance": "BTS начали становиться международным культурным явлением без необходимости отказываться от корейской музыкальной идентичности.",
+        "sources": [
+          {
+            "label": "Weverse Magazine — десять лет истории и концертной эволюции BTS",
+            "url": "https://magazine.weverse.io/article/view/779?lang=en"
+          },
+          {
+            "label": "TIME — интервью RM о первых успехах BTS",
+            "url": "https://time.com/4833807/rap-monster-bts-interview/"
+          },
+          {
+            "label": "Официальный архив — The Wings Tour",
+            "url": "https://bts-official.jp/news/nOqG0hNSSY_k%3D"
+          }
+        ],
+        "mediaIds": [],
+        "imageNote": "Нужны подлинные свободные фотографии BBMA или AMA 2017; права на редакционный архив не подтверждены.",
+        "galleries": []
+      },
+      {
+        "id": "history-love-myself",
+        "year": 2017,
+        "period": "Сентябрь–ноябрь 2017",
+        "title": "Love Yourself и встреча с UNICEF",
+        "status": "occurred",
+        "category": "Общественная работа",
+        "text": "Осенью 2017 года группа представила Love Yourself: Her, начало нового большого музыкального цикла. Тема любви к другому постепенно расширяется до вопроса о том, как человек относится к самому себе. BTS продолжают пользоваться форматом нескольких взаимосвязанных альбомов.\n\nВ том же году BTS и BIGHIT начали сотрудничество с UNICEF в инициативе LOVE MYSELF, направленной против насилия, издевательств и жестокого обращения с детьми и подростками. Для группы это стало продолжением разговора с молодыми слушателями через реальные общественные действия.",
+        "significance": "Тема принятия себя вышла за пределы концертной истории и стала частью долгосрочной социальной инициативы.",
+        "sources": [
+          {
+            "label": "Официальная дискография — LOVE YOURSELF 承 ‘HER’",
+            "url": "https://bts-official.jp/discography/87667cade734"
+          },
+          {
+            "label": "UNICEF — результаты кампании LOVE MYSELF",
+            "url": "https://www.unicef.org/press-releases/unicef-and-bts-celebrate-success-groundbreaking-love-myself-campaign"
+          }
+        ],
+        "mediaIds": [],
+        "imageNote": "Требуется фото запуска кампании LOVE MYSELF или промопериода Her с открытой лицензией.",
+        "galleries": []
+      },
+      {
+        "id": "history-tear",
+        "year": 2018,
+        "period": "Май–август 2018",
+        "title": "Первый Billboard 200 №1 и финал Love Yourself",
+        "status": "occurred",
+        "category": "Музыка",
+        "text": "Love Yourself: Tear, выпущенный в мае 2018 года, принёс BTS первое место американского Billboard 200. Это был результат не только международного интереса к модному музыкальному явлению, но и многолетнего роста каталога группы, её сценического мастерства и отношений с поклонниками.\n\nВ августе вышел Love Yourself: Answer. Песни предыдущих частей и новые композиции соединились в замысел о принятии себя. BTS отправились в мировой тур, где музыка приобрела единый сценический сюжет: от драматических образов до праздничных, почти освобождающих номеров.",
+        "significance": "Большие повествовательные проекты BTS обрели массовое международное признание.",
+        "sources": [
+          {
+            "label": "Официальная дискография — LOVE YOURSELF 轉 ‘TEAR’",
+            "url": "https://ibighit.com/en/bts/discography/detail/love_yourself-tear"
+          },
+          {
+            "label": "Официальная дискография — LOVE YOURSELF 結 ‘ANSWER’",
+            "url": "https://bts-official.jp/discography/0a6d85385580"
+          },
+          {
+            "label": "Weverse Magazine — десять лет истории и концертной эволюции BTS",
+            "url": "https://magazine.weverse.io/article/view/779?lang=en"
+          }
+        ],
+        "mediaIds": [
+          "group-love-yourself-la-2018"
+        ],
+        "imageNote": "Выступление DNA в Лос-Анджелесе 8 сентября 2018, концертный цикл Love Yourself.",
+        "galleries": []
+      },
+      {
+        "id": "history-un-2018",
+        "year": 2018,
+        "period": "24 сентября 2018",
+        "title": "Голос BTS в штаб-квартире ООН",
+        "status": "occurred",
+        "category": "Общественная работа",
+        "text": "24 сентября 2018 года RM выступил от лица BTS в штаб-квартире ООН в Нью-Йорке при запуске инициативы UNICEF Generation Unlimited. Он говорил о своём пути, страхах и ошибках, а также о необходимости научиться принимать себя.\n\nГлавная мысль речи обращена к молодым людям независимо от их происхождения, цвета кожи и гендерной идентичности: важно находить собственный голос, рассказывать свою историю и не отказываться от неё из-за чужих ожиданий.\n\nЭто не концерт и не рекламная кампания альбома. BTS стали участниками общественного разговора о том, как поддержать человека на пути к взрослению и дать ему пространство для самовыражения.",
+        "significance": "Музыкальная тема Love Yourself получила ясное выражение в международном общественном пространстве.",
+        "sources": [
+          {
+            "label": "UNICEF — полная речь RM в ООН 2018",
+            "url": "https://www.unicef.org/press-releases/we-have-learned-love-ourselves-so-now-i-urge-you-speak-yourself"
+          },
+          {
+            "label": "UNICEF — результаты кампании LOVE MYSELF",
+            "url": "https://www.unicef.org/press-releases/unicef-and-bts-celebrate-success-groundbreaking-love-myself-campaign"
+          }
+        ],
+        "mediaIds": [],
+        "imageNote": "Официальные кадры речи доступны у UNICEF/ООН; разрешение на перенос в архив не подтверждено.",
+        "galleries": []
+      },
+      {
+        "id": "history-speak-yourself",
+        "year": 2019,
+        "period": "Апрель–октябрь 2019",
+        "title": "От большого зала к мировому стадиону",
+        "status": "occurred",
+        "category": "Тур",
+        "text": "Весной 2019 года выходит Map of the Soul: Persona. Группа обращается к вопросам личности и публичного образа, а Boy With Luv предлагает более светлую музыкальную интонацию. Одновременно масштаб концертов становится поистине стадионным.\n\nLove Yourself: Speak Yourself охватил крупные площадки мира, в том числе Rose Bowl, Wembley и MetLife Stadium. Тур завершился в Сеуле 29 октября 2019 года. Эти концерты показывали не только число зрителей, но и новую способность группы работать с огромным пространством, сложной сценой и совместными музыкальными моментами.",
+        "significance": "За пять лет с первого собственного концерта BTS выросли до мирового стадионного формата.",
+        "sources": [
+          {
+            "label": "Официальная дискография — MAP OF THE SOUL : PERSONA",
+            "url": "https://bts-official.jp/discography/250ec649e84b"
+          },
+          {
+            "label": "Официальный архив — Love Yourself: Speak Yourself",
+            "url": "https://bts-official.jp/schedule/sfaC3_oehFvM%3D"
+          }
+        ],
+        "mediaIds": [
+          "group-mots-metlife-2019"
+        ],
+        "imageNote": "Not Today, MetLife, 18 мая 2019 — реальный момент тура Speak Yourself.",
+        "galleries": []
+      },
+      {
+        "id": "history-mots7",
+        "year": 2020,
+        "period": "Февраль–август 2020",
+        "title": "Map of the Soul: 7 и неожиданная тишина",
+        "status": "occurred",
+        "category": "Музыка",
+        "text": "В феврале 2020 года выходит Map of the Soul: 7. Название связывает семь участников и годы их общей карьеры, а композиции затрагивают публичный образ, страх потерять любимое дело, внутреннюю тень и верность себе. Среди самых заметных музыкальных образов — Black Swan и ON.\n\nГруппа планировала новый мировой тур, но пандемия изменила планы. Концерты переносились, затем в августе 2021 года тур отменили окончательно. BTS пришлось искать другие способы оставаться вместе со слушателями, в том числе онлайн-выступления.",
+        "significance": "Вместо привычной гастрольной жизни группа столкнулась с необходимостью заново придумать контакт с аудиторией.",
+        "sources": [
+          {
+            "label": "Официальная дискография — MAP OF THE SOUL : 7",
+            "url": "https://ibighit.com/en/bts/discography/detail/map_of_the_soul-7"
+          },
+          {
+            "label": "Официальный архив — Map of the Soul Tour — отменён",
+            "url": "https://weverse.io/bts/notice/1478"
+          }
+        ],
+        "mediaIds": [],
+        "imageNote": "Нужна фотография эпохи MOTS:7 или студийного/онлайн-события 2020 года, не произвольный портрет.",
+        "galleries": []
+      },
+      {
+        "id": "history-dynamite-be",
+        "year": 2020,
+        "period": "Август–ноябрь 2020",
+        "title": "Dynamite и BE: свет посреди пандемии",
+        "status": "occurred",
+        "category": "Музыка",
+        "text": "В августе BTS представили Dynamite, первую англоязычную песню группы как отдельный сингл. Она принесла первое место в Billboard Hot 100. Её светлое настроение контрастировало со сложным годом и позволяло людям хотя бы ненадолго почувствовать движение и радость.\n\nВ ноябре вышел BE — более личный проект, связанный с опытом пандемии. Life Goes On и другие композиции обращаются к ощущению остановившейся повседневности, а сами участники заметно включились в формирование проекта. Два релиза показали совершенно разные реакции группы на одно время.",
+        "significance": "BTS не просто продолжали работать во время ограничений: они сделали музыкальное высказывание частью переживания общего опыта.",
+        "sources": [
+          {
+            "label": "Официальная дискография — Dynamite",
+            "url": "https://ibighit.com/legacy/bts/dynamite-en.html"
+          },
+          {
+            "label": "Официальная дискография — BE",
+            "url": "https://ibighit.com/legacy/bts/be-en.html"
+          },
+          {
+            "label": "Источник — BE и новый масштаб",
+            "url": "https://www.grammy.com/news/bts-interview-2021-grammys-meet-the-first-time-grammy-nominee/"
+          },
+          {
+            "label": "Rolling Stone — интервью участников и Бан Шихёка",
+            "url": "https://au.rollingstone.com/music/music-features/the-triumph-of-bts-25951"
+          }
+        ],
+        "mediaIds": [],
+        "imageNote": "Официальные фотосессии Dynamite и BE существуют; открытая лицензия конкретных изображений не подтверждена.",
+        "galleries": []
+      },
+      {
+        "id": "history-ptd",
+        "year": 2021,
+        "period": "Март–декабрь 2021",
+        "title": "Номинация Grammy и первый живой зал после паузы",
+        "status": "occurred",
+        "category": "Сцена",
+        "text": "Dynamite получила номинацию Grammy в категории Best Pop Duo/Group Performance. В течение 2021 года BTS продолжили международную музыку с Butter и Permission to Dance. Сотрудничество с Coldplay над My Universe расширило их творческий диалог с артистами другого поколения и жанров.\n\nВ ноябре–декабре Permission to Dance on Stage в Лос-Анджелесе вновь объединил BTS и ARMY в реальном зале после продолжительной вынужденной паузы. В 2022 году эта концертная программа продолжилась в Сеуле и Лас-Вегасе.\n\nИменно контакт с реальными зрителями стал для артистов знаком возвращения привычного смысла концерта.",
+        "significance": "Зрители снова оказались не изображениями на экране, а участниками живого большого музыкального события.",
+        "sources": [
+          {
+            "label": "Источник — Первая номинация Grammy",
+            "url": "https://www.grammy.com/songs/dynamite/"
+          },
+          {
+            "label": "Официальная дискография — Butter",
+            "url": "https://ibighit.com/legacy/bts/butter-2-en.html"
+          },
+          {
+            "label": "Официальная дискография — My Universe (Coldplay × BTS)",
+            "url": "https://www.coldplay.com/my-universe-single-with-bts-on-september-24th/"
+          },
+          {
+            "label": "Официальный архив — Permission to Dance on Stage",
+            "url": "https://ibighit.com/legacy/bts/permission-to-dance-en.html"
+          }
+        ],
+        "mediaIds": [
+          "group-la-2021",
+          "group-vegas-2022"
+        ],
+        "imageNote": "Реальные концерты Permission to Dance, LA 2021 и Лас-Вегас 2022, разные события.",
+        "galleries": []
+      },
+      {
+        "id": "history-white-house",
+        "year": 2022,
+        "period": "31 мая 2022",
+        "title": "BTS в Белом доме",
+        "status": "occurred",
+        "category": "Общественная работа",
+        "text": "31 мая 2022 года BTS посетили Белый дом, где встретились с президентом США Джо Байденом и обсуждали дискриминацию и преступления на почве ненависти, направленные против людей азиатского происхождения. Группа выступала как культурный коллектив с широкой международной аудиторией.\n\nУчастники объясняли важность взаимного уважения и недопустимость унижения людей по происхождению. Встреча продолжила путь общественного участия, начатый совместной работой с UNICEF, но была отдельным событием со своей темой и контекстом.",
+        "significance": "Популярность BTS позволила поднять важный разговор о достоинстве и равном отношении к людям.",
+        "sources": [
+          {
+            "label": "Korea.net — встреча BTS в Белом доме",
+            "url": "https://www.korea.net/NewsFocus/Society/view?articleId=215727"
+          }
+        ],
+        "mediaIds": [
+          "group-white-house-2022"
+        ],
+        "imageNote": "Подлинная фотография встречи в Овальном кабинете 31 мая 2022.",
+        "galleries": []
+      },
+      {
+        "id": "history-proof-busan",
+        "year": 2022,
+        "period": "Июнь–октябрь 2022",
+        "title": "Proof и концерт в Пусане: прощание с первой главой",
+        "status": "occurred",
+        "category": "Музыка и сцена",
+        "text": "10 июня 2022 года BTS выпустили Proof, антологию, возвращающую слушателя к песням разных этапов карьеры. Альбом представляет собой не только набор известных хитов: демоверсии, выбор участников и новые песни помогают увидеть их историю с другой стороны.\n\n15 октября группа выступила на Yet to Come in Busan, отдельном большом концерте в поддержку заявки Пусана на проведение Всемирной выставки 2030 года. После него лейбл сообщил о планах всех участников выполнить обязательную службу в Республике Корея. Так началась новая глава, в которой у каждого появилось отдельное творческое пространство.",
+        "significance": "Первая большая групповая история была осмыслена в антологии и концерте, а будущее обозначено как возвращение семерых.",
+        "sources": [
+          {
+            "label": "Официальная дискография — Proof",
+            "url": "https://ibighit.com/legacy/bts/proof-en.html"
+          },
+          {
+            "label": "Официальный архив — Yet to Come in Busan",
+            "url": "https://weverse.io/bts/notice/9267"
+          },
+          {
+            "label": "Источник — Proof, Пусан и новая глава",
+            "url": "https://weverse.io/bts/notice/9371"
+          }
+        ],
+        "mediaIds": [],
+        "imageNote": "Фото с самого Yet to Come in Busan или официальной фотосессии Proof пока не подтверждены для перепубликации.",
+        "galleries": []
+      },
+      {
+        "id": "history-ten-years",
+        "year": 2023,
+        "period": "Июнь–декабрь 2023",
+        "title": "Десять лет вместе, семь отдельных творческих маршрутов",
+        "status": "occurred",
+        "category": "Сольная глава",
+        "text": "К десятилетию дебюта BTS представили песню Take Two, обращённую к общей истории и поклонникам. В то же время развивались отдельные проекты участников: Jin и RM, j-hope и SUGA, Jimin, V и Jung Kook использовали собственные музыкальные языки и сотрудничества.\n\nSUGA отправился в сольный тур под именем Agust D, вышли FACE, D-DAY, Layover и GOLDEN. В декабре стартовал документальный сериал BTS Monuments: Beyond the Star. Он позволил взглянуть на путь группы от ранних тренировок до мировых концертов с позиции самих участников.",
+        "significance": "Сольное творчество и групповой архив стали двумя способами сохранить непрерывность истории.",
+        "sources": [
+          {
+            "label": "Официальная дискография — Take Two",
+            "url": "https://ibighit.com/en/bts/discography/detail/take-two"
+          },
+          {
+            "label": "Официальный архив — SUGA | Agust D Tour ‘D-DAY’",
+            "url": "https://weverse.io/bts/notice/19528?hl=en"
+          },
+          {
+            "label": "Источник — Десять лет вместе",
+            "url": "https://press.disneyplus.com/news/disney-plus-bts-monuments-beyond-the-star-debuts-december-20"
+          }
+        ],
+        "mediaIds": [],
+        "imageNote": "Требуется открытая фотография официального события десятилетия или совместных материалов 2023 года; отдельные сольные портреты не заменяют групповую историю.",
+        "galleries": []
+      },
+      {
+        "id": "history-service",
+        "year": 2024,
+        "period": "2024",
+        "title": "Каждый проходит свой путь, связь с ARMY остаётся",
+        "status": "occurred",
+        "category": "Сольная глава",
+        "text": "В 2024 году продолжался период обязательной службы. Поклонники получали заранее подготовленные песни, сольные проекты и материалы: HOPE ON THE STREET VOL.1, FRI(END)S, Right Place, Wrong Person, MUSE, Happy и другие релизы. Они не заменяли совместную музыку BTS, но давали слушателям возможность увидеть каждого автора отдельно.\n\nПродолжалась и работа LOVE MYSELF. UNICEF и BTS объявили о расширении поддержки инициативы OnMyMind, связанной с психическим здоровьем молодых людей. Смысл кампании не исчез вместе с концертным графиком: группа сохраняла долгосрочную связь с общественными темами, важными для своих слушателей.",
+        "significance": "Время индивидуальных маршрутов не стало концом общей истории.",
+        "sources": [
+          {
+            "label": "Источник — Связь с ARMY не прерывается",
+            "url": "https://www.unicef.org/bts-and-unicef-celebrate-love-myself-campaign-renewed-support-unicefs-onmymind-initiative"
+          },
+          {
+            "label": "Официальная дискография — Right Place, Wrong Person",
+            "url": "https://weverse.io/bts/notice/19131"
+          },
+          {
+            "label": "Официальная дискография — MUSE",
+            "url": "https://ibighit.com/legacy/jimin/muse-en.html"
+          }
+        ],
+        "mediaIds": [],
+        "imageNote": "Нужна открытая лицензия на групповое фото 2024 либо точное изображение инициативы UNICEF OnMyMind.",
+        "galleries": []
+      },
+      {
+        "id": "history-seven-return",
+        "year": 2025,
+        "period": "Июнь 2025",
+        "title": "Семь снова вместе",
+        "status": "occurred",
+        "category": "Возвращение",
+        "text": "В июне 2025 года участники, остававшиеся на службе, завершили её. 10 июня вернулись RM и V, 11 июня Jimin и Jung Kook, а 21 июня завершил обязательную социальную службу SUGA. Jin и j-hope вернулись ранее, в 2024 году.\n\nПериод ожидания превратился в новый этап подготовки. Сольные проекты продолжались, включая гастроли j-hope и Jin, а в июле BTS анонсировали будущий групповой альбом и тур. В это время зрители могли услышать разные интонации участников уже с опытом самостоятельного творчества.",
+        "significance": "Группа снова могла планировать общее музыкальное будущее полным составом.",
+        "sources": [
+          {
+            "label": "Источник — Снова семь",
+            "url": "https://weverse.io/bts/artist/1-160802801"
+          },
+          {
+            "label": "Korea.net — завершение службы RM и V",
+            "url": "https://www.korea.net/NewsFocus/Culture/view?articleId=272922"
+          },
+          {
+            "label": "Официальный архив — j-hope Tour ‘HOPE ON THE STAGE’",
+            "url": "https://weverse.io/bts/notice/26943"
+          },
+          {
+            "label": "Официальный архив — Jin — #RUNSEOKJIN_EP.TOUR",
+            "url": "https://campaigns.weverse.io/WS280KP3U5?lang=EN"
+          }
+        ],
+        "mediaIds": [
+          "rm-v-discharge-2025"
+        ],
+        "imageNote": "Фотография RM и V 10 июня; это не снимок всех семерых.",
+        "galleries": []
+      },
+      {
+        "id": "history-arirang",
+        "year": 2026,
+        "period": "20–21 марта 2026",
+        "title": "ARIRANG: возвращение со своим именем",
+        "status": "occurred",
+        "category": "Возвращение",
+        "text": "20 марта 2026 года BTS выпустили новый полноформатный альбом ARIRANG. Название отсылает к традиционной корейской народной песне и подчёркивает связь с культурой, из которой выросла группа. Семеро вернулись к совместному творчеству после отдельного многолетнего этапа и представили четырнадцать песен.\n\n21 марта группа выступила на площади Кванхвамун в Сеуле. Не просто возобновление концертов, а символический старт новой коллективной истории: возвращение произошло в самом центре города, где когда-то начался путь BTS. Выступление получило международное официальное освещение Netflix.",
+        "significance": "Возвращение семерых соединяет новые музыкальные поиски с корейскими корнями группы.",
+        "sources": [
+          {
+            "label": "Официальная дискография — ARIRANG",
+            "url": "https://ibighit.com/en/bts/discography/detail/arirang"
+          },
+          {
+            "label": "Netflix Tudum — концерт возвращения",
+            "url": "https://www.netflix.com/tudum/features/bts-comeback-live-arirang-recap-highlights"
+          },
+          {
+            "label": "Источник — ARIRANG — возвращение",
+            "url": "https://www.netflix.com/tudum/articles/bts-live-concert-documentary-release-date-news"
+          }
+        ],
+        "mediaIds": [],
+        "imageNote": "Нужна открытая точная фотография концерта Кванхвамун или официальной фотосессии ARIRANG; фото других стадий тура оставлены своим главам.",
+        "galleries": []
+      },
+      {
+        "id": "history-world-tour",
+        "year": 2026,
+        "period": "Апрель–июль 2026",
+        "title": "Мировой тур: снова навстречу людям",
+        "status": "occurred",
+        "category": "Тур",
+        "text": "9 апреля начался мировой тур ARIRANG. После лет без гастролей полным составом BTS вернулись к огромным аренам и стадионам. Новые композиции в программе соседствуют с музыкальной памятью предыдущих эпох, а масштаб тура позволяет группе вновь встречаться с аудиторией в разных странах.\n\nВ мае состоялась встреча в Национальном дворце Мехико с президентом Мексики, а в июне и июле тур продолжился на европейских площадках, включая Мадрид и Париж. Каждая фотография этих событий показывает отдельный момент: городскую встречу, масштаб пространства или живой разговор с болельщиками в финале шоу.",
+        "significance": "Тур возвращения стал самостоятельной новой главой в общей концертной истории BTS.",
+        "sources": [
+          {
+            "label": "Официальный архив — BTS WORLD TOUR ‘ARIRANG’",
+            "url": "https://ibighit.com/en/bts/tour/"
+          },
+          {
+            "label": "BIGHIT — официальное расписание тура",
+            "url": "https://ibighit.com/en/bts/tour/"
+          }
+        ],
+        "mediaIds": [
+          "group-mexico-palace-2026",
+          "group-madrid-stadium-2026",
+          "group-paris-2026"
+        ],
+        "imageNote": "Три разных события: Национальный дворец в Мехико, стадион в Мадриде, финальная речь в Париже.",
+        "galleries": []
+      },
+      {
+        "id": "history-fifa",
+        "year": 2026,
+        "period": "19 июля 2026",
+        "title": "Выступление на финале чемпионата мира FIFA",
+        "status": "occurred",
+        "category": "Сцена",
+        "text": "19 июля BTS выступили во время шоу в перерыве финала чемпионата мира по футболу FIFA на стадионе в Нью-Джерси. В программе участвовали мировые артисты, а само представление стало частью проекта FIFA и Global Citizen в поддержку образования.\n\nГруппа исполнила Dynamite, песню, которая спустя шесть лет после выхода остаётся узнаваемой у людей самых разных музыкальных вкусов. Для BTS это особая сцена: их собственный концертный мир оказался частью одного из крупнейших международных спортивных событий.",
+        "significance": "История группы вновь пересеклась с мировой культурой вне привычного концертного формата.",
+        "sources": [
+          {
+            "label": "FIFA — официальный отчёт о финале и шоу",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/best-of-closing-ceremony-halftime-show"
+          },
+          {
+            "label": "FIFA — официальный анонс шоу",
+            "url": "https://www.fifa.com/en/articles/madonna-shakira-bts-co-headline-historic-final-halftime-show"
+          }
+        ],
+        "mediaIds": [
+          "group-fifa-final-2026"
+        ],
+        "imageNote": "Точная фотография выступления BTS на финале FIFA World Cup 19 июля 2026.",
+        "galleries": []
+      },
+      {
+        "id": "history-arirang-current",
+        "year": 2026,
+        "period": "Декабрь 2026 — далее",
+        "title": "ARIRANG продолжается: история ещё не закончена",
+        "status": "occurred",
+        "category": "Продолжение",
+        "text": "К декабрю 2026 года мировой тур продолжается. В официальном годовом обзоре Weverse Magazine отмечено первое место ARIRANG в итоговых рейтингах концертных доходов Billboard Boxscore и Pollstar. Эти показатели отражают конкретные отчётные периоды, а не окончательные итоги ещё продолжающегося тура.\n\nОфициальное расписание включает дальнейшие даты в 2027 году, в том числе новые выступления в Японии, объявленные 14 декабря. Гастрольный архив будет продолжать пополняться по мере подтверждения состоявшихся шоу, а планы остаются планами до их проведения.",
+        "significance": "Даже после возвращения история BTS остаётся открытой, и архив должен меняться вместе с подтверждёнными событиями.",
+        "sources": [
+          {
+            "label": "Weverse Magazine — итоговые концертные рейтинги 2026",
+            "url": "https://magazine.weverse.io/article/view/2053?lang=en"
+          },
+          {
+            "label": "BTS Japan — дополнительно объявленные даты 2027",
+            "url": "https://bts-official.jp/news/c97a832ac90b"
+          },
+          {
+            "label": "Официальный архив — BTS WORLD TOUR ‘ARIRANG’",
+            "url": "https://ibighit.com/en/bts/tour/"
+          }
+        ],
+        "mediaIds": [],
+        "imageNote": "Пока нет проверенных фото именно декабря 2026; календарные анонсы не иллюстрируются снимками не состоявшихся выступлений.",
+        "galleries": []
+      }
+    ],
+    "galleryIds": [
+      "group-debut-2013",
+      "group-2014",
+      "group-fanmeeting-2014",
+      "group-hyyh-fansign-2015",
+      "group-gda-2017",
+      "group-love-yourself-la-2018",
+      "group-mots-metlife-2019",
+      "group-la-2021",
+      "group-vegas-2022",
+      "group-white-house-2022",
+      "rm-v-discharge-2025",
+      "group-mexico-palace-2026",
+      "group-madrid-stadium-2026",
+      "group-paris-2026",
+      "group-fifa-final-2026"
+    ],
+    "photoGaps": [
+      {
+        "id": "history-forming",
+        "title": "До BTS: семеро собираются в одну группу",
+        "reason": "Фотография общего состава до дебюта с подтверждёнными правами пока не найдена.",
+        "sources": [
+          {
+            "label": "Rolling Stone — интервью участников и Бан Шихёка",
+            "url": "https://au.rollingstone.com/music/music-features/the-triumph-of-bts-25951"
+          },
+          {
+            "label": "TIME — интервью Бан Шихёка",
+            "url": "https://time.com/5681494/bts-bang-si-hyuk-interview/"
+          }
+        ]
+      },
+      {
+        "id": "history-hyyh-epilogue",
+        "title": "Young Forever: последняя глава юности",
+        "reason": "Точная групповая фотография Young Forever или On Stage: Epilogue с подтверждённой свободной лицензией пока не найдена.",
+        "sources": [
+          {
+            "label": "BIGHIT — Young Forever",
+            "url": "https://ibighit.com/legacy/bts/hwayangyeonhwa-young_forever-en.html"
+          },
+          {
+            "label": "Официальный архив — The Most Beautiful Moment in Life on Stage: Epilogue",
+            "url": "https://bts-official.jp/news/n3SRZ2-Uukr8%3D"
+          }
+        ]
+      },
+      {
+        "id": "history-global-2017",
+        "title": "BTS впервые на крупнейших американских церемониях",
+        "reason": "Нужны подлинные свободные фотографии BBMA или AMA 2017; права на редакционный архив не подтверждены.",
+        "sources": [
+          {
+            "label": "Weverse Magazine — десять лет истории и концертной эволюции BTS",
+            "url": "https://magazine.weverse.io/article/view/779?lang=en"
+          },
+          {
+            "label": "TIME — интервью RM о первых успехах BTS",
+            "url": "https://time.com/4833807/rap-monster-bts-interview/"
+          },
+          {
+            "label": "Официальный архив — The Wings Tour",
+            "url": "https://bts-official.jp/news/nOqG0hNSSY_k%3D"
+          }
+        ]
+      },
+      {
+        "id": "history-love-myself",
+        "title": "Love Yourself и встреча с UNICEF",
+        "reason": "Требуется фото запуска кампании LOVE MYSELF или промопериода Her с открытой лицензией.",
+        "sources": [
+          {
+            "label": "Официальная дискография — LOVE YOURSELF 承 ‘HER’",
+            "url": "https://bts-official.jp/discography/87667cade734"
+          },
+          {
+            "label": "UNICEF — результаты кампании LOVE MYSELF",
+            "url": "https://www.unicef.org/press-releases/unicef-and-bts-celebrate-success-groundbreaking-love-myself-campaign"
+          }
+        ]
+      },
+      {
+        "id": "history-un-2018",
+        "title": "Голос BTS в штаб-квартире ООН",
+        "reason": "Официальные кадры речи доступны у UNICEF/ООН; разрешение на перенос в архив не подтверждено.",
+        "sources": [
+          {
+            "label": "UNICEF — полная речь RM в ООН 2018",
+            "url": "https://www.unicef.org/press-releases/we-have-learned-love-ourselves-so-now-i-urge-you-speak-yourself"
+          },
+          {
+            "label": "UNICEF — результаты кампании LOVE MYSELF",
+            "url": "https://www.unicef.org/press-releases/unicef-and-bts-celebrate-success-groundbreaking-love-myself-campaign"
+          }
+        ]
+      },
+      {
+        "id": "history-mots7",
+        "title": "Map of the Soul: 7 и неожиданная тишина",
+        "reason": "Нужна фотография эпохи MOTS:7 или студийного/онлайн-события 2020 года, не произвольный портрет.",
+        "sources": [
+          {
+            "label": "Официальная дискография — MAP OF THE SOUL : 7",
+            "url": "https://ibighit.com/en/bts/discography/detail/map_of_the_soul-7"
+          },
+          {
+            "label": "Официальный архив — Map of the Soul Tour — отменён",
+            "url": "https://weverse.io/bts/notice/1478"
+          }
+        ]
+      },
+      {
+        "id": "history-dynamite-be",
+        "title": "Dynamite и BE: свет посреди пандемии",
+        "reason": "Официальные фотосессии Dynamite и BE существуют; открытая лицензия конкретных изображений не подтверждена.",
+        "sources": [
+          {
+            "label": "Официальная дискография — Dynamite",
+            "url": "https://ibighit.com/legacy/bts/dynamite-en.html"
+          },
+          {
+            "label": "Официальная дискография — BE",
+            "url": "https://ibighit.com/legacy/bts/be-en.html"
+          },
+          {
+            "label": "Источник — BE и новый масштаб",
+            "url": "https://www.grammy.com/news/bts-interview-2021-grammys-meet-the-first-time-grammy-nominee/"
+          },
+          {
+            "label": "Rolling Stone — интервью участников и Бан Шихёка",
+            "url": "https://au.rollingstone.com/music/music-features/the-triumph-of-bts-25951"
+          }
+        ]
+      },
+      {
+        "id": "history-proof-busan",
+        "title": "Proof и концерт в Пусане: прощание с первой главой",
+        "reason": "Фото с самого Yet to Come in Busan или официальной фотосессии Proof пока не подтверждены для перепубликации.",
+        "sources": [
+          {
+            "label": "Официальная дискография — Proof",
+            "url": "https://ibighit.com/legacy/bts/proof-en.html"
+          },
+          {
+            "label": "Официальный архив — Yet to Come in Busan",
+            "url": "https://weverse.io/bts/notice/9267"
+          },
+          {
+            "label": "Источник — Proof, Пусан и новая глава",
+            "url": "https://weverse.io/bts/notice/9371"
+          }
+        ]
+      },
+      {
+        "id": "history-ten-years",
+        "title": "Десять лет вместе, семь отдельных творческих маршрутов",
+        "reason": "Требуется открытая фотография официального события десятилетия или совместных материалов 2023 года; отдельные сольные портреты не заменяют групповую историю.",
+        "sources": [
+          {
+            "label": "Официальная дискография — Take Two",
+            "url": "https://ibighit.com/en/bts/discography/detail/take-two"
+          },
+          {
+            "label": "Официальный архив — SUGA | Agust D Tour ‘D-DAY’",
+            "url": "https://weverse.io/bts/notice/19528?hl=en"
+          },
+          {
+            "label": "Источник — Десять лет вместе",
+            "url": "https://press.disneyplus.com/news/disney-plus-bts-monuments-beyond-the-star-debuts-december-20"
+          }
+        ]
+      },
+      {
+        "id": "history-service",
+        "title": "Каждый проходит свой путь, связь с ARMY остаётся",
+        "reason": "Нужна открытая лицензия на групповое фото 2024 либо точное изображение инициативы UNICEF OnMyMind.",
+        "sources": [
+          {
+            "label": "Источник — Связь с ARMY не прерывается",
+            "url": "https://www.unicef.org/bts-and-unicef-celebrate-love-myself-campaign-renewed-support-unicefs-onmymind-initiative"
+          },
+          {
+            "label": "Официальная дискография — Right Place, Wrong Person",
+            "url": "https://weverse.io/bts/notice/19131"
+          },
+          {
+            "label": "Официальная дискография — MUSE",
+            "url": "https://ibighit.com/legacy/jimin/muse-en.html"
+          }
+        ]
+      },
+      {
+        "id": "history-arirang",
+        "title": "ARIRANG: возвращение со своим именем",
+        "reason": "Нужна открытая точная фотография концерта Кванхвамун или официальной фотосессии ARIRANG; фото других стадий тура оставлены своим главам.",
+        "sources": [
+          {
+            "label": "Официальная дискография — ARIRANG",
+            "url": "https://ibighit.com/en/bts/discography/detail/arirang"
+          },
+          {
+            "label": "Netflix Tudum — концерт возвращения",
+            "url": "https://www.netflix.com/tudum/features/bts-comeback-live-arirang-recap-highlights"
+          },
+          {
+            "label": "Источник — ARIRANG — возвращение",
+            "url": "https://www.netflix.com/tudum/articles/bts-live-concert-documentary-release-date-news"
+          }
+        ]
+      },
+      {
+        "id": "history-arirang-current",
+        "title": "ARIRANG продолжается: история ещё не закончена",
+        "reason": "Пока нет проверенных фото именно декабря 2026; календарные анонсы не иллюстрируются снимками не состоявшихся выступлений.",
+        "sources": [
+          {
+            "label": "Weverse Magazine — итоговые концертные рейтинги 2026",
+            "url": "https://magazine.weverse.io/article/view/2053?lang=en"
+          },
+          {
+            "label": "BTS Japan — дополнительно объявленные даты 2027",
+            "url": "https://bts-official.jp/news/c97a832ac90b"
+          },
+          {
+            "label": "Официальный архив — BTS WORLD TOUR ‘ARIRANG’",
+            "url": "https://ibighit.com/en/bts/tour/"
+          }
+        ]
+      }
+    ],
+    "futureNote": "Даты 2027 года — официально объявленные планы, не состоявшиеся события."
+  },
+  "historicPhotoEvents": [
+    {
+      "eventId": "ptd-las-vegas-2022-04-09",
+      "date": "2022-04-09",
+      "city": "Лас-Вегас",
+      "venue": "Allegiant Stadium",
+      "tour": "Permission to Dance On Stage",
+      "recordKind": "historical",
+      "existingMediaIds": [
+        "group-vegas-2022"
+      ],
+      "candidateIds": [],
+      "contextMediaIds": [],
+      "contextCandidateIds": [
+        "tour-ptd-las-vegas-2022-interior"
+      ],
+      "photoIds": [
+        "group-vegas-2022"
+      ]
+    },
+    {
+      "eventId": "ptd-la-2021-12-01",
+      "date": "2021-12-01",
+      "city": "Лос-Анджелес / Инглвуд",
+      "venue": "SoFi Stadium",
+      "tour": "Permission to Dance On Stage",
+      "recordKind": "historical",
+      "existingMediaIds": [
+        "group-la-2021"
+      ],
+      "candidateIds": [],
+      "contextMediaIds": [],
+      "contextCandidateIds": [],
+      "photoIds": [
+        "group-la-2021"
+      ]
+    },
+    {
+      "eventId": "red-bullet-taipei-2015-03-08",
+      "date": "2015-03-08",
+      "city": "Тайбэй",
+      "venue": "Taipei International Convention Center",
+      "tour": "The Red Bullet",
+      "recordKind": "historical",
+      "existingMediaIds": [
+        "jin-red-bullet-2015",
+        "rm-trb-2015"
+      ],
+      "candidateIds": [],
+      "contextMediaIds": [],
+      "contextCandidateIds": [],
+      "photoIds": [
+        "jin-red-bullet-2015",
+        "rm-trb-2015"
+      ]
+    },
+    {
+      "eventId": "red-bullet-hong-kong-2015-08-29",
+      "date": "2015-08-29",
+      "city": "Гонконг",
+      "venue": "AsiaWorld-Expo",
+      "tour": "The Red Bullet",
+      "recordKind": "historical",
+      "existingMediaIds": [
+        "jk-red-bullet-2015"
+      ],
+      "candidateIds": [],
+      "contextMediaIds": [],
+      "contextCandidateIds": [],
+      "photoIds": [
+        "jk-red-bullet-2015"
+      ]
+    },
+    {
+      "eventId": "wings-seoul-2017-02-18",
+      "date": "2017-02-18",
+      "city": "Сеул",
+      "venue": "Gocheok Sky Dome",
+      "tour": "The Wings Tour",
+      "recordKind": "historical",
+      "existingMediaIds": [
+        "jimin-wings-2017"
+      ],
+      "candidateIds": [],
+      "contextMediaIds": [],
+      "contextCandidateIds": [],
+      "photoIds": [
+        "jimin-wings-2017"
+      ]
+    },
+    {
+      "eventId": "love-yourself-la-2018-09-08",
+      "date": "2018-09-08",
+      "city": "Лос-Анджелес",
+      "venue": "Staples Center",
+      "tour": "Love Yourself",
+      "recordKind": "historical",
+      "existingMediaIds": [
+        "group-love-yourself-la-2018"
+      ],
+      "candidateIds": [],
+      "contextMediaIds": [],
+      "contextCandidateIds": [],
+      "photoIds": [
+        "group-love-yourself-la-2018"
+      ]
+    },
+    {
+      "eventId": "speak-yourself-pasadena-2019-05-05",
+      "date": "2019-05-05",
+      "city": "Пасадена",
+      "venue": "Rose Bowl",
+      "tour": "Speak Yourself",
+      "recordKind": "historical",
+      "existingMediaIds": [
+        "jk-euphoria-2019"
+      ],
+      "candidateIds": [],
+      "contextMediaIds": [],
+      "contextCandidateIds": [],
+      "photoIds": [
+        "jk-euphoria-2019"
+      ]
+    },
+    {
+      "eventId": "speak-yourself-east-rutherford-2019-05-18",
+      "date": "2019-05-18",
+      "city": "Ист-Ратерфорд",
+      "venue": "MetLife Stadium",
+      "tour": "Speak Yourself",
+      "recordKind": "historical",
+      "existingMediaIds": [
+        "group-mots-metlife-2019"
+      ],
+      "candidateIds": [],
+      "contextMediaIds": [],
+      "contextCandidateIds": [],
+      "photoIds": [
+        "group-mots-metlife-2019"
+      ]
+    },
+    {
+      "eventId": "dday-belmont-2023-04-27",
+      "date": "2023-04-27",
+      "city": "Элмонт (Нью-Йорк)",
+      "venue": "UBS Arena",
+      "tour": "Agust D TOUR D-DAY",
+      "recordKind": "historical",
+      "existingMediaIds": [
+        "suga-dday-2023"
+      ],
+      "candidateIds": [
+        "suga-dday-2023-tour-4",
+        "suga-dday-2023-tour-1",
+        "suga-dday-2023-tour-3",
+        "suga-dday-2023-tour-5",
+        "suga-dday-2023-tour-6"
+      ],
+      "contextMediaIds": [],
+      "contextCandidateIds": [],
+      "photoIds": [
+        "suga-dday-2023",
+        "suga-dday-2023-tour-1",
+        "suga-dday-2023-tour-3",
+        "suga-dday-2023-tour-5"
+      ]
+    },
+    {
+      "eventId": "hope-manila-2025-04-12",
+      "date": "2025-04-12",
+      "city": "Пасай (Метро Манила)",
+      "venue": "SM Mall of Asia Arena",
+      "tour": "Hope on the Stage",
+      "recordKind": "historical",
+      "existingMediaIds": [
+        "jhope-manila-2025"
+      ],
+      "candidateIds": [],
+      "contextMediaIds": [],
+      "contextCandidateIds": [],
+      "photoIds": [
+        "jhope-manila-2025"
+      ]
     }
   ]
 }

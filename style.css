@@ -401,3 +401,6 @@ body{background:radial-gradient(ellipse at 86% 0%,#26314b 0,transparent 30%),rad
 .collection-preview-note{font-size:12px;line-height:1.35;color:#cecae0;overflow-wrap:anywhere}
 .solo-release .collection-preview{object-fit:contain;background:#191a24}
 .solo-release .collection-credit{max-width:90%;text-align:right}
+/* Real decorative prints under each linked photo album's main illustration. */
+.collection-sheet-back:has(.collection-rear-photo),.collection-sheet-mid:has(.collection-rear-photo){background:#eee8e5;opacity:1;overflow:hidden;padding:7px}
+.collection-rear-photo{display:block;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:5px;filter:brightness(.86);pointer-events:none}

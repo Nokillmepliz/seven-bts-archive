@@ -1,0 +1,26 @@
+const {chromium}=require('playwright');
+const assert=require('node:assert/strict');
+(async()=>{
+ const b=await chromium.launch({args:['--no-sandbox']});
+ const p=await b.newPage({timezoneId:'America/New_York',reducedMotion:'reduce'}); p.on('pageerror',e=>{throw e});
+ await p.route('https://i.ytimg.com/**',r=>r.abort());
+ await p.addInitScript(()=>{const RealDate=Date;window.__now=RealDate.parse('2026-12-26T16:59:59Z');window.Date=class extends RealDate{constructor(...a){super(...(a.length?a:[window.__now]))}static now(){return window.__now}}});
+ const base='file://'+process.cwd()+'/index.html#';
+ await p.goto(base+'home');
+ console.log('before',await p.locator('body').innerText().then(x=>x.match(/Следующая официальная дата[\s\S]{0,150}/i)?.[0]));
+ await p.goto(base+'tours');
+ const original=await p.locator('.event-archive-card').count();
+ assert.ok(original>0);
+ const upcomingText=()=>p.locator('.event-archive-card').first().innerText();
+ assert.match(await upcomingText(),/26 декабря/);
+ await p.evaluate(()=>{window.__now=Date.parse('2026-12-26T17:00:00Z');window.dispatchEvent(new Event('focus'))});
+ assert.match(await upcomingText(),/27 декабря/);
+ assert.equal(await p.locator('.event-archive-card').count(),original-1);
+ await p.getByRole('button',{name:'Минувшие даты'}).click(); assert.match(await upcomingText(),/26 декабря/);assert.match(await upcomingText(),/Дата прошла/);
+ await p.getByRole('button',{name:'Предстоящие'}).click();
+ await p.evaluate(()=>{window.__now=Date.parse('2026-12-29T17:00:00Z');window.dispatchEvent(new Event('focus'))});
+ assert.match(await upcomingText(),/10 февраля/);
+ assert.match(await upcomingText(),/Мельбурн/);
+ await p.goto(base+'home');const home=await p.locator('body').innerText();assert.match(home,/Мельбурн/);
+ await b.close();console.log('PASS Jakarta venue-local midnight, live refresh, past wording, Melbourne next, homepage and tours agree');
+})().catch(e=>{console.error(e);process.exit(1)});

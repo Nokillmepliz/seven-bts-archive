@@ -505,3 +505,20 @@
 - jimin-paris-fashion-2025: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:Jimin_at_the_Paris_Fashion_Week%2C_1_October_2025.png). Повторить после разрешённого интервала.
 - jimin-jk-discharge-2025: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:BTS_Jung_Kook_and_Jimin_military_discharge%2C_11_June_2025.png). Повторить после разрешённого интервала.
 - jimin-taemin-singapore-2017: Wikimedia временно ограничила загрузку (HTTP 429); [точный источник](https://commons.wikimedia.org/wiki/File:Lee_Tae-min_and_Park_Ji-min_at_Music_Bank_in_Singapore_01.jpg). Повторить после разрешённого интервала.
+
+## Повторная загрузка 25 декабря
+
+Подтверждены и загружены 11 новых снимков:
+- jimin-kcon-2014 — Чимин выступает на KCON; [оригинал и лицензия](https://commons.wikimedia.org/wiki/File:Park_Ji-min_performing_at_KCON_2014%2C_10_August_2014.jpg).
+- jimin-hongdae-2017 — Чимин на встрече с поклонниками в Хондэ; [оригинал и лицензия](https://commons.wikimedia.org/wiki/File:Park_Ji-min_at_a_fanmeet_in_Hongdae_on_February_26%2C_2017_01.jpg).
+- jhope-november-2024 — Хосок на фотоколле Audemars Piguet; [оригинал и лицензия](https://commons.wikimedia.org/wiki/File:J-Hope_of_BTS%2C_November_22%2C_2024.png).
+- jin-sinchon-2014 — Джин на встрече с поклонниками в Синчхоне, 11 сентября 2014 года; [оригинал и лицензия](https://commons.wikimedia.org/wiki/File:Jin_at_a_fansigning_in_Sinchon%2C_11_September_2014.jpg).
+- jimin-kstar-road-2015 — Чимин на открытии K-Star Road; [оригинал и лицензия](https://commons.wikimedia.org/wiki/File:Park_Ji-min_at_K-Star_Road_Opening_Ceremony_03.jpg).
+- jimin-jk-discharge-2025 — Чимин и Чонгук после окончания службы; [оригинал и лицензия](https://commons.wikimedia.org/wiki/File:BTS_Jung_Kook_and_Jimin_military_discharge%2C_11_June_2025.png).
+- jimin-taemin-singapore-2017 — Тэмин и Чимин на Music Bank в Сингапуре; [оригинал и лицензия](https://commons.wikimedia.org/wiki/File:Lee_Tae-min_and_Park_Ji-min_at_Music_Bank_in_Singapore_01.jpg).
+- jhope-photography-2014 — Хосок во время фотосессии, не снимок, сделанный Хосоком; [оригинал и лицензия](https://commons.wikimedia.org/wiki/File:J-Hope_during_a_photography_session%2C_May_2014_01.jpg).
+- jin-fred-2025 — Джин на мероприятии Maison Fred 13 марта 2025 года; не фотосессия Echo; [оригинал и лицензия](https://commons.wikimedia.org/wiki/File:BTS_Jin_at_Maison_Fred%2C_13_March_2025_04.png).
+- jin-melon-2016 — Джин на сцене Melon Music Awards, 19 ноября 2016 года (период Wings, не сольное исполнение Awake); [оригинал и лицензия](https://commons.wikimedia.org/wiki/File:Jin_performing_at_Melon_Music_Awards%2C_19_November_2016_01.jpg).
+- jhope-wings-jakarta-2017 — Хосок на The WINGS Tour в Джакарте; [оригинал и лицензия](https://commons.wikimedia.org/wiki/File:J-Hope_at_The_Wings_Tour_in_Jakarta.jpg).
+
+Вторая серия ограничена Wikimedia HTTP 429 (Retry-After 600 секунд, 00:37:53 UTC); остальные точные источники остаются в рабочем реестре.

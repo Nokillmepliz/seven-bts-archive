@@ -1095,7 +1095,7 @@
         "mediaIds": [
           "group-debut-2013"
         ],
-        "imageNote": "Групповой кадр фестиваля культуры и искусства 2013 года — не первое дебютное выступление.",
+        "imageNote": "BTS на фестивале культуры и искусства в Сеуле.",
         "galleries": [],
         "date": "2013-06-13"
       },
@@ -1115,9 +1115,10 @@
           }
         ],
         "mediaIds": [
-          "jin-kcon-2014"
+          "jin-kcon-2014",
+          "jin-sinchon-2014"
         ],
-        "imageNote": "Jin на KCON — 10 августа 2014 года.",
+        "imageNote": "Jin на сцене KCON; Джин на встрече с поклонниками в Синчхоне, 11 сентября 2014 года.",
         "galleries": []
       },
       {
@@ -1138,7 +1139,7 @@
         "mediaIds": [
           "jin-red-bullet-2015"
         ],
-        "imageNote": "The Red Bullet, Тайбэй — фото участника на концерте; не изображение клипа HYYH.",
+        "imageNote": "Jin на концерте The Red Bullet в Тайбэе.",
         "galleries": []
       },
       {
@@ -1161,9 +1162,9 @@
           }
         ],
         "mediaIds": [
-          "group-gda-2017"
+          "jin-melon-2016"
         ],
-        "imageNote": "BTS на Golden Disk Awards, январь 2017 года; не выступление с Awake.",
+        "imageNote": "Джин на сцене Melon Music Awards, 19 ноября 2016 года (период Wings, не сольное исполнение Awake).",
         "galleries": []
       },
       {
@@ -1192,7 +1193,7 @@
         "mediaIds": [
           "group-love-yourself-la-2018"
         ],
-        "imageNote": "Групповой стоп-кадр DNA в Лос-Анджелесе в туре Love Yourself; не сольная сцена Epiphany.",
+        "imageNote": "DNA — Love Yourself, Лос-Анджелес, 8 сентября 2018 (лицензированный стоп-кадр).",
         "galleries": []
       },
       {
@@ -1217,7 +1218,7 @@
         "mediaIds": [
           "group-mots-metlife-2019"
         ],
-        "imageNote": "BTS на концерте Speak Yourself, 18 мая 2019; кадр эпохи, не иллюстрация записи Tonight.",
+        "imageNote": "Not Today — Speak Yourself, MetLife, 18 мая 2019; период Persona (лицензированный стоп-кадр).",
         "galleries": []
       },
       {
@@ -1277,7 +1278,7 @@
         "mediaIds": [
           "group-la-2021"
         ],
-        "imageNote": "Группа на Permission to Dance on Stage, Лос-Анджелес.",
+        "imageNote": "Permission to Dance on Stage — Лос-Анджелес.",
         "galleries": []
       },
       {
@@ -1429,7 +1430,7 @@
           }
         ],
         "mediaIds": [],
-        "imageNote": "Открытая лицензия на точную фотосессию Echo не подтверждена.",
+        "imageNote": "Фотография именно периода Echo пока не подтверждена. Портрет марта 2025 доступен в галерее.",
         "galleries": [
           {
             "label": "Официальная фотогалерея Echo",
@@ -1490,7 +1491,7 @@
         "mediaIds": [
           "jin-tokyo-2026"
         ],
-        "imageNote": "Jin направляется в Токио 15 апреля 2026 года — фотография отправления в тур, не концерт.",
+        "imageNote": "Jin отправляется в Токио на ARIRANG World Tour.",
         "galleries": []
       }
     ],
@@ -1660,7 +1661,10 @@
       "group-love-yourself-la-2018",
       "group-mots-metlife-2019",
       "group-la-2021",
-      "group-white-house-2022"
+      "group-white-house-2022",
+      "jin-sinchon-2014",
+      "jin-fred-2025",
+      "jin-melon-2016"
     ]
   },
   {
@@ -1837,7 +1841,7 @@
         "mediaIds": [
           "group-debut-2013"
         ],
-        "imageNote": "Осенний фестиваль 2013 — групповой кадр ранней эпохи, не день дебюта.",
+        "imageNote": "BTS на фестивале культуры и искусства в Сеуле.",
         "galleries": [],
         "date": "2013-06-12"
       },
@@ -1863,7 +1867,7 @@
         "mediaIds": [
           "suga-one-day-2014"
         ],
-        "imageNote": "Юнги на съёмках Just One Day, фото BANGTAN BLOG.",
+        "imageNote": "SUGA во время съёмок клипа One Day.",
         "galleries": []
       },
       {
@@ -1888,7 +1892,7 @@
         "mediaIds": [
           "group-hyyh-fansign-2015"
         ],
-        "imageNote": "Групповая встреча с поклонниками в мае 2015, ранняя часть эпохи HYYH.",
+        "imageNote": "BTS — фан-сайн HYYH pt.1, Сеул, 16 мая 2015.",
         "galleries": []
       },
       {
@@ -1958,10 +1962,9 @@
           }
         ],
         "mediaIds": [
-          "group-love-yourself-la-2018",
           "suga-dispatch-anniversary-2018"
         ],
-        "imageNote": "Групповой концерт в Лос-Анджелесе 8 сентября 2018; не кадр непосредственно Seesaw. Также: SUGA на съёмке к пятилетию BTS, Лос-Анджелес, май 2018.",
+        "imageNote": "SUGA на съёмке к пятилетию BTS, Лос-Анджелес, май 2018.",
         "galleries": []
       },
       {
@@ -1980,10 +1983,9 @@
           }
         ],
         "mediaIds": [
-          "group-mots-metlife-2019",
           "suga-dispatch-vegas-2019-2"
         ],
-        "imageNote": "Групповой концерт в мае 2019 — визуальный контекст года, не студийная работа с указанными артистами. Также: Фотосессия Dispatch в Лас-Вегасе, май 2019; публикация 20 ноября 2019.",
+        "imageNote": "Фотосессия Dispatch в Лас-Вегасе, май 2019; публикация 20 ноября 2019.",
         "galleries": []
       },
       {
@@ -2009,7 +2011,7 @@
           "suga-daechwita-2020-03",
           "suga-daechwita-2020-06"
         ],
-        "imageNote": "Съёмки клипа Daechwita, 23 мая 2020, кадр 03. Также: Съёмки клипа Daechwita, 23 мая 2020, кадр 06..",
+        "imageNote": "Съёмки клипа Daechwita, 23 мая 2020, кадр 03.; Съёмки клипа Daechwita, 23 мая 2020, кадр 06..",
         "galleries": [],
         "date": "2020-05-22"
       },
@@ -2058,7 +2060,7 @@
         "mediaIds": [
           "group-la-2021"
         ],
-        "imageNote": "Концерт BTS в Лос-Анджелесе 1 декабря 2021.",
+        "imageNote": "Permission to Dance on Stage — Лос-Анджелес.",
         "galleries": []
       },
       {
@@ -2101,9 +2103,9 @@
           }
         ],
         "mediaIds": [
-          "suga-marie-claire-2023-01"
+          "suga-dday-2023-tour-5"
         ],
-        "imageNote": "SUGA в материалах Marie Claire Korea, майский выпуск 2023; публикация 25 апреля.",
+        "imageNote": "Agust D TOUR D-DAY, UBS Arena, 27 апреля 2023 — фото 5.",
         "galleries": [],
         "date": "2023-04-21"
       },
@@ -2127,9 +2129,9 @@
           }
         ],
         "mediaIds": [
-          "suga-dday-2023"
+          "suga-dday-2023-tour-1"
         ],
-        "imageNote": "SUGA на втором концерте тура в UBS Arena, 27 апреля 2023; подлинная концертная фотография.",
+        "imageNote": "Agust D TOUR D-DAY, UBS Arena, 27 апреля 2023 — фото 1.",
         "galleries": [],
         "date": "2023-04-26"
       },
@@ -2187,7 +2189,7 @@
         "mediaIds": [
           "group-mexico-palace-2026"
         ],
-        "imageNote": "Встреча BTS в Мехико, 6 мая 2026; не сеульский концерт.",
+        "imageNote": "BTS в Национальном дворце, Мехико, 6 мая 2026.",
         "galleries": [],
         "date": "2026-03-20"
       }
@@ -2584,7 +2586,7 @@
         "mediaIds": [
           "group-debut-2013"
         ],
-        "imageNote": "BTS на фестивале 2013 года, не фотография июньского дебюта.",
+        "imageNote": "BTS на фестивале культуры и искусства в Сеуле.",
         "galleries": []
       },
       {
@@ -2609,7 +2611,7 @@
         "mediaIds": [
           "group-hyyh-fansign-2015"
         ],
-        "imageNote": "Групповая встреча с поклонниками эпохи HYYH, 2015.",
+        "imageNote": "BTS — фан-сайн HYYH pt.1, Сеул, 16 мая 2015.",
         "galleries": []
       },
       {
@@ -2632,9 +2634,9 @@
           }
         ],
         "mediaIds": [
-          "jhope-gda-2017"
+          "jhope-wings-jakarta-2017"
         ],
-        "imageNote": "Хосок на Golden Disc Awards в январе 2017, во время периода WINGS.",
+        "imageNote": "Хосок на The WINGS Tour в Джакарте.",
         "galleries": []
       },
       {
@@ -2678,7 +2680,7 @@
         "mediaIds": [
           "group-love-yourself-la-2018"
         ],
-        "imageNote": "BTS на концерте LOVE YOURSELF в Лос-Анджелесе, 2018; не утверждается, что это выступление Just Dance.",
+        "imageNote": "DNA — Love Yourself, Лос-Анджелес, 8 сентября 2018 (лицензированный стоп-кадр).",
         "galleries": []
       },
       {
@@ -2835,7 +2837,7 @@
           }
         ],
         "mediaIds": [],
-        "imageNote": "Найден точный лицензированный кадр возвращения 17 октября 2024; ожидается добавление.",
+        "imageNote": "Точный снимок окончания службы пока не подтверждён; портрет ноября 2024 года в шапке профиля.",
         "galleries": []
       },
       {
@@ -2868,7 +2870,7 @@
         "mediaIds": [
           "jhope-manila-2025"
         ],
-        "imageNote": "Хосок на концерте HOPE ON THE STAGE в Маниле, 12 апреля 2025.",
+        "imageNote": "Hope on the Stage — Манила.",
         "galleries": []
       },
       {
@@ -2893,7 +2895,7 @@
         "mediaIds": [
           "group-mexico-palace-2026"
         ],
-        "imageNote": "BTS в Национальном дворце в Мехико, 6 мая 2026, эпоха ARIRANG.",
+        "imageNote": "BTS в Национальном дворце, Мехико, 6 мая 2026.",
         "galleries": []
       }
     ],
@@ -2962,7 +2964,7 @@
         "mediaIds": [
           "jhope-fact-2022"
         ],
-        "imageNote": "Хосок на The Fact Music Awards 2022; не фотография показа мод."
+        "imageNote": "j-hope на премии The Fact Music Awards."
       },
       {
         "id": "jhope-studio",
@@ -3065,7 +3067,10 @@
       "jhope-manila-2025",
       "group-mexico-palace-2026",
       "jhope-fact-2022",
-      "jhope-predebut-2013"
+      "jhope-predebut-2013",
+      "jhope-november-2024",
+      "jhope-photography-2014",
+      "jhope-wings-jakarta-2017"
     ]
   },
   {
@@ -3294,7 +3299,7 @@
         "mediaIds": [
           "group-debut-2013"
         ],
-        "imageNote": "Групповой архивный кадр фестиваля в Сеуле в 2013 году, не сам дебютный концерт.",
+        "imageNote": "BTS на фестивале культуры и искусства в Сеуле.",
         "galleries": []
       },
       {
@@ -3317,9 +3322,9 @@
           }
         ],
         "mediaIds": [
-          "group-fanmeeting-2014"
+          "jimin-kcon-2014"
         ],
-        "imageNote": "BTS на встрече с поклонниками 12 сентября 2014 года.",
+        "imageNote": "Чимин выступает на KCON.",
         "galleries": []
       },
       {
@@ -3342,9 +3347,9 @@
           }
         ],
         "mediaIds": [
-          "group-hyyh-fansign-2015"
+          "jimin-kstar-road-2015"
         ],
-        "imageNote": "Фан-сайн HYYH pt.1, 16 мая 2015 года.",
+        "imageNote": "Чимин на открытии K-Star Road.",
         "galleries": []
       },
       {
@@ -3373,7 +3378,7 @@
         "mediaIds": [
           "jimin-one-heart-2016"
         ],
-        "imageNote": "Чимин на One Heart Concert в декабре 2016 года; это кадр эпохи, не постановка Lie.",
+        "imageNote": "Jimin на One Heart Concert.",
         "galleries": []
       },
       {
@@ -3396,9 +3401,9 @@
           }
         ],
         "mediaIds": [
-          "jimin-wings-2017"
+          "jimin-hongdae-2017"
         ],
-        "imageNote": "Концерт WINGS Tour в Сеуле 18–19 февраля 2017 года; точная песня кадра не подтверждена.",
+        "imageNote": "Чимин на встрече с поклонниками в Хондэ.",
         "galleries": []
       },
       {
@@ -3423,7 +3428,7 @@
         "mediaIds": [
           "jimin-seo-taiji-2017"
         ],
-        "imageNote": "Юбилейное выступление Seo Taiji 2 сентября 2017 года; не фотография Serendipity.",
+        "imageNote": "Jimin на юбилейном концерте Seo Taiji.",
         "galleries": []
       },
       {
@@ -3448,7 +3453,7 @@
         "mediaIds": [
           "group-love-yourself-la-2018"
         ],
-        "imageNote": "BTS на Love Yourself в Лос-Анджелесе 8 сентября 2018 года; лицензированный групповой стоп-кадр.",
+        "imageNote": "DNA — Love Yourself, Лос-Анджелес, 8 сентября 2018 (лицензированный стоп-кадр).",
         "galleries": []
       },
       {
@@ -3494,10 +3499,9 @@
           }
         ],
         "mediaIds": [
-          "jimin-edaily-2019",
-          "group-mots-metlife-2019"
+          "jimin-edaily-2019"
         ],
-        "imageNote": "Чимин на EDaily Culture Awards 26 февраля 2019; BTS на MetLife 18 мая того же года.",
+        "imageNote": "Jimin на церемонии EDaily Culture Awards.",
         "galleries": []
       },
       {
@@ -3545,7 +3549,7 @@
         "mediaIds": [
           "group-la-2021"
         ],
-        "imageNote": "BTS на Permission to Dance on Stage в Лос-Анджелесе.",
+        "imageNote": "Permission to Dance on Stage — Лос-Анджелес.",
         "galleries": []
       },
       {
@@ -3570,7 +3574,7 @@
         "mediaIds": [
           "group-vegas-2022"
         ],
-        "imageNote": "Permission to Dance on Stage, Лас-Вегас 2022; кадр общего периода, не сессия With You.",
+        "imageNote": "Permission to Dance on Stage — Лас-Вегас.",
         "galleries": []
       },
       {
@@ -3681,9 +3685,10 @@
           }
         ],
         "mediaIds": [
+          "jimin-jk-discharge-2025",
           "group-fifa-final-2026"
         ],
-        "imageNote": "BTS на финале FIFA 19 июля 2026 года; не момент завершения службы или мартовского концерта.",
+        "imageNote": "Чимин и Чонгук после окончания службы; BTS — выступление на финале FIFA World Cup, MetLife, 19 июля 2026.",
         "galleries": []
       }
     ],
@@ -3752,7 +3757,7 @@
         "mediaIds": [
           "group-gda-2017"
         ],
-        "imageNote": "BTS на Golden Disc Awards в январе 2017; кадр общей эпохи, не подтверждённый момент FIRE."
+        "imageNote": "BTS на Golden Disk Awards, 14 января 2017."
       },
       {
         "id": "jimin-suga-title",
@@ -3849,7 +3854,12 @@
       "group-vegas-2022",
       "group-fifa-final-2026",
       "group-gda-2017",
-      "jimin-sbs-radio-2023"
+      "jimin-sbs-radio-2023",
+      "jimin-kcon-2014",
+      "jimin-hongdae-2017",
+      "jimin-kstar-road-2015",
+      "jimin-jk-discharge-2025",
+      "jimin-taemin-singapore-2017"
     ]
   },
   {
@@ -4084,7 +4094,7 @@
         "mediaIds": [
           "group-vegas-2022"
         ],
-        "imageNote": "Концерт BTS в Лас-Вегасе в апреле 2022; не выступление Grammy."
+        "imageNote": "Permission to Dance on Stage — Лас-Вегас."
       },
       {
         "id": "v-diary",
@@ -4198,7 +4208,7 @@
         "mediaIds": [
           "group-debut-2013"
         ],
-        "imageNote": "Снимок фестиваля в Сеуле 2013 года, не самого дебютного выступления.",
+        "imageNote": "BTS на фестивале культуры и искусства в Сеуле.",
         "galleries": []
       },
       {
@@ -4220,7 +4230,7 @@
           "v-one-day-2014",
           "v-kcon-2014"
         ],
-        "imageNote": "Съёмки One Day и KCON 2014, два разных события.",
+        "imageNote": "V во время съёмок клипа One Day; V на сцене KCON.",
         "galleries": []
       },
       {
@@ -4243,9 +4253,9 @@
           }
         ],
         "mediaIds": [
-          "group-hyyh-fansign-2015"
+          "v-red-bullet-taipei-2015"
         ],
-        "imageNote": "Групповая фотография с фан-встречи эпохи HYYH, не кадр пролога.",
+        "imageNote": "The Red Bullet Tour, Тайбэй.",
         "galleries": []
       },
       {
@@ -4270,7 +4280,7 @@
         "mediaIds": [
           "group-gda-2017"
         ],
-        "imageNote": "BTS на Golden Disc Awards в январе 2017, контекст сезона Wings, не сольное исполнение Stigma.",
+        "imageNote": "BTS на Golden Disk Awards, 14 января 2017.",
         "galleries": []
       },
       {
@@ -4318,7 +4328,7 @@
         "mediaIds": [
           "v-premiere-2017"
         ],
-        "imageNote": "Снимок с VIP-премьеры Midnight Runners в августе 2017 показывает интерес к кино; не кадр Spring Day.",
+        "imageNote": "V на премьере фильма «Полночные беглецы».",
         "galleries": []
       },
       {
@@ -4343,7 +4353,7 @@
         "mediaIds": [
           "group-love-yourself-la-2018"
         ],
-        "imageNote": "Групповое выступление тура, не исполнение Singularity.",
+        "imageNote": "DNA — Love Yourself, Лос-Анджелес, 8 сентября 2018 (лицензированный стоп-кадр).",
         "galleries": []
       },
       {
@@ -4368,7 +4378,7 @@
         "mediaIds": [
           "v-persona-2019"
         ],
-        "imageNote": "Пресс-презентация Map of the Soul: Persona в апреле 2019, не съёмки одиночных работ.",
+        "imageNote": "V на презентации Map of the Soul: Persona.",
         "galleries": []
       },
       {
@@ -4443,7 +4453,7 @@
         "mediaIds": [
           "group-la-2021"
         ],
-        "imageNote": "Групповое выступление Permission to Dance в Лос-Анджелесе.",
+        "imageNote": "Permission to Dance on Stage — Лос-Анджелес.",
         "galleries": []
       },
       {
@@ -4472,7 +4482,7 @@
         "mediaIds": [
           "group-white-house-2022"
         ],
-        "imageNote": "Встреча BTS с президентом США в Овальном кабинете 31 мая 2022.",
+        "imageNote": "BTS в Белом доме.",
         "galleries": []
       },
       {
@@ -4560,7 +4570,7 @@
           "rm-v-discharge-2025",
           "group-mexico-palace-2026"
         ],
-        "imageNote": "Снимок возвращения RM и V в 2025 и отдельный групповой снимок в Мехико в мае 2026.",
+        "imageNote": "RM и V салютуют после окончания службы, 10 июня 2025; BTS в Национальном дворце, Мехико, 6 мая 2026.",
         "galleries": []
       }
     ]
@@ -4709,10 +4719,9 @@
           }
         ],
         "mediaIds": [
-          "group-debut-2013",
           "jk-fansign-2013"
         ],
-        "imageNote": "BTS, ранний фестивальный снимок 2013 года; не выдаётся за кадр непосредственно с дебюта. Также: Jung Kook на фан-встрече, 14 июля 2013.",
+        "imageNote": "Jung Kook на фан-встрече, 14 июля 2013.",
         "galleries": []
       },
       {
@@ -4735,10 +4744,9 @@
           }
         ],
         "mediaIds": [
-          "jk-red-bullet-2015",
-          "group-hyyh-fansign-2015"
+          "jk-red-bullet-2015"
         ],
-        "imageNote": "",
+        "imageNote": "Jung Kook выступает в Гонконге на The Red Bullet.",
         "galleries": []
       },
       {
@@ -4763,7 +4771,7 @@
         "mediaIds": [
           "group-gda-2017"
         ],
-        "imageNote": "Групповой снимок эпохи Wings, а не исполнение Begin.",
+        "imageNote": "BTS на Golden Disk Awards, 14 января 2017.",
         "galleries": []
       },
       {
@@ -4809,10 +4817,9 @@
           }
         ],
         "mediaIds": [
-          "jk-euphoria-2019",
-          "group-love-yourself-la-2018"
+          "jk-euphoria-2019"
         ],
-        "imageNote": "",
+        "imageNote": "Jung Kook исполняет Euphoria в Пасадене.",
         "galleries": []
       },
       {
@@ -4887,7 +4894,7 @@
         "mediaIds": [
           "group-la-2021"
         ],
-        "imageNote": "",
+        "imageNote": "Permission to Dance on Stage — Лос-Анджелес.",
         "galleries": []
       },
       {
@@ -4916,7 +4923,7 @@
         "mediaIds": [
           "group-vegas-2022"
         ],
-        "imageNote": "BTS на концерте в Лас-Вегасе, не запись Stay Alive.",
+        "imageNote": "Permission to Dance on Stage — Лас-Вегас.",
         "galleries": []
       },
       {
@@ -5050,8 +5057,10 @@
             "url": "https://www.korea.net/NewsFocus/Culture/view?articleId=273373&koreanId=273318"
           }
         ],
-        "mediaIds": [],
-        "imageNote": "Фото возвращения размещены в официальном репортаже; необходимо проверить лицензию конкретных оригиналов.",
+        "mediaIds": [
+          "jimin-jk-discharge-2025"
+        ],
+        "imageNote": "Чимин и Чонгук после окончания службы.",
         "galleries": []
       },
       {
@@ -5074,10 +5083,9 @@
           }
         ],
         "mediaIds": [
-          "jk-hublot-2026",
           "group-mexico-palace-2026"
         ],
-        "imageNote": "",
+        "imageNote": "BTS в Национальном дворце, Мехико, 6 мая 2026.",
         "galleries": []
       }
     ],
@@ -5150,7 +5158,7 @@
         "mediaIds": [
           "group-mots-metlife-2019"
         ],
-        "imageNote": "Стадионная сцена тура 2019 года."
+        "imageNote": "Not Today — Speak Yourself, MetLife, 18 мая 2019; период Persona (лицензированный стоп-кадр)."
       },
       {
         "id": "jk-stay",
@@ -5220,7 +5228,7 @@
         "mediaIds": [
           "jk-asian-youth-2015"
         ],
-        "imageNote": "Раннее выступление 2015 года, не иллюстрация конкретной ошибки."
+        "imageNote": "Jung Kook на Asian Youth K-pop Festival."
       },
       {
         "id": "jk-record",
@@ -5264,7 +5272,8 @@
       "jk-busan-2013",
       "jk-fansign-2013",
       "jk-bbma-2019",
-      "jk-2014-jintime"
+      "jk-2014-jintime",
+      "jimin-jk-discharge-2025"
     ]
   }
 ]

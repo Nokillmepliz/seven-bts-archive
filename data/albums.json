@@ -985,45 +985,80 @@
         "title": "Running Wild — за кадром",
         "type": "За кадром",
         "label": "За кадром",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/1-152658575",
-        "platform": "Weverse"
+        "channel": "BANGTANTV",
+        "url": "https://www.youtube.com/watch?v=q9-RdCMhuDo",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/1-152658575",
+        "thumbnail": "https://i.ytimg.com/vi/q9-RdCMhuDo/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "진 (Jin) 'Running Wild' MV Shoot Sketch - BTS (방탄소년단)",
+        "oembedAuthor": "BANGTANTV"
       },
       {
         "id": "happy-ill-be-there-sketch",
         "title": "I’ll Be There — за кадром",
         "type": "За кадром",
         "label": "За кадром",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/4-184725466",
-        "platform": "Weverse"
+        "channel": "BANGTANTV",
+        "url": "https://www.youtube.com/watch?v=OBZD-eg94DI",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/4-184725466",
+        "thumbnail": "https://i.ytimg.com/vi/OBZD-eg94DI/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "진 (Jin) 'I'll Be There' MV Shoot Sketch - BTS (방탄소년단)",
+        "oembedAuthor": "BANGTANTV"
       },
       {
         "id": "happy-special-stage",
         "title": "Happy Special Stage — за кадром",
         "type": "За кадром",
         "label": "За кадром",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/3-187497435",
-        "platform": "Weverse"
+        "channel": "BANGTANTV",
+        "url": "https://www.youtube.com/watch?v=Xenek9a_WKE",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/3-187497435",
+        "thumbnail": "https://i.ytimg.com/vi/Xenek9a_WKE/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "진 (Jin) ‘Happy’ Special Stage Behind - BTS (방탄소년단)",
+        "oembedAuthor": "BANGTANTV"
       },
       {
         "id": "happy-live-clip",
         "title": "Running Wild — Live Clip",
         "type": "Выступление",
         "label": "Выступление",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/4-185418471",
-        "platform": "Weverse"
+        "channel": "BANGTANTV",
+        "url": "https://www.youtube.com/watch?v=buaBdxY0H5E",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/4-185418471",
+        "thumbnail": "https://i.ytimg.com/vi/buaBdxY0H5E/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "진 (Jin) ‘Running Wild’ Live Clip",
+        "oembedAuthor": "BANGTANTV"
       },
       {
         "id": "happy-stage-cam1",
         "title": "Running Wild — Special Stage Day 1",
         "type": "Выступление",
         "label": "Выступление",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/4-186905693",
-        "platform": "Weverse"
+        "channel": "BANGTANTV",
+        "url": "https://www.youtube.com/watch?v=fdrS6M3jEW4",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/4-186905693",
+        "thumbnail": "https://i.ytimg.com/vi/fdrS6M3jEW4/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "진 (Jin) ‘Running Wild’ Stage CAM @ 'Happy' Special Stage DAY 1",
+        "oembedAuthor": "BANGTANTV"
       },
       {
         "id": "happy-running-teaser",
@@ -1046,9 +1081,16 @@
         "title": "I’ll Be There — тизер",
         "type": "Тизер",
         "label": "Тизер",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/4-183195860",
-        "platform": "Weverse"
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=B-1yqeDqoZ4",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/4-183195860",
+        "thumbnail": "https://i.ytimg.com/vi/B-1yqeDqoZ4/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "진 (Jin) 'I'll Be There' Official Teaser",
+        "oembedAuthor": "HYBE LABELS"
       }
     ],
     "photoCollections": [
@@ -1112,7 +1154,13 @@
         "url": "https://weverse.io/bts/media/1-151749474",
         "coverLabel": "PHOTO SKETCH",
         "eraLabel": "HAPPY",
-        "previewNote": "Точная обложка пока не подтверждена."
+        "previewNote": "Иллюстрация: Happy — Jacket Shoot Sketch · официальное видеопревью",
+        "previewCredit": "BANGTANTV · YouTube",
+        "previewSource": "https://www.youtube.com/watch?v=nOSU_BZmAxM",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720,
+        "previewUrl": "https://i.ytimg.com/vi/nOSU_BZmAxM/maxresdefault.jpg"
       },
       {
         "id": "happy-concert-photos",
@@ -1123,7 +1171,13 @@
         "url": "https://weverse.io/bts/media/4-187478400",
         "coverLabel": "LIVE PHOTO SKETCH",
         "eraLabel": "HAPPY",
-        "previewNote": "Точная обложка пока не подтверждена."
+        "previewNote": "Иллюстрация: Running Wild — Special Stage Day 1 · официальное видеопревью",
+        "previewCredit": "BANGTANTV · YouTube",
+        "previewSource": "https://www.youtube.com/watch?v=fdrS6M3jEW4",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720,
+        "previewUrl": "https://i.ytimg.com/vi/fdrS6M3jEW4/maxresdefault.jpg"
       }
     ],
     "titleTrack": "Running Wild",

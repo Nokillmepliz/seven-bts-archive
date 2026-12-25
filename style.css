@@ -423,3 +423,26 @@ body{background:radial-gradient(ellipse at 86% 0%,#26314b 0,transparent 30%),rad
 @media(min-width:900px) and (max-width:2399px){.solo-release.indigo .release-collection-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(min-width:2400px){.solo-release.indigo .release-collection-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media(min-width:1300px){.solo-release.rpwp .release-collection-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* The solo release template is shared by all seven members. */
+.solo-release{--solo-dark:#24233b;--solo-ink:#baa4e6;--solo-pale:#e8dff9}
+.solo-release.jin-happy{--solo-dark:#26374b;--solo-ink:#97c3dc;--solo-pale:#e0f0f7}
+.solo-release.jin-echo{--solo-dark:#3a2d32;--solo-ink:#d9ae9b;--solo-pale:#f3e3d9}
+.solo-release.suga-d-day,.solo-release.suga-d2{--solo-dark:#2d2826;--solo-ink:#c4a88c;--solo-pale:#e8e0d6}
+.solo-release.jhope-jack-in-the-box{--solo-dark:#37264a;--solo-ink:#caa5e9;--solo-pale:#f3e5ff}
+.solo-release.jhope-hope-on-the-street{--solo-dark:#33352a;--solo-ink:#c4cd9b;--solo-pale:#f0eedb}
+.solo-release.jimin-face{--solo-dark:#293341;--solo-ink:#b2bcca;--solo-pale:#edf0fa}
+.solo-release.jimin-muse{--solo-dark:#304237;--solo-ink:#e1d48c;--solo-pale:#f5edde}
+.solo-release.v-layover{--solo-dark:#44342a;--solo-ink:#d3c2a0;--solo-pale:#f1e2ca}
+.solo-release.jk-golden{--solo-dark:#383326;--solo-ink:#dbbf73;--solo-pale:#f6e5b9}
+.solo-release:not(.rpwp):not(.indigo) .solo-art-background{background:radial-gradient(ellipse at 80% 10%,var(--solo-ink),transparent 60%),linear-gradient(135deg,#17151e,var(--solo-dark));opacity:.8}
+.solo-release:not(.rpwp):not(.indigo) .collection-art{background:radial-gradient(ellipse at 80% 0%,var(--solo-ink),transparent 75%),linear-gradient(145deg,var(--solo-dark),#1d2028)}
+.solo-release:not(.rpwp):not(.indigo) .collection-content{background:linear-gradient(145deg,var(--solo-dark),#1c1d29)}
+.solo-release:not(.rpwp):not(.indigo) .collection-meta span:first-child,.solo-release:not(.rpwp):not(.indigo) .collection-open{color:var(--solo-pale)}
+/* ARIRANG's photo collection palette: restrained red, plum and warm graphite. */
+.release-page:not(.solo-release) .release-photo-collection{--folder-ink:#3b2832;--folder-pale:#eedede;--folder-mid:#85616d;--folder-dark:#482f3c;border-color:#c1a0a633;box-shadow:0 12px 30px #180c1a50}
+.release-page:not(.solo-release) .release-photo-collection:nth-child(3n+2){--folder-ink:#382c3d;--folder-pale:#e7e0ed;--folder-mid:#73617f;--folder-dark:#3c3149}
+.release-page:not(.solo-release) .release-photo-collection:nth-child(3n+3){--folder-ink:#393031;--folder-pale:#e3dfd9;--folder-mid:#796d6b;--folder-dark:#43383a}
+.release-page:not(.solo-release) .collection-art{background:radial-gradient(ellipse at 82% 0%,var(--folder-mid),transparent 70%),linear-gradient(145deg,var(--folder-dark),#23202a)}
+.release-page:not(.solo-release) .collection-content{background:linear-gradient(145deg,#352a38,#231e2b)}
+.release-page:not(.solo-release) .collection-preview{object-fit:contain;background:#191a24}

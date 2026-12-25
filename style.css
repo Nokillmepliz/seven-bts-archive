@@ -511,3 +511,8 @@ body{background:radial-gradient(ellipse at 86% 0%,#26314b 0,transparent 30%),rad
 .solo-release.jk-never-let-go .solo-art-background{opacity:1;background:radial-gradient(ellipse at 86% 22%,#879ac773 0%,transparent 42%),repeating-linear-gradient(118deg,transparent 0 42px,#dce8f00b 43px 44px,transparent 45px 96px),linear-gradient(124deg,#1d2434 0%,#3f4e70 64%,#9caec0 100%)}
 .solo-release .release-bg.release-preview-bg{object-fit:cover;object-position:center 38%;opacity:.83}
 .solo-release .release-bg.release-portrait-bg{object-fit:contain;object-position:right center;opacity:.84}
+
+/* Recognisable official provider badges, still part of the linked card. */
+.youtube-badge{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex-shrink:0;background:#19191d;color:#fff;border:1px solid #ffffff24;border-radius:8px;font-size:12px;line-height:1;padding:7px 9px;white-space:nowrap;box-shadow:0 2px 6px #00000018}.youtube-badge strong{font-weight:700;color:#fff;font-size:inherit;line-height:1}.youtube-mark{display:block;width:23px;height:16px;flex:none}.youtube-badge .provider-arrow{font-size:11px;color:#b9afb8;margin-left:1px}.release-video-card:hover .youtube-badge,.link-card:hover .youtube-badge,.audio-provider-link:hover .youtube-badge{border-color:#ff0033;background:#242025}.link-card .youtube-badge{margin-top:16px;align-self:flex-start}.audio-provider-link{display:flex;align-items:center;justify-content:space-between;gap:12px}.audio-provider-link>span:first-child{min-width:0;overflow-wrap:anywhere}@media(max-width:600px){.youtube-badge{font-size:11px;padding:5px 7px;gap:5px}.youtube-mark{width:20px;height:14px}.audio-provider-link{flex-wrap:wrap}}
+
+.youtube-badge .provider-arrow{width:11px;height:11px;flex:none}

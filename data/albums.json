@@ -188,6 +188,75 @@
         "thumbnailWidth": 480,
         "thumbnailHeight": 360,
         "thumbnailSource": "YouTube oEmbed"
+      },
+      {
+        "id": "ari-body-kuala",
+        "title": "Body to Body",
+        "type": "Выступление",
+        "label": "Короткий официальный фрагмент · Куала-Лумпур",
+        "channel": "BANGTANTV",
+        "url": "https://www.youtube.com/watch?v=MPM6cfKaYz4",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/MPM6cfKaYz4/sddefault.jpg",
+        "thumbnailWidth": 640,
+        "thumbnailHeight": 480,
+        "thumbnailSource": "Публичное статичное превью официальной записи",
+        "oembedAuthor": "BANGTANTV"
+      },
+      {
+        "id": "ari-body-seoul",
+        "title": "Body to Body",
+        "type": "Выступление",
+        "label": "Официальный фрагмент · Сеул, Netflix",
+        "channel": "Netflix Latinoamérica",
+        "url": "https://www.youtube.com/watch?v=2Pyj9pGEdu8",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/2Pyj9pGEdu8/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Публичное статичное превью официальной записи",
+        "oembedAuthor": "Netflix Latinoamérica"
+      },
+      {
+        "id": "ari-fya-iheart",
+        "title": "MIC Drop + FYA",
+        "type": "Выступление",
+        "label": "Stage CAM · iHeartRadio Music Festival 2026",
+        "channel": "BANGTANTV",
+        "url": "https://www.youtube.com/watch?v=1Vhd4z5hum4",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/1Vhd4z5hum4/sddefault.jpg",
+        "thumbnailWidth": 640,
+        "thumbnailHeight": 480,
+        "thumbnailSource": "Публичное статичное превью официальной записи",
+        "oembedAuthor": "BANGTANTV"
+      },
+      {
+        "id": "ari-netflix-trailer",
+        "title": "BTS THE COMEBACK LIVE | ARIRANG",
+        "type": "Тизер",
+        "label": "Официальный трейлер концерта · Netflix",
+        "channel": "Netflix K-Content",
+        "url": "https://www.youtube.com/watch?v=VhQ73IUcWqo",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/VhQ73IUcWqo/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Публичное статичное превью официальной записи",
+        "oembedAuthor": "Netflix K-Content"
+      },
+      {
+        "id": "ari-aliens-relay",
+        "title": "Aliens",
+        "type": "Тизер",
+        "label": "Direct CAM Relay Teaser · Нью-Джерси",
+        "channel": "BIGHIT MUSIC",
+        "url": "https://weverse.io/bts/media/4-244919970",
+        "platform": "Weverse",
+        "thumbnail": "https://phinf.wevpstatic.net/MjAyNjEyMTVfMTQ3/MDAxNzk3MzIwMjk2NTE1.ruxLtHBBFPiExUqnsP-Ctu66QpQweBKV_JwymO5BrH0g.inxk2G8NcQP0qSUwCDQoNjHPhbFD2Gp2NDh7GE853mYg.JPEG/40351449462927284b73a05de-24ae-4d7d-8df8-cdc6efb92856.jpg?type=w670",
+        "thumbnailWidth": 670,
+        "thumbnailHeight": 377,
+        "thumbnailSource": "Публичное точное превью официальной страницы Weverse"
       }
     ],
     "photoCollections": [
@@ -387,7 +456,23 @@
       "width": 1280,
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
-    }
+    },
+    "concertLinks": [
+      {
+        "title": "BTS THE COMEBACK LIVE | ARIRANG",
+        "platform": "Netflix",
+        "url": "https://www.netflix.com/title/82157128",
+        "source": "https://www.netflix.com/tudum/features/bts-comeback-live-arirang-recap-highlights",
+        "sourceLabel": "Подтверждённый сет-лист",
+        "note": "Полная запись концерта в Сеуле, 21 марта 2026. По подписке; доступность в регионе зависит от Netflix. В том числе Body to Body, Hooligan, 2.0, Aliens, FYA, SWIM, Like Animals, NORMAL."
+      },
+      {
+        "title": "BTS WORLD TOUR ARIRANG IN JAPAN · 4K",
+        "platform": "BTS Japan / Weverse",
+        "url": "https://bts-official.jp/news/104e97bc96b7?search=ARIRANG",
+        "note": "Официальное концертное издание. Для просмотра нужен приобретённый Digital Code и аккаунт Weverse. В сет-листе в том числе they don’t know ’bout us, Please и Into the Sun."
+      }
+    ]
   },
   {
     "id": "permission-to-dance-live",
@@ -8167,6 +8252,81 @@
         "thumbnailSource": "Проверено: публичное статичное превью YouTube",
         "officialTitle": "BTS (방탄소년단) WINGS Short Film #7 AWAKE",
         "oembedAuthor": "HYBE LABELS"
+      },
+      {
+        "id": "wings-boy-meets-evil",
+        "title": "Intro : Boy Meets Evil",
+        "type": "Тизер",
+        "label": "Comeback Trailer",
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=iJJSh-eEdRk",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/iJJSh-eEdRk/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "BTS (방탄소년단) WINGS 'Boy Meets Evil' Comeback Trailer",
+        "oembedAuthor": "HYBE LABELS"
+      },
+      {
+        "id": "wings-21st-dance",
+        "title": "21st Century Girl",
+        "type": "Выступление",
+        "label": "Dance Practice · Halloween ver.",
+        "channel": "BANGTANTV",
+        "url": "https://www.youtube.com/watch?v=6tUumjx2BWw",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/6tUumjx2BWw/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "[BANGTAN BOMB] '21세기 소녀 (21st Century Girl)' Dance Practice (Halloween ver.) - BTS (방탄소년단)",
+        "oembedAuthor": "BANGTANTV"
+      },
+      {
+        "id": "wings-am-i-wrong-stage",
+        "title": "Am I Wrong",
+        "type": "Выступление",
+        "label": "M COUNTDOWN · 13.10.2016",
+        "channel": "Mnet K-POP",
+        "url": "https://www.youtube.com/watch?v=M2YBm6cKAQ8",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/M2YBm6cKAQ8/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "[BTS - Am I wrong] Comeback Stage | M COUNTDOWN 161013 EP.496",
+        "oembedAuthor": "Mnet K-POP"
+      },
+      {
+        "id": "wings-bst-stage",
+        "title": "Blood Sweat & Tears",
+        "type": "Выступление",
+        "label": "M COUNTDOWN · 13.10.2016",
+        "channel": "Mnet K-POP",
+        "url": "https://www.youtube.com/watch?v=32xlppvyWC8",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/32xlppvyWC8/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "[BTS - Blood Sweat & Tears] Comeback Stage | M COUNTDOWN 161013 EP.496",
+        "oembedAuthor": "Mnet K-POP"
+      },
+      {
+        "id": "wings-21st-stage",
+        "title": "21st Century Girl",
+        "type": "Выступление",
+        "label": "M COUNTDOWN · 13.10.2016",
+        "channel": "Mnet K-POP",
+        "url": "https://www.youtube.com/watch?v=z0J26eCipr8",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/z0J26eCipr8/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "[BTS - 21st Century Girls] Comeback Stage | M COUNTDOWN 161013 EP.496",
+        "oembedAuthor": "Mnet K-POP"
       }
     ],
     "photoCollections": [

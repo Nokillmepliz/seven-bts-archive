@@ -9,8 +9,8 @@
 - Permission to Dance on Stage — фотографии тура — https://weverse.io/bts/media/2-35141: Иллюстрация: Permission to Dance on Stage — LA: трейлер концертного фильма · Тизер Точная фотосессия не копируется.
 - Permission to Dance on Stage Seoul — фотографии — https://weverse.io/bts/media/1-5538: Иллюстрация: Permission to Dance on Stage — Лос-Анджелес Точная фотосессия не копируется.
 - LIVE — концепт-фото Connect — https://weverse.io/bts/media/2-161294032: Иллюстрация: Permission to Dance on Stage — Лас-Вегас Точная фотосессия не копируется.
-- LIVE — концепт-фото Contact — https://weverse.io/bts/media/4-203259751: Точная обложка пока не подтверждена. Точная фотосессия не копируется.
-- LIVE — закулисье фотосессии — https://weverse.io/bts/media/1-161932605: Точная обложка пока не подтверждена. Точная фотосессия не копируется.
+- LIVE — концепт-фото Contact — https://weverse.io/bts/media/4-203259751: Иллюстрация: PTD ON STAGE — SEOUL: LIVE VIEWING SPOT (2022). Связанная иллюстрация концерта; не снимок фотосессии Contact 2025. [Источник превью](https://www.youtube.com/watch?v=7BmDoOmLGDs). Точная фотосессия не копируется.
+- LIVE — закулисье фотосессии — https://weverse.io/bts/media/1-161932605: Иллюстрация: PERMISSION TO DANCE ON STAGE - LIVE Concept Photo Shoot Sketch. Связанная иллюстрация официальной видеоверсии закулисья. [Источник превью](https://www.youtube.com/watch?v=GXQRQ2vh9eA). Точная фотосессия не копируется.
 
 ## Killin’ It Girl (jhope-killin-it-girl)
 - Источник релиза: https://ibighit.com/legacy/j-hope/killin-it-girl-en.html
@@ -18,7 +18,7 @@
 - Не подтверждён свежий уникальный широкий снимок: авторский градиент вместо фальшивого фона.
 - Killin’ It Girl — Concept Photo — https://weverse.io/bts/media/2-159712916: Иллюстрация: Killin’ It Girl (feat. GloRilla) · Клип Точная фотосессия не копируется.
 - Killin’ It Girl — фотографии со съёмок — https://weverse.io/bts/media/4-202100325: Иллюстрация: Killin’ It Girl (Solo Version) — Choreography ver. · Клип Точная фотосессия не копируется.
-- Charm of HOPE — фотографии концепта — https://weverse.io/bts/media/4-201848281: Точная обложка пока не подтверждена. Точная фотосессия не копируется.
+- Charm of HOPE — фотографии концепта — https://weverse.io/bts/media/4-201848281: Иллюстрация: Killin’ It Girl — официальный Concept Film. Связанная иллюстрация официального концепт-фильма, не фото самой подборки. [Источник превью](https://ibighit.com/legacy/j-hope/killin-it-girl-en.html). Точная фотосессия не копируется.
 
 ## Echo (jin-echo)
 - Источник релиза: https://ibighit.com/legacy/jin/echo-en.html
@@ -28,9 +28,9 @@
 - Превью не подтверждено: Don’t Say You Love Me @ Seongsu — тизер live — https://weverse.io/bts/media/4-199649795
 - Превью не подтверждено: Don’t Say You Love Me — тизер — https://weverse.io/bts/media/3-198971135
 - Echo — концепт-фото I — https://weverse.io/bts/media/2-158266595: Иллюстрация: Don’t Say You Love Me · Клип Точная фотосессия не копируется.
-- Echo — концепт-фото II — https://weverse.io/bts/media/3-197204470: Точная обложка пока не подтверждена. Точная фотосессия не копируется.
-- Echo — концепт-фото III — https://weverse.io/bts/media/2-158266638: Точная обложка пока не подтверждена. Точная фотосессия не копируется.
-- Echo — за кадром фотосессии — https://weverse.io/bts/media/2-158928864: Точная обложка пока не подтверждена. Точная фотосессия не копируется.
+- Echo — концепт-фото II — https://weverse.io/bts/media/3-197204470: Иллюстрация: Don’t Say You Love Me — официальный тизер. Связанная иллюстрация визуальной эпохи Echo; не Concept Photo II. [Источник превью](https://www.youtube.com/watch?v=WU_9OETw0eM). Точная фотосессия не копируется.
+- Echo — концепт-фото III — https://weverse.io/bts/media/2-158266638: Иллюстрация: Don’t Say You Love Me @ Seongsu — тизер. Связанная иллюстрация визуальной эпохи Echo; не Concept Photo III. [Источник превью](https://www.youtube.com/watch?v=HYG0QD0Of8o). Точная фотосессия не копируется.
+- Echo — за кадром фотосессии — https://weverse.io/bts/media/2-158928864: Иллюстрация: Echo Jacket Shoot Sketch. Связанная иллюстрация точного видеозакулисья фотосессии. [Источник превью](https://www.youtube.com/watch?v=uRU5Pho01po). Точная фотосессия не копируется.
 
 ## Happy (jin-happy)
 - Источник релиза: https://ibighit.com/legacy/jin/happy-en.html
@@ -144,8 +144,8 @@
 - The Astronaut — Outlander — https://weverse.io/bts/media/2-107429290: Иллюстрация: The Astronaut · Клип Точная фотосессия не копируется.
 - The Astronaut — Lunar Eclipse — https://weverse.io/bts/media/4-106655239: Иллюстрация: The Astronaut (with Coldplay) — Буэнос-Айрес · Выступление Точная фотосессия не копируется.
 - The Astronaut — Land on Earth — https://weverse.io/bts/media/2-107429551: Иллюстрация: The Astronaut — за кадром клипа · За кадром Точная фотосессия не копируется.
-- The Astronaut — за кадром фотосессии — https://weverse.io/bts/media/3-106970519: Точная обложка пока не подтверждена. Точная фотосессия не копируется.
-- The Astronaut — фотографии со съёмок — https://weverse.io/bts/media/0-108155391: Точная обложка пока не подтверждена. Точная фотосессия не копируется.
+- The Astronaut — за кадром фотосессии — https://weverse.io/bts/media/3-106970519: Иллюстрация: The Astronaut Jacket Shoot Sketch. Связанная иллюстрация точного видеозакулисья фотосессии. [Источник превью](https://www.youtube.com/watch?v=eA13wUVdTkA). Точная фотосессия не копируется.
+- The Astronaut — фотографии со съёмок — https://weverse.io/bts/media/0-108155391: Иллюстрация: The Astronaut MV Shoot Sketch. Связанная иллюстрация видеосъёмок клипа. [Источник превью](https://www.youtube.com/watch?v=0BZKOnSs2oo). Точная фотосессия не копируется.
 
 ## Jack In The Box (jhope-jack-in-the-box)
 - Источник релиза: https://weverse.io/bts/notice/89
@@ -163,7 +163,7 @@
 - Proof — концепт-фото Proof — https://weverse.io/bts/media/0-1881: Иллюстрация: Proof Live — 20220613 · Выступление Точная фотосессия не копируется.
 - Proof — концепт-фото Door — https://weverse.io/bts/media/0-1078: Иллюстрация: Yet To Come — Proof Live · Выступление Точная фотосессия не копируется.
 - Yet To Come — фото со съёмок клипа — https://weverse.io/bts/media/2-31: Иллюстрация: Yet To Come (The Most Beautiful Moment) · Клип Точная фотосессия не копируется.
-- Proof Live — фотографии с выступления — https://weverse.io/bts/media/0-128131: Точная обложка пока не подтверждена. Точная фотосессия не копируется.
+- Proof Live — фотографии с выступления — https://weverse.io/bts/media/0-128131: Иллюстрация: Proof Live 20220613. Связанная иллюстрация официальной видеозаписи выступления. [Источник превью](https://www.youtube.com/watch?v=9sJ_I1lHpps). Точная фотосессия не копируется.
 
 ## My Universe (Coldplay × BTS) (my-universe)
 - Источник релиза: https://www.coldplay.com/my-universe-single-with-bts-on-september-24th/
@@ -195,7 +195,7 @@
 - Превью не подтверждено: BE — Reflection — https://weverse.io/bts/media/1-18572227
 - BE — концептуальная фотосессия — https://weverse.io/bts/media/0-5808: Иллюстрация: Life Goes On · Клип Точная фотосессия не копируется.
 - BE — Life Goes On — https://weverse.io/bts/media/2-9171810: Иллюстрация: Dynamite · Клип Точная фотосессия не копируется.
-- BE — Dynamite — https://weverse.io/bts/media/2-4219406: Точная обложка пока не подтверждена. Точная фотосессия не копируется.
+- BE — Dynamite — https://weverse.io/bts/media/2-4219406: Иллюстрация: Dynamite Dance Practice. Связанная иллюстрация эпохи; не фото фотосессии BE. [Источник превью](https://www.youtube.com/watch?v=CN4fffh7gmk). Точная фотосессия не копируется.
 
 ## Dynamite (dynamite)
 - Источник релиза: https://ibighit.com/legacy/bts/dynamite-en.html
@@ -204,8 +204,8 @@
 - Превью не подтверждено: Dynamite — тизер — https://weverse.io/bts/media/0-105457322
 - Dynamite — индивидуальные тизер-фото — https://weverse.io/bts/media/0-8880: Иллюстрация: Dynamite · Клип Точная фотосессия не копируется.
 - Dynamite — групповая фотосессия 1 — https://weverse.io/bts/media/0-35856: Иллюстрация: Dynamite — B-side · Клип Точная фотосессия не копируется.
-- Dynamite — групповая фотосессия 2 — https://weverse.io/bts/media/2-35958: Точная обложка пока не подтверждена. Точная фотосессия не копируется.
-- Dynamite — за кадром — https://weverse.io/bts/media/2-107242: Точная обложка пока не подтверждена. Точная фотосессия не копируется.
+- Dynamite — групповая фотосессия 2 — https://weverse.io/bts/media/2-35958: Иллюстрация: Dynamite Official Teaser. Связанная иллюстрация официального тизера; не групповое фото 2. [Источник превью](https://www.youtube.com/watch?v=oxoWhyS9buA). Точная фотосессия не копируется.
+- Dynamite — за кадром — https://weverse.io/bts/media/2-107242: Иллюстрация: Dynamite MV Shoot Sketch. Связанная иллюстрация видеосъёмок клипа. [Источник превью](https://www.youtube.com/watch?v=BFkh9SgyAMs). Точная фотосессия не копируется.
 
 ## MAP OF THE SOUL : 7 ~ THE JOURNEY ~ (map-of-the-soul-7-the-journey)
 - Источник релиза: https://bts-official.jp/discography/e4e2fa2e8bae?categoryId=60&page=2
@@ -213,7 +213,7 @@
 - Не подтверждён свежий уникальный широкий снимок: авторский градиент вместо фальшивого фона.
 - THE JOURNEY — обложки всех изданий — https://www.universal-music.co.jp/bts/news/2020-05-28/: Иллюстрация: Stay Gold · Клип Точная фотосессия не копируется.
 - THE JOURNEY — официальная новая фотография — https://www.universal-music.co.jp/bts/news/2020-05-22/: Иллюстрация: Lights · Клип Точная фотосессия не копируется.
-- THE JOURNEY — издание с фотобуклетом A — https://www.universal-music.co.jp/bts/products/uicv-9325/: Точная обложка пока не подтверждена. Точная фотосессия не копируется.
+- THE JOURNEY — издание с фотобуклетом A — https://www.universal-music.co.jp/bts/products/uicv-9325/: Иллюстрация: MAP OF THE SOUL : 7 ~ THE JOURNEY ~ SPOT. Связанная иллюстрация официального рекламного ролика; не фотобуклет. [Источник превью](https://www.youtube.com/watch?v=Iep2PIL-Ns4). Точная фотосессия не копируется.
 
 ## D-2 (suga-d2)
 - Источник релиза: https://ibighit.com/ko/bts/discography/suga
@@ -237,7 +237,7 @@
 - Локальных фото эпохи: 0; официальных ссылок: 3; фотоисточников: 2.
 - Не подтверждён свежий уникальный широкий снимок: авторский градиент вместо фальшивого фона.
 - Lights / Boy With Luv — все обложки — https://www.universal-music.co.jp/bts/news/2019-05-28/: Иллюстрация: Lights · Клип Точная фотосессия не копируется.
-- Лимитированное издание C — фотобуклет — https://bts-official.jp/discography/ffc8d5ff068b?categoryId=61: Точная обложка пока не подтверждена. Точная фотосессия не копируется.
+- Лимитированное издание C — фотобуклет — https://bts-official.jp/discography/ffc8d5ff068b?categoryId=61: Иллюстрация: Lights — официальный тизер. Связанная иллюстрация официального тизера; не фотобуклет. [Источник превью](https://www.youtube.com/watch?v=e5MLJRoyBRg). Точная фотосессия не копируется.
 
 ## MAP OF THE SOUL : PERSONA (persona)
 - Источник релиза: https://bts-official.jp/discography/250ec649e84b
@@ -369,7 +369,7 @@
 - Публичной оригинальной фотогалереи японского дебюта не подтверждено. Официальные обложки в карточках 2 изданий.
 - Не подтверждён свежий уникальный широкий снимок: авторский градиент вместо фальшивого фона.
 - NO MORE DREAM — обычное японское издание — https://bts-official.jp/discography/27582c983e2c?categoryId=61&page=5: Иллюстрация: NO MORE DREAM -Japanese Ver.- · Клип Точная фотосессия не копируется.
-- NO MORE DREAM — лимитированное издание A — https://bts-official.jp/discography/5a42e88186f8?categoryId=61&page=5: Точная обложка пока не подтверждена. Точная фотосессия не копируется.
+- NO MORE DREAM — лимитированное издание A — https://bts-official.jp/discography/5a42e88186f8?categoryId=61&page=5: Иллюстрация: NO MORE DREAM -Japanese Ver.-. Проверить визуал; это официальная аудио/релизная ссылка, не видео-съёмка обложки. [Источник превью](https://www.youtube.com/watch?v=XzVL009-SlQ). Точная фотосессия не копируется.
 
 ## SKOOL LUV AFFAIR (skool-luv-affair)
 - Источник релиза: https://ibighit.com/zh/bts/discography/detail/skool_luv_affair
@@ -396,3 +396,58 @@
 ## Дополнено 25.12.2026: Happy
 Все шесть прежних карточек Weverse получили точные официальные видеопревью 1280×720; оригинальные ссылки Weverse сохранены в данных.
 Обе фотоподборки дополнены честно подписанными иллюстрациями из роликов соответствующего события.
+
+## Аудит всех 50 шапок и обложек · 25.12.2026
+
+Все доступные видеокарточки и 144 фотоподборки имеют проверенные статические превью или лицензированные архивные изображения. Наличие иллюстрации не означает разрешения на перепубликацию оригинальной фотосессии. Из 50 релизов 49 имеют фото или статичный визуал шапки; Never Let Go — оригинальный абстрактный фон, поскольку подтверждённого отдельного изображения нет. Проверенные превью не являются 4K-фотографиями.
+
+- **ARIRANG** — прежний подтверждённый архивный фон сохранён.
+- **PERMISSION TO DANCE ON STAGE – LIVE** — 3520×1980; Permission to Dance on Stage — Лос-Анджелес; [источник](https://commons.wikimedia.org/wiki/File:BTS_Permission_to_Dance_On_Stage_Dec_1,_2021.jpg), CC BY-SA 4.0.
+- **Killin’ It Girl** — 1280×720; официальное превью «j-hope ‘Killin' It Girl (Solo Version)’ Official MV (Choreography ver.)»; [источник](https://www.youtube.com/watch?v=HK3LjI2InOg). Не исходная фотография фотосессии.
+- **Echo** — 2560×1440; официальное превью «진 (Jin) 'Don't Say You Love Me' Official Teaser»; [источник](https://ibighit.com/legacy/jin/echo-en.html). Не исходная фотография фотосессии.
+- **Happy** — 1280×720; официальное превью «진 (Jin) 'I'll Be There' Official MV»; [источник](https://www.youtube.com/watch?v=PWjZ3p1jNho). Не исходная фотография фотосессии.
+- **MUSE** — 3360×2100; официальное превью «MUSE — SERENADE ver. Concept Clip»; [источник](https://ibighit.com/legacy/jimin/muse-en.html). Не исходная фотография фотосессии.
+- **Never Let Go** — отдельная точная фотография не подтверждена. Официальное превью lyric video уже используется в карточке; чтобы не дублировать его, оставлен оригинальный сине-серый абстрактный фон.
+- **Right Place, Wrong Person** — 4096×2713; Busan Cinema Center ночью (2013) — площадка кинофестиваля, где прошла премьера фильма RM в 2024; [источник](https://commons.wikimedia.org/wiki/File:Busan_Cinema_Center_and_Centum_City_Skyline_at_Night.jpg), CC BY 2.0.
+- **HOPE ON THE STREET VOL.1** — 1920×1080; официальное превью «'HOPE ON THE STREET' DOCU SERIES Main Trailer»; [источник](https://ibighit.com/legacy/j-hope/hope-on-the-street-en.html). Не исходная фотография фотосессии.
+- **FRI(END)S** — 1280×720; официальное превью «V ‘FRI(END)S’ Official Teaser 2»; [источник](https://www.youtube.com/watch?v=zSRe688ksJ4). Не исходная фотография фотосессии.
+- **GOLDEN** — 1920×1080; официальное превью «정국 (Jung Kook) 'Standing Next to You' Official Teaser»; [источник](https://ibighit.com/legacy/jung-kook/golden-en.html). Не исходная фотография фотосессии.
+- **Layover** — 1280×720; официальное превью «V 'For Us' Official MV»; [источник](https://www.youtube.com/watch?v=LHtzWOLBdPc). Не исходная фотография фотосессии.
+- **Seven** — 1280×720; официальное превью «정국 (Jung Kook) 'Seven (feat. Latto)' Official MV»; [источник](https://www.youtube.com/watch?v=QU9c0053UAU). Не исходная фотография фотосессии.
+- **Take Two** — 1280×720; официальное превью «Take Two — Live Clip #2023BTSFESTA»; [источник](https://www.youtube.com/watch?v=owjVpYCmwcg). Не исходная фотография фотосессии.
+- **D-DAY** — 2400×1800; Agust D на концерте в UBS Arena; [источник](https://commons.wikimedia.org/wiki/File:SUGA_of_BTS_-_Agust_D_Tour_2023_-_UBS_Belmont_Arena_April_27,_2023_Photo_2.jpg), CC BY-SA 4.0.
+- **FACE** — 1280×720; официальное превью «지민 (Jimin) 'Set Me Free Pt.2' Official MV»; [источник](https://www.youtube.com/watch?v=UaywgAqcLxI). Не исходная фотография фотосессии.
+- **Indigo** — 4096×2668; Музей Dia Beacon, Нью-Йорк — место съёмки Indigo Live (здание, 2016); [источник](https://commons.wikimedia.org/wiki/File:Dia_Beacon_NY1.jpg), CC BY-SA 4.0.
+- **The Astronaut** — 1280×720; официальное превью «[EPISODE] 진 (Jin) 'The Astronaut' MV Shoot Sketch - BTS (방탄소년단)»; [источник](https://www.youtube.com/watch?v=0BZKOnSs2oo). Не исходная фотография фотосессии.
+- **Jack In The Box** — 1280×720; официальное превью «'j-hope IN THE BOX' Teaser Trailer»; [источник](https://www.youtube.com/watch?v=wAC9zjPbX_Q). Не исходная фотография фотосессии.
+- **Proof** — 1280×720; официальное превью «Proof Live — 13 июня 2022»; [источник](https://www.youtube.com/watch?v=9sJ_I1lHpps). Не исходная фотография фотосессии.
+- **My Universe (Coldplay × BTS)** — 1280×720; официальное превью «Inside My Universe — официальный документальный материал»; [источник](https://www.youtube.com/watch?v=viM_c-Fc7sc). Не исходная фотография фотосессии.
+- **Butter** — 1280×720; официальное превью «Butter (Hotter Remix) — клип»; [источник](https://www.youtube.com/watch?v=YLXfyHsfFz0). Не исходная фотография фотосессии.
+- **BTS, THE BEST** — 1280×720; официальное превью «Airplane pt.2 — Japanese ver.»; [источник](https://www.youtube.com/watch?v=CxnJf0tWu48). Не исходная фотография фотосессии.
+- **BE** — 1080×608; официальное превью «Life Goes On — in the forest»; [источник](https://ibighit.com/legacy/bts/be-en.html). Не исходная фотография фотосессии.
+- **Dynamite** — 1280×720; официальное превью «Dynamite — B-side»; [источник](https://www.youtube.com/watch?v=BV2FdDmGiW0). Не исходная фотография фотосессии.
+- **MAP OF THE SOUL : 7 ~ THE JOURNEY ~** — 1280×720; официальное превью «Stay Gold — клип»; [источник](https://www.youtube.com/watch?v=9IHwqdz8Xhw). Не исходная фотография фотосессии.
+- **D-2** — 1280×720; официальное превью «[EPISODE] Agust D '대취타' MV Shoot Sketch»; [источник](https://www.youtube.com/watch?v=KWRJ8CUBsXI). Не исходная фотография фотосессии.
+- **MAP OF THE SOUL : 7** — 1280×720; официальное превью «Black Swan — клип»; [источник](https://www.youtube.com/watch?v=0lapF4DQPKQ). Не исходная фотография фотосессии.
+- **Lights / Boy With Luv** — 1280×720; официальное превью «Lights — клип»; [источник](https://www.youtube.com/watch?v=eaUpme4jalE). Не исходная фотография фотосессии.
+- **MAP OF THE SOUL : PERSONA** — 1920×1080; BTS — за кадром съёмок Boy With Luv для Dispatch; [источник](https://commons.wikimedia.org/wiki/File:BTS_for_Dispatch_%22Boy_With_Luv%22_MV_behind_the_scene_shooting,_15_March_2019.jpg), CC BY 3.0.
+- **LOVE YOURSELF 結 ‘ANSWER’** — 3512×2160; DNA — Love Yourself, Лос-Анджелес, 8 сентября 2018 (лицензированный стоп-кадр); [источник](https://commons.wikimedia.org/wiki/File:BTS_performing_%22DNA%22_during_Love_Yourself_tour_in_Los_Angeles,_8_September_2018_01.jpg), CC BY 3.0.
+- **LOVE YOURSELF 轉 ‘TEAR’** — 1676×920; BTS на пресс-конференции Love Yourself: Tear; [источник](https://commons.wikimedia.org/wiki/File:180524_BTS_at_a_press_conference_for_Love_Yourself_Tear_(3).png), CC BY 3.0.
+- **FACE YOURSELF** — 1280×720; официальное превью «Blood Sweat & Tears — Japanese ver.»; [источник](https://www.youtube.com/watch?v=7OX7dIRReSA). Не исходная фотография фотосессии.
+- **Hope World** — 1280×720; официальное превью «j-hope 'Airplane' MV»; [источник](https://www.youtube.com/watch?v=8O_MwlZ2dEg). Не исходная фотография фотосессии.
+- **MIC Drop / DNA / Crystal Snow** — 1759×1049; BTS в сценических костюмах перед American Music Awards 2017; [источник](https://commons.wikimedia.org/wiki/File:171119_BTS_before_the_2017_American_Music_Awards_%281%29.png), CC BY 3.0.
+- **LOVE YOURSELF 承 ‘HER’** — 1280×720; официальное превью «Serendipity — трейлер возвращения»; [источник](https://www.youtube.com/watch?v=BEMaH9Sm3lQ). Не исходная фотография фотосессии.
+- **YOU NEVER WALK ALONE** — 1372×800; BTS исполняют Spring Day на Wings Tour в Анахайме; [источник](https://commons.wikimedia.org/wiki/File:BTS_performing_%22Spring_Day%22_during_the_BTS_Live_Trilogy_Episode_III_The_Wings_Tour_in_Anaheim,_2_April_2017_04.jpg), CC BY 3.0.
+- **WINGS** — 4000×2667; BTS на Golden Disk Awards, 14 января 2017; [источник](https://commons.wikimedia.org/wiki/File:BTS_at_the_31st_Golden_Disk_Awards.jpg), CC BY 4.0.
+- **YOUTH** — 1280×720; официальное превью «RUN — Japanese Ver.»; [источник](https://www.youtube.com/watch?v=a16gTN7kOWU). Не исходная фотография фотосессии.
+- **Agust D** — 1399×1976; SUGA на красной дорожке Gaon Chart K-POP Awards, 17 февраля 2016; [источник](https://commons.wikimedia.org/wiki/File:160217_Gaon_Chart_K-POP_Awards_Red_Carpet_BTS_Suga.jpg), CC BY 4.0.
+- **The Most Beautiful Moment in Life : Young Forever** — 1779×963; BTS — пресс-конференция The Most Beautiful Moment in Life On Stage: Epilogue; [источник](https://commons.wikimedia.org/wiki/File:160507_BTS_at_The_Most_Beautiful_Moment_Epilogue_in_Life_Press_Confrence.png), CC BY 3.0.
+- **The Most Beautiful Moment in Life Pt.2** — 1280×720; официальное превью «Never Mind — трейлер возвращения»; [источник](https://www.youtube.com/watch?v=LOadwTF77tw). Не исходная фотография фотосессии.
+- **FOR YOU** — 1280×720; официальное превью «FOR YOU — клип»; [источник](https://www.youtube.com/watch?v=TTG6nxwdhyA). Не исходная фотография фотосессии.
+- **The Most Beautiful Moment in Life Pt.1** — 5760×3840; BTS — фан-сайн HYYH pt.1, Сеул, 16 мая 2015; [источник](https://commons.wikimedia.org/wiki/File:BTS_at_a_fansigning_event,_16_May_2015.jpg), CC BY 4.0.
+- **WAKE UP** — 1280×720; официальное превью «Danger — Japanese ver.»; [источник](https://www.youtube.com/watch?v=rdLkxbjK9aM). Не исходная фотография фотосессии.
+- **DARK & WILD** — 4467×2834; BTS — фан-встреча Music Bank, Сеул, 12 сентября 2014; [источник](https://commons.wikimedia.org/wiki/File:BTS_at_a_fanmeeting_outside_%22Music_Bank%22_studios,_12_September_2014.jpg), CC BY 4.0.
+- **NO MORE DREAM – Japanese Ver.** — 1280×720; официальное превью «NO MORE DREAM — Japanese ver.»; [источник](https://www.youtube.com/watch?v=Q3n6wMdqnhk). Не исходная фотография фотосессии.
+- **SKOOL LUV AFFAIR** — 4096×2424; BTS исполняют Boy In Luv, M Countdown, 6 марта 2014; [источник](https://commons.wikimedia.org/wiki/File:KOCIS_Korea_Mnet_BTS_02_(12986917913).jpg), CC BY-SA 2.0.
+- **O!RUL8,2?** — 1280×720; официальное превью «N.O — тизер 1»; [источник](https://www.youtube.com/watch?v=R3017eEgykw). Не исходная фотография фотосессии.
+- **2 COOL 4 SKOOL** — 1280×720; официальное превью «We Are Bulletproof Pt.2 — клип»; [источник](https://www.youtube.com/watch?v=lE9lkSdtZeQ). Не исходная фотография фотосессии.

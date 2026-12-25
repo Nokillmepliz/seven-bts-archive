@@ -506,3 +506,8 @@ body{background:radial-gradient(ellipse at 86% 0%,#26314b 0,transparent 30%),rad
 @media(max-width:600px){.news-grid,.links-grid{grid-template-columns:1fr}}
 .profile-story .text-link,.solo-release .text-link,.editorial-body .text-link,.event-archive-body .text-link{white-space:normal;overflow-wrap:anywhere;max-width:100%}
 .profile-story .prose,.story-related,.story-sources{min-width:0;overflow-wrap:anywhere}
+
+/* Release-specific fallback: an original atmospheric backdrop, not a purported photograph. */
+.solo-release.jk-never-let-go .solo-art-background{opacity:1;background:radial-gradient(ellipse at 86% 22%,#879ac773 0%,transparent 42%),repeating-linear-gradient(118deg,transparent 0 42px,#dce8f00b 43px 44px,transparent 45px 96px),linear-gradient(124deg,#1d2434 0%,#3f4e70 64%,#9caec0 100%)}
+.solo-release .release-bg.release-preview-bg{object-fit:cover;object-position:center 38%;opacity:.83}
+.solo-release .release-bg.release-portrait-bg{object-fit:contain;object-position:right center;opacity:.84}

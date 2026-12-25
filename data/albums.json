@@ -568,7 +568,13 @@
         "url": "https://weverse.io/bts/media/4-203259751",
         "coverLabel": "ФОТОСЕССИЯ",
         "eraLabel": "PTD LIVE",
-        "previewNote": "Точная обложка пока не подтверждена."
+        "previewNote": "Иллюстрация: PTD ON STAGE — SEOUL: LIVE VIEWING SPOT (2022). Связанная иллюстрация концерта; не снимок фотосессии Contact 2025",
+        "previewUrl": "https://i.ytimg.com/vi/7BmDoOmLGDs/maxresdefault.jpg",
+        "previewSource": "https://www.youtube.com/watch?v=7BmDoOmLGDs",
+        "previewCredit": "BANGTANTV",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       },
       {
         "id": "ptd-live-sketch",
@@ -579,7 +585,13 @@
         "url": "https://weverse.io/bts/media/1-161932605",
         "coverLabel": "ЗАКУЛИСЬЕ",
         "eraLabel": "PTD LIVE",
-        "previewNote": "Точная обложка пока не подтверждена."
+        "previewNote": "Иллюстрация: PERMISSION TO DANCE ON STAGE - LIVE Concept Photo Shoot Sketch. Связанная иллюстрация официальной видеоверсии закулисья",
+        "previewUrl": "https://i.ytimg.com/vi/GXQRQ2vh9eA/maxresdefault.jpg",
+        "previewSource": "https://www.youtube.com/watch?v=GXQRQ2vh9eA",
+        "previewCredit": "BANGTANTV",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       }
     ],
     "coverVideo": {
@@ -671,12 +683,13 @@
         "url": "https://weverse.io/bts/media/4-201848281",
         "coverLabel": "Фотосессия",
         "eraLabel": "Killin’ It Girl",
-        "previewCredit": "HYBE LABELS · YouTube",
-        "previewNote": "Точная обложка пока не подтверждена.",
-        "previewSource": "https://www.youtube.com/watch?v=q9leDzlNEaY",
+        "previewCredit": "BIGHIT MUSIC",
+        "previewNote": "Иллюстрация: Killin’ It Girl — официальный Concept Film. Связанная иллюстрация официального концепт-фильма, не фото самой подборки",
+        "previewSource": "https://ibighit.com/legacy/j-hope/killin-it-girl-en.html",
         "previewKind": "related-video",
-        "previewWidth": 480,
-        "previewHeight": 360
+        "previewWidth": 2560,
+        "previewHeight": 1440,
+        "previewUrl": "https://ibighit.com/public/bts/images/bts/discography/j-hope/killin-it-girl/movies/hIoGekC6GQc.jpg"
       }
     ],
     "videos": [
@@ -730,6 +743,14 @@
       "thumbnail": "https://i.ytimg.com/vi/q9leDzlNEaY/maxresdefault.jpg",
       "width": 1280,
       "height": 720,
+      "credit": "HYBE LABELS · публичное превью YouTube"
+    },
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/HK3LjI2InOg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=HK3LjI2InOg",
+      "title": "j-hope ‘Killin' It Girl (Solo Version)’ Official MV (Choreography ver.)",
       "credit": "HYBE LABELS · публичное превью YouTube"
     }
   },
@@ -800,27 +821,48 @@
         "title": "Don’t Say You Love Me — за кадром",
         "type": "За кадром",
         "label": "За кадром",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/4-199081876",
-        "platform": "Weverse"
+        "channel": "BANGTANTV",
+        "url": "https://www.youtube.com/watch?v=TbQALNZeGlA",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/4-199081876",
+        "thumbnail": "https://i.ytimg.com/vi/TbQALNZeGlA/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "진 (Jin) ‘Don't Say You Love Me’ MV Shoot Sketch - BTS (방탄소년단)",
+        "oembedAuthor": "BANGTANTV"
       },
       {
         "id": "echo-seongsu-teaser",
         "title": "Don’t Say You Love Me @ Seongsu — тизер live",
         "type": "Тизер",
         "label": "Тизер",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/4-199649795",
-        "platform": "Weverse"
+        "channel": "BANGTANTV",
+        "url": "https://www.youtube.com/watch?v=HYG0QD0Of8o",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/4-199649795",
+        "thumbnail": "https://i.ytimg.com/vi/HYG0QD0Of8o/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "진 (Jin) 'Don’t Say You Love Me @ Seongsu' Live Clip Teaser",
+        "oembedAuthor": "BANGTANTV"
       },
       {
         "id": "echo-dont-say-teaser",
         "title": "Don’t Say You Love Me — тизер",
         "type": "Тизер",
         "label": "Тизер",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/3-198971135",
-        "platform": "Weverse"
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=WU_9OETw0eM",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/3-198971135",
+        "thumbnail": "https://i.ytimg.com/vi/WU_9OETw0eM/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "진 (Jin) 'Don't Say You Love Me' Official Teaser",
+        "oembedAuthor": "HYBE LABELS"
       }
     ],
     "photoCollections": [
@@ -850,7 +892,13 @@
         "url": "https://weverse.io/bts/media/3-197204470",
         "coverLabel": "CONCEPT PHOTO II",
         "eraLabel": "ECHO",
-        "previewNote": "Точная обложка пока не подтверждена."
+        "previewNote": "Иллюстрация: Don’t Say You Love Me — официальный тизер. Связанная иллюстрация визуальной эпохи Echo; не Concept Photo II",
+        "previewUrl": "https://i.ytimg.com/vi/WU_9OETw0eM/maxresdefault.jpg",
+        "previewSource": "https://www.youtube.com/watch?v=WU_9OETw0eM",
+        "previewCredit": "HYBE LABELS",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       },
       {
         "id": "echo-concept-3",
@@ -861,7 +909,13 @@
         "url": "https://weverse.io/bts/media/2-158266638",
         "coverLabel": "CONCEPT PHOTO III",
         "eraLabel": "ECHO",
-        "previewNote": "Точная обложка пока не подтверждена."
+        "previewNote": "Иллюстрация: Don’t Say You Love Me @ Seongsu — тизер. Связанная иллюстрация визуальной эпохи Echo; не Concept Photo III",
+        "previewUrl": "https://i.ytimg.com/vi/HYG0QD0Of8o/maxresdefault.jpg",
+        "previewSource": "https://www.youtube.com/watch?v=HYG0QD0Of8o",
+        "previewCredit": "BANGTANTV",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       },
       {
         "id": "echo-photo-sketch",
@@ -872,7 +926,13 @@
         "url": "https://weverse.io/bts/media/2-158928864",
         "coverLabel": "PHOTO SKETCH",
         "eraLabel": "ECHO",
-        "previewNote": "Точная обложка пока не подтверждена."
+        "previewNote": "Иллюстрация: Echo Jacket Shoot Sketch. Связанная иллюстрация точного видеозакулисья фотосессии",
+        "previewUrl": "https://i.ytimg.com/vi/uRU5Pho01po/maxresdefault.jpg",
+        "previewSource": "https://www.youtube.com/watch?v=uRU5Pho01po",
+        "previewCredit": "BANGTANTV",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       }
     ],
     "titleTrack": "Don’t Say You Love Me",
@@ -893,7 +953,16 @@
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://ibighit.com/public/bts/images/bts/discography/jin/echo/movies/WU_9OETw0eM.jpg",
+      "width": 2560,
+      "height": 1440,
+      "url": "https://www.youtube.com/watch?v=WU_9OETw0eM",
+      "title": "진 (Jin) 'Don't Say You Love Me' Official Teaser",
+      "credit": "BIGHIT MUSIC · официальное превью тизера",
+      "sourceUrl": "https://ibighit.com/legacy/jin/echo-en.html"
+    }
   },
   {
     "id": "jin-happy",
@@ -1198,7 +1267,15 @@
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/PWjZ3p1jNho/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=PWjZ3p1jNho",
+      "title": "진 (Jin) 'I'll Be There' Official MV",
+      "credit": "HYBE LABELS · публичное превью YouTube"
+    }
   },
   {
     "id": "jimin-muse",
@@ -1416,7 +1493,12 @@
         "channel": "BIGHIT MUSIC / Weverse",
         "date": "2024-06",
         "url": "https://weverse.io/bts/media/0-143771278",
-        "platform": "Weverse"
+        "platform": "Weverse",
+        "thumbnail": "https://ibighit.com/public/bts/images/bts/discography/jimin/muse/video/video01.png",
+        "thumbnailWidth": 3360,
+        "thumbnailHeight": 2100,
+        "thumbnailSource": "Официальное статичное превью концепт-клипа на странице BIGHIT MUSIC",
+        "thumbnailSourceUrl": "https://ibighit.com/legacy/jimin/muse-en.html"
       },
       {
         "id": "muse-serenade-clip",
@@ -1426,7 +1508,12 @@
         "channel": "BIGHIT MUSIC / Weverse",
         "date": "2024-07",
         "url": "https://weverse.io/bts/media/2-144461126",
-        "platform": "Weverse"
+        "platform": "Weverse",
+        "thumbnail": "https://ibighit.com/public/bts/images/bts/discography/jimin/muse/video/video02.png",
+        "thumbnailWidth": 3360,
+        "thumbnailHeight": 2100,
+        "thumbnailSource": "Официальное статичное превью концепт-клипа на странице BIGHIT MUSIC",
+        "thumbnailSourceUrl": "https://ibighit.com/legacy/jimin/muse-en.html"
       }
     ],
     "externalLinks": [
@@ -1446,7 +1533,16 @@
       "height": 480,
       "credit": "HYBE LABELS · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://ibighit.com/public/bts/images/bts/discography/jimin/muse/video/video02.png",
+      "width": 3360,
+      "height": 2100,
+      "url": "https://weverse.io/bts/media/2-144461126",
+      "title": "MUSE — SERENADE ver. Concept Clip",
+      "credit": "BIGHIT MUSIC · официальное превью концепт-клипа",
+      "sourceUrl": "https://ibighit.com/legacy/jimin/muse-en.html"
+    }
   },
   {
     "id": "jk-never-let-go",
@@ -2250,6 +2346,15 @@
       "width": 1280,
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
+    },
+    "backgroundPreview": {
+      "thumbnail": "https://ibighit.com/public/bts/images/bts/discography/j-hope/hope-on-the-street/ui/X1AL7P9vxqM.jpg",
+      "width": 1920,
+      "height": 1080,
+      "url": "https://www.youtube.com/watch?v=X1AL7P9vxqM",
+      "title": "'HOPE ON THE STREET' DOCU SERIES Main Trailer",
+      "credit": "BIGHIT MUSIC · официальное превью документального трейлера",
+      "sourceUrl": "https://ibighit.com/legacy/j-hope/hope-on-the-street-en.html"
     }
   },
   {
@@ -2434,7 +2539,15 @@
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/zSRe688ksJ4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=zSRe688ksJ4",
+      "title": "V ‘FRI(END)S’ Official Teaser 2",
+      "credit": "HYBE LABELS · публичное превью YouTube"
+    }
   },
   {
     "id": "jk-golden",
@@ -2740,6 +2853,15 @@
       "width": 1280,
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
+    },
+    "backgroundPreview": {
+      "thumbnail": "https://ibighit.com/public/bts/images/bts/discography/jung-kook/golden/movies/ddHcS8Er57A.jpg",
+      "width": 1920,
+      "height": 1080,
+      "url": "https://www.youtube.com/watch?v=ddHcS8Er57A",
+      "title": "정국 (Jung Kook) 'Standing Next to You' Official Teaser",
+      "credit": "BIGHIT MUSIC · официальное превью тизера",
+      "sourceUrl": "https://ibighit.com/legacy/jung-kook/golden-en.html"
     }
   },
   {
@@ -3028,7 +3150,15 @@
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/LHtzWOLBdPc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=LHtzWOLBdPc",
+      "title": "V 'For Us' Official MV",
+      "credit": "HYBE LABELS · публичное превью YouTube"
+    }
   },
   {
     "id": "jk-seven",
@@ -3195,6 +3325,14 @@
       "width": 1280,
       "height": 720,
       "credit": "BANGTANTV · публичное превью YouTube"
+    },
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/QU9c0053UAU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=QU9c0053UAU",
+      "title": "정국 (Jung Kook) 'Seven (feat. Latto)' Official MV",
+      "credit": "HYBE LABELS · публичное превью YouTube"
     }
   },
   {
@@ -3283,6 +3421,14 @@
       "width": 1280,
       "height": 720,
       "credit": "BANGTANTV · публичное превью YouTube"
+    },
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/owjVpYCmwcg/maxres1.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=owjVpYCmwcg",
+      "title": "Take Two — Live Clip #2023BTSFESTA",
+      "credit": "BANGTANTV · публичное превью"
     }
   },
   {
@@ -3776,10 +3922,17 @@
         "title": "Set Me Free Pt.2 — тизер",
         "type": "Тизер",
         "label": "Official Teaser",
-        "channel": "BIGHIT MUSIC / Weverse",
+        "channel": "HYBE LABELS",
         "date": "2023-03-15",
-        "url": "https://weverse.io/bts/media/4-115071694",
-        "platform": "Weverse"
+        "url": "https://www.youtube.com/watch?v=lwwrbsB342A",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/4-115071694",
+        "thumbnail": "https://i.ytimg.com/vi/lwwrbsB342A/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "지민 (Jimin) 'Set Me Free Pt.2' Official Teaser",
+        "oembedAuthor": "HYBE LABELS"
       }
     ],
     "externalLinks": [
@@ -3801,7 +3954,15 @@
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/UaywgAqcLxI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=UaywgAqcLxI",
+      "title": "지민 (Jimin) 'Set Me Free Pt.2' Official MV",
+      "credit": "HYBE LABELS · публичное превью YouTube"
+    }
   },
   {
     "id": "rm-indigo",
@@ -4352,9 +4513,16 @@
         "title": "The Astronaut — официальный тизер",
         "type": "Тизер",
         "label": "Тизер",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/1-107701882",
-        "platform": "Weverse"
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=LJD49PgX3AM",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/1-107701882",
+        "thumbnail": "https://i.ytimg.com/vi/LJD49PgX3AM/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "진 (Jin) 'The Astronaut' Official Teaser",
+        "oembedAuthor": "HYBE LABELS"
       }
     ],
     "photoCollections": [
@@ -4416,7 +4584,13 @@
         "url": "https://weverse.io/bts/media/3-106970519",
         "coverLabel": "PHOTO SKETCH",
         "eraLabel": "THE ASTRONAUT",
-        "previewNote": "Точная обложка пока не подтверждена."
+        "previewNote": "Иллюстрация: The Astronaut Jacket Shoot Sketch. Связанная иллюстрация точного видеозакулисья фотосессии",
+        "previewUrl": "https://i.ytimg.com/vi/eA13wUVdTkA/maxresdefault.jpg",
+        "previewSource": "https://www.youtube.com/watch?v=eA13wUVdTkA",
+        "previewCredit": "BANGTANTV",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       },
       {
         "id": "astronaut-mv-photo",
@@ -4427,12 +4601,13 @@
         "url": "https://weverse.io/bts/media/0-108155391",
         "coverLabel": "MV PHOTO SKETCH",
         "eraLabel": "THE ASTRONAUT",
-        "previewCredit": "Официальное превью YouTube",
-        "previewNote": "Точная обложка пока не подтверждена.",
+        "previewCredit": "BANGTANTV",
+        "previewNote": "Иллюстрация: The Astronaut MV Shoot Sketch. Связанная иллюстрация видеосъёмок клипа",
         "previewSource": "https://www.youtube.com/watch?v=0BZKOnSs2oo",
         "previewKind": "related-video",
-        "previewWidth": 480,
-        "previewHeight": 360
+        "previewWidth": 1280,
+        "previewHeight": 720,
+        "previewUrl": "https://i.ytimg.com/vi/0BZKOnSs2oo/maxresdefault.jpg"
       }
     ],
     "titleTrack": "The Astronaut",
@@ -4458,7 +4633,15 @@
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/0BZKOnSs2oo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=0BZKOnSs2oo",
+      "title": "[EPISODE] 진 (Jin) 'The Astronaut' MV Shoot Sketch - BTS (방탄소년단)",
+      "credit": "BANGTANTV · публичное превью YouTube"
+    }
   },
   {
     "id": "jhope-jack-in-the-box",
@@ -4662,6 +4845,14 @@
       "width": 1280,
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
+    },
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/wAC9zjPbX_Q/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=wAC9zjPbX_Q",
+      "title": "'j-hope IN THE BOX' Teaser Trailer",
+      "credit": "BANGTANTV · публичное превью YouTube"
     }
   },
   {
@@ -4869,12 +5060,13 @@
         "url": "https://weverse.io/bts/media/0-128131",
         "coverLabel": "КОНЦЕРТ",
         "eraLabel": "PROOF",
-        "previewCredit": "BANGTANTV · YouTube",
-        "previewNote": "Точная обложка пока не подтверждена.",
+        "previewCredit": "BANGTANTV",
+        "previewNote": "Иллюстрация: Proof Live 20220613. Связанная иллюстрация официальной видеозаписи выступления",
         "previewSource": "https://www.youtube.com/watch?v=9sJ_I1lHpps",
         "previewKind": "related-video",
-        "previewWidth": 480,
-        "previewHeight": 360
+        "previewWidth": 1280,
+        "previewHeight": 720,
+        "previewUrl": "https://i.ytimg.com/vi/9sJ_I1lHpps/maxresdefault.jpg"
       }
     ],
     "coverVideo": {
@@ -4884,6 +5076,14 @@
       "width": 1280,
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
+    },
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/9sJ_I1lHpps/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=9sJ_I1lHpps",
+      "title": "Proof Live — 13 июня 2022",
+      "credit": "BANGTANTV · публичное превью"
     }
   },
   {
@@ -4992,6 +5192,14 @@
       "width": 1280,
       "height": 720,
       "credit": "Coldplay · публичное превью YouTube"
+    },
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/viM_c-Fc7sc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=viM_c-Fc7sc",
+      "title": "Inside My Universe — официальный документальный материал",
+      "credit": "BANGTANTV · публичное превью"
     }
   },
   {
@@ -5189,6 +5397,14 @@
       "width": 1280,
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
+    },
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/YLXfyHsfFz0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=YLXfyHsfFz0",
+      "title": "Butter (Hotter Remix) — клип",
+      "credit": "HYBE LABELS · публичное превью"
     }
   },
   {
@@ -5349,6 +5565,14 @@
       "width": 1280,
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
+    },
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/CxnJf0tWu48/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=CxnJf0tWu48",
+      "title": "Airplane pt.2 — Japanese ver.",
+      "credit": "UNIVERSAL MUSIC JAPAN · публичное превью"
     }
   },
   {
@@ -5421,7 +5645,13 @@
         "date": "2020-11-22",
         "url": "https://weverse.io/bts/media/2-2512235",
         "platform": "Weverse",
-        "mode": "link-only"
+        "mode": "link-only",
+        "thumbnail": "https://ibighit.com/public/bts/images/bts/discography/be/video-cover04.jpg",
+        "thumbnailWidth": 1080,
+        "thumbnailHeight": 608,
+        "officialTitle": "'Life Goes On' MV : on my pillow",
+        "thumbnailSource": "BIGHIT MUSIC: точное превью официальной страницы BE",
+        "thumbnailSourceUrl": "https://ibighit.com/legacy/bts/be-en.html"
       },
       {
         "id": "be-forest",
@@ -5432,7 +5662,13 @@
         "date": "2020-11-26",
         "url": "https://weverse.io/bts/media/2-242226",
         "platform": "Weverse",
-        "mode": "link-only"
+        "mode": "link-only",
+        "thumbnail": "https://ibighit.com/public/bts/images/bts/discography/be/video-cover05.jpg",
+        "thumbnailWidth": 1080,
+        "thumbnailHeight": 608,
+        "officialTitle": "'Life Goes On' MV : in the forest",
+        "thumbnailSource": "BIGHIT MUSIC: точное превью официальной страницы BE",
+        "thumbnailSourceUrl": "https://ibighit.com/legacy/bts/be-en.html"
       },
       {
         "id": "be-arrow",
@@ -5443,7 +5679,13 @@
         "date": "2020-11-30",
         "url": "https://weverse.io/bts/media/1-87995",
         "platform": "Weverse",
-        "mode": "link-only"
+        "mode": "link-only",
+        "thumbnail": "https://ibighit.com/public/bts/images/bts/discography/be/video-cover06.jpg",
+        "thumbnailWidth": 1080,
+        "thumbnailHeight": 608,
+        "officialTitle": "'Life Goes On' MV : like an arrow",
+        "thumbnailSource": "BIGHIT MUSIC: точное превью официальной страницы",
+        "thumbnailSourceUrl": "https://ibighit.com/legacy/bts/be-en.html"
       },
       {
         "id": "be-reflection",
@@ -5454,7 +5696,13 @@
         "date": "2020-10",
         "url": "https://weverse.io/bts/media/1-18572227",
         "platform": "Weverse",
-        "mode": "link-only"
+        "mode": "link-only",
+        "thumbnail": "https://ibighit.com/public/bts/images/bts/discography/be/my9jkgwsN1TjsEKNEOYQlQo7.jpg",
+        "thumbnailWidth": 1080,
+        "thumbnailHeight": 1080,
+        "officialTitle": "BE Concept Clip Reflection Version",
+        "thumbnailSource": "BIGHIT MUSIC: точное превью официальной страницы",
+        "thumbnailSourceUrl": "https://ibighit.com/legacy/bts/be-en.html"
       },
       {
         "id": "be-dynamite-mv",
@@ -5519,12 +5767,13 @@
         "coverLabel": "DYNAMITE",
         "eraLabel": "BE",
         "mode": "link-only",
-        "previewCredit": "HYBE LABELS · YouTube",
-        "previewNote": "Точная обложка пока не подтверждена.",
-        "previewSource": "https://www.youtube.com/watch?v=gdZLi9oWNZg",
+        "previewCredit": "BANGTANTV",
+        "previewNote": "Иллюстрация: Dynamite Dance Practice. Связанная иллюстрация эпохи; не фото фотосессии BE",
+        "previewSource": "https://www.youtube.com/watch?v=CN4fffh7gmk",
         "previewKind": "related-video",
-        "previewWidth": 480,
-        "previewHeight": 360
+        "previewWidth": 1280,
+        "previewHeight": 720,
+        "previewUrl": "https://i.ytimg.com/vi/CN4fffh7gmk/maxresdefault.jpg"
       }
     ],
     "externalLinks": [
@@ -5544,7 +5793,15 @@
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://ibighit.com/public/bts/images/bts/discography/be/video-cover05.jpg",
+      "width": 1080,
+      "height": 608,
+      "url": "https://ibighit.com/legacy/bts/be-en.html",
+      "title": "Life Goes On — in the forest",
+      "credit": "BIGHIT MUSIC · публичное превью"
+    }
   },
   {
     "id": "dynamite",
@@ -5622,11 +5879,18 @@
         "title": "Dynamite — тизер",
         "type": "Тизер",
         "label": "Official Teaser",
-        "channel": "BIGHIT MUSIC",
+        "channel": "HYBE LABELS",
         "date": "2020-08-19",
-        "url": "https://weverse.io/bts/media/0-105457322",
-        "platform": "Weverse",
-        "mode": "link-only"
+        "url": "https://www.youtube.com/watch?v=oxoWhyS9buA",
+        "platform": "YouTube",
+        "mode": "link-only",
+        "weverseUrl": "https://weverse.io/bts/media/0-105457322",
+        "thumbnail": "https://i.ytimg.com/vi/oxoWhyS9buA/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "BTS (방탄소년단) 'Dynamite' Official Teaser",
+        "oembedAuthor": "HYBE LABELS"
       }
     ],
     "photoCollections": [
@@ -5676,7 +5940,13 @@
         "coverLabel": "GROUP TEASER 2",
         "eraLabel": "DYNAMITE",
         "mode": "link-only",
-        "previewNote": "Точная обложка пока не подтверждена."
+        "previewNote": "Иллюстрация: Dynamite Official Teaser. Связанная иллюстрация официального тизера; не групповое фото 2",
+        "previewUrl": "https://i.ytimg.com/vi/oxoWhyS9buA/maxresdefault.jpg",
+        "previewSource": "https://www.youtube.com/watch?v=oxoWhyS9buA",
+        "previewCredit": "HYBE LABELS",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       },
       {
         "id": "dynamite-behind-photos",
@@ -5688,7 +5958,13 @@
         "coverLabel": "BEHIND THE SCENES",
         "eraLabel": "DYNAMITE",
         "mode": "link-only",
-        "previewNote": "Точная обложка пока не подтверждена."
+        "previewNote": "Иллюстрация: Dynamite MV Shoot Sketch. Связанная иллюстрация видеосъёмок клипа",
+        "previewUrl": "https://i.ytimg.com/vi/BFkh9SgyAMs/maxresdefault.jpg",
+        "previewSource": "https://www.youtube.com/watch?v=BFkh9SgyAMs",
+        "previewCredit": "BANGTANTV",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       }
     ],
     "externalLinks": [
@@ -5708,7 +5984,15 @@
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/BV2FdDmGiW0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=BV2FdDmGiW0",
+      "title": "Dynamite — B-side",
+      "credit": "HYBE LABELS · публичное превью"
+    }
   },
   {
     "id": "map-of-the-soul-7-the-journey",
@@ -5864,12 +6148,13 @@
         "coverLabel": "PHOTO BOOKLET A",
         "eraLabel": "THE JOURNEY",
         "mode": "link-only",
-        "previewCredit": "UNIVERSAL MUSIC JAPAN · YouTube",
-        "previewNote": "Точная обложка пока не подтверждена.",
-        "previewSource": "https://www.youtube.com/watch?v=eaUpme4jalE",
+        "previewCredit": "UNIVERSAL MUSIC JAPAN",
+        "previewNote": "Иллюстрация: MAP OF THE SOUL : 7 ~ THE JOURNEY ~ SPOT. Связанная иллюстрация официального рекламного ролика; не фотобуклет",
+        "previewSource": "https://www.youtube.com/watch?v=Iep2PIL-Ns4",
         "previewKind": "related-video",
-        "previewWidth": 480,
-        "previewHeight": 360
+        "previewWidth": 640,
+        "previewHeight": 480,
+        "previewUrl": "https://i.ytimg.com/vi/Iep2PIL-Ns4/sddefault.jpg"
       }
     ],
     "externalLinks": [
@@ -5889,7 +6174,15 @@
       "height": 480,
       "credit": "HYBE LABELS · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/9IHwqdz8Xhw/maxres1.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=9IHwqdz8Xhw",
+      "title": "Stay Gold — клип",
+      "credit": "HYBE LABELS · публичное превью"
+    }
   },
   {
     "id": "suga-d2",
@@ -6029,6 +6322,14 @@
       "width": 1280,
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
+    },
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/KWRJ8CUBsXI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=KWRJ8CUBsXI",
+      "title": "[EPISODE] Agust D '대취타' MV Shoot Sketch",
+      "credit": "BANGTANTV · публичное превью YouTube"
     }
   },
   {
@@ -6181,22 +6482,36 @@
         "title": "Outro : Ego",
         "type": "Клип",
         "label": "Comeback Trailer",
-        "channel": "BIGHIT MUSIC",
+        "channel": "HYBE LABELS",
         "date": "2020-02-03",
-        "url": "https://weverse.io/bts/media/2-95029",
-        "platform": "Weverse",
-        "mode": "link-only"
+        "url": "https://www.youtube.com/watch?v=LmApDbvNCXg",
+        "platform": "YouTube",
+        "mode": "link-only",
+        "thumbnail": "https://i.ytimg.com/vi/LmApDbvNCXg/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "officialTitle": "BTS (방탄소년단) MAP OF THE SOUL : 7 'Outro : Ego' Comeback Trailer",
+        "oembedAuthor": "HYBE LABELS",
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/2-95029"
       },
       {
         "id": "mots7-kinetic",
         "title": "ON — Kinetic Manifesto Film : Come Prima",
         "type": "Выступление",
         "label": "Kinetic Manifesto Film",
-        "channel": "BIGHIT MUSIC",
+        "channel": "HYBE LABELS",
         "date": "2020-02-21",
-        "url": "https://weverse.io/bts/media/2-41985",
-        "platform": "Weverse",
-        "mode": "link-only"
+        "url": "https://www.youtube.com/watch?v=gwMa6gpoE9I",
+        "platform": "YouTube",
+        "mode": "link-only",
+        "thumbnail": "https://i.ytimg.com/vi/gwMa6gpoE9I/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "officialTitle": "BTS (방탄소년단) 'ON' Kinetic Manifesto Film : Come Prima",
+        "oembedAuthor": "HYBE LABELS",
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/2-41985"
       }
     ],
     "photoCollections": [
@@ -6290,7 +6605,15 @@
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/0lapF4DQPKQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=0lapF4DQPKQ",
+      "title": "Black Swan — клип",
+      "credit": "HYBE LABELS · публичное превью"
+    }
   },
   {
     "id": "lights-boy-with-luv",
@@ -6420,7 +6743,13 @@
         "coverLabel": "PHOTO BOOKLET",
         "eraLabel": "LIGHTS",
         "mode": "link-only",
-        "previewNote": "Точная обложка пока не подтверждена."
+        "previewNote": "Иллюстрация: Lights — официальный тизер. Связанная иллюстрация официального тизера; не фотобуклет",
+        "previewUrl": "https://i.ytimg.com/vi/e5MLJRoyBRg/sddefault.jpg",
+        "previewSource": "https://www.youtube.com/watch?v=e5MLJRoyBRg",
+        "previewCredit": "UNIVERSAL MUSIC JAPAN",
+        "previewKind": "related-video",
+        "previewWidth": 640,
+        "previewHeight": 480
       }
     ],
     "externalLinks": [
@@ -6440,7 +6769,15 @@
       "height": 720,
       "credit": "UNIVERSAL MUSIC JAPAN · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/eaUpme4jalE/maxres1.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=eaUpme4jalE",
+      "title": "Lights — клип",
+      "credit": "UNIVERSAL MUSIC JAPAN · публичное превью"
+    }
   },
   {
     "id": "persona",
@@ -6727,18 +7064,32 @@
         "title": "Epiphany — comeback trailer",
         "type": "Концепт",
         "label": "Концепт",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/2-105470583",
-        "platform": "Weverse"
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=fIkZOLsnoqY",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/2-105470583",
+        "thumbnail": "https://i.ytimg.com/vi/fIkZOLsnoqY/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "BTS (방탄소년단) LOVE YOURSELF 結 Answer 'Epiphany' Comeback Trailer",
+        "oembedAuthor": "HYBE LABELS"
       },
       {
         "id": "answer-euphoria",
         "title": "Euphoria : Theme of LOVE YOURSELF 起 Wonder",
         "type": "Концепт",
         "label": "Концепт",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/2-2390",
-        "platform": "Weverse"
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=kX0vO4vlJuU",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/kX0vO4vlJuU/sddefault.jpg",
+        "thumbnailWidth": 640,
+        "thumbnailHeight": 480,
+        "officialTitle": "BTS (방탄소년단) 'Euphoria : Theme of LOVE YOURSELF 起 Wonder'",
+        "oembedAuthor": "HYBE LABELS",
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/2-2390"
       }
     ],
     "photoCollections": [
@@ -6865,9 +7216,16 @@
         "title": "Singularity — comeback trailer",
         "type": "Концепт",
         "label": "Концепт",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/2-105470576",
-        "platform": "Weverse"
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=p8npDG2ulKQ",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/p8npDG2ulKQ/sddefault.jpg",
+        "thumbnailWidth": 640,
+        "thumbnailHeight": 480,
+        "officialTitle": "BTS (방탄소년단) LOVE YOURSELF 轉 Tear 'Singularity' Comeback Trailer",
+        "oembedAuthor": "HYBE LABELS",
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/2-105470576"
       }
     ],
     "photoCollections": [
@@ -7037,7 +7395,15 @@
       "height": 480,
       "credit": "UNIVERSAL MUSIC JAPAN · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/7OX7dIRReSA/maxres1.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=7OX7dIRReSA",
+      "title": "Blood Sweat & Tears — Japanese ver.",
+      "credit": "UNIVERSAL MUSIC JAPAN · публичное превью"
+    }
   },
   {
     "id": "jhope-hope-world",
@@ -7164,6 +7530,14 @@
       "width": 1280,
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
+    },
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/8O_MwlZ2dEg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=8O_MwlZ2dEg",
+      "title": "j-hope 'Airplane' MV",
+      "credit": "HYBE LABELS · публичное превью YouTube"
     }
   },
   {
@@ -7268,7 +7642,7 @@
       "height": 720,
       "credit": "UNIVERSAL MUSIC JAPAN · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": "group-ama-2017"
   },
   {
     "id": "love-yourself-her",
@@ -7342,27 +7716,48 @@
         "title": "Serendipity — comeback trailer",
         "type": "Концепт",
         "label": "Концепт",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/2-105470559",
-        "platform": "Weverse"
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=BEMaH9Sm3lQ",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/BEMaH9Sm3lQ/sddefault.jpg",
+        "thumbnailWidth": 640,
+        "thumbnailHeight": 480,
+        "officialTitle": "BTS (방탄소년단) LOVE YOURSELF 承 Her 'Serendipity' Comeback Trailer",
+        "oembedAuthor": "HYBE LABELS",
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/2-105470559"
       },
       {
         "id": "her-mic-drop",
         "title": "MIC Drop (Steve Aoki Remix)",
         "type": "Клип",
         "label": "Клип",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/1-780",
-        "platform": "Weverse"
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=kTlv5_Bs8aw",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/kTlv5_Bs8aw/sddefault.jpg",
+        "thumbnailWidth": 640,
+        "thumbnailHeight": 480,
+        "officialTitle": "BTS (방탄소년단) 'MIC Drop (Steve Aoki Remix)' Official MV",
+        "oembedAuthor": "HYBE LABELS",
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/1-780"
       },
       {
         "id": "her-highlight",
         "title": "LOVE YOURSELF — Highlight Reel",
         "type": "Концепт",
         "label": "Концепт",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/0-105457262",
-        "platform": "Weverse"
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=EHdK5U2hf4o",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/EHdK5U2hf4o/sddefault.jpg",
+        "thumbnailWidth": 640,
+        "thumbnailHeight": 480,
+        "officialTitle": "BTS (방탄소년단) LOVE YOURSELF Highlight Reel '起承轉結'",
+        "oembedAuthor": "HYBE LABELS",
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/0-105457262"
       }
     ],
     "photoCollections": [
@@ -7421,7 +7816,15 @@
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/BEMaH9Sm3lQ/maxres1.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=BEMaH9Sm3lQ",
+      "title": "Serendipity — трейлер возвращения",
+      "credit": "HYBE LABELS · публичное превью"
+    }
   },
   {
     "id": "you-never-walk-alone",
@@ -7485,9 +7888,16 @@
         "title": "Spring Day",
         "type": "Клип",
         "label": "Клип",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/2-18879",
-        "platform": "Weverse"
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=xEeFrLSkMm8",
+        "platform": "YouTube",
+        "thumbnail": "https://i.ytimg.com/vi/xEeFrLSkMm8/sddefault.jpg",
+        "thumbnailWidth": 640,
+        "thumbnailHeight": 480,
+        "officialTitle": "BTS (방탄소년단) '봄날 (Spring Day)' Official MV",
+        "oembedAuthor": "HYBE LABELS",
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/2-18879"
       },
       {
         "id": "ynwa-not-today",
@@ -7560,7 +7970,7 @@
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": "group-wings-anaheim-2017"
   },
   {
     "id": "wings",
@@ -7637,63 +8047,112 @@
         "title": "WINGS #1 — BEGIN",
         "type": "Концепт",
         "label": "Концепт",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/0-118324",
-        "platform": "Weverse"
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=yR73I0z5ms0",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/0-118324",
+        "thumbnail": "https://i.ytimg.com/vi/yR73I0z5ms0/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "BTS (방탄소년단) WINGS Short Film #1 BEGIN",
+        "oembedAuthor": "HYBE LABELS"
       },
       {
         "id": "wings-lie",
         "title": "WINGS #2 — LIE",
         "type": "Концепт",
         "label": "Концепт",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/0-119070",
-        "platform": "Weverse"
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=_y8-HD5O69g",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/0-119070",
+        "thumbnail": "https://i.ytimg.com/vi/_y8-HD5O69g/sddefault.jpg",
+        "thumbnailWidth": 640,
+        "thumbnailHeight": 480,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "BTS (방탄소년단) WINGS Short Film #2 LIE",
+        "oembedAuthor": "HYBE LABELS"
       },
       {
         "id": "wings-stigma",
         "title": "WINGS #3 — STIGMA",
         "type": "Концепт",
         "label": "Концепт",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/0-8032220",
-        "platform": "Weverse"
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=3i34dFsjRY4",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/0-8032220",
+        "thumbnail": "https://i.ytimg.com/vi/3i34dFsjRY4/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "BTS (방탄소년단) WINGS Short Film #3 STIGMA",
+        "oembedAuthor": "HYBE LABELS"
       },
       {
         "id": "wings-first-love",
         "title": "WINGS #4 — FIRST LOVE",
         "type": "Концепт",
         "label": "Концепт",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/0-96942",
-        "platform": "Weverse"
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=7VPcnJ9oJ-k",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/0-96942",
+        "thumbnail": "https://i.ytimg.com/vi/7VPcnJ9oJ-k/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "BTS (방탄소년단) WINGS Short Film #4 FIRST LOVE",
+        "oembedAuthor": "HYBE LABELS"
       },
       {
         "id": "wings-reflection",
         "title": "WINGS #5 — REFLECTION",
         "type": "Концепт",
         "label": "Концепт",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/1-322258",
-        "platform": "Weverse"
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=wzxjM-82RW8",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/1-322258",
+        "thumbnail": "https://i.ytimg.com/vi/wzxjM-82RW8/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "BTS (방탄소년단) WINGS Short Film #5 REFLECTION",
+        "oembedAuthor": "HYBE LABELS"
       },
       {
         "id": "wings-mama",
         "title": "WINGS #6 — MAMA",
         "type": "Концепт",
         "label": "Концепт",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/0-212723",
-        "platform": "Weverse"
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=wu82g0vyyTY",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/0-212723",
+        "thumbnail": "https://i.ytimg.com/vi/wu82g0vyyTY/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "BTS (방탄소년단) WINGS Short Film #6 MAMA",
+        "oembedAuthor": "HYBE LABELS"
       },
       {
         "id": "wings-awake",
         "title": "WINGS #7 — AWAKE",
         "type": "Концепт",
         "label": "Концепт",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/1-124734",
-        "platform": "Weverse"
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=WYbrLlVelYk",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/1-124734",
+        "thumbnail": "https://i.ytimg.com/vi/WYbrLlVelYk/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "BTS (방탄소년단) WINGS Short Film #7 AWAKE",
+        "oembedAuthor": "HYBE LABELS"
       }
     ],
     "photoCollections": [
@@ -7812,18 +8271,32 @@
         "title": "RUN — японская версия",
         "type": "Клип",
         "label": "Клип",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/1-324971",
-        "platform": "Weverse"
+        "channel": "BTS JAPAN OFFICIAL",
+        "url": "https://www.youtube.com/watch?v=a16gTN7kOWU",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/1-324971",
+        "thumbnail": "https://i.ytimg.com/vi/a16gTN7kOWU/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "BTS (防弾少年団) 'RUN -Japanese Ver.-' Official MV",
+        "oembedAuthor": "BTS JAPAN OFFICIAL"
       },
       {
         "id": "youth-ineedu-jp",
         "title": "I NEED U — японская версия",
         "type": "Клип",
         "label": "Клип",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/1-9203306",
-        "platform": "Weverse"
+        "channel": "BTS JAPAN OFFICIAL",
+        "url": "https://www.youtube.com/watch?v=LYAcYSmaLoc",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/1-9203306",
+        "thumbnail": "https://i.ytimg.com/vi/LYAcYSmaLoc/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "BTS (防弾少年団) 'I NEED U (Japanese Ver.)' Official MV",
+        "oembedAuthor": "BTS JAPAN OFFICIAL"
       }
     ],
     "photoCollections": [
@@ -7863,7 +8336,15 @@
       "height": 720,
       "credit": "BTS JAPAN OFFICIAL · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/a16gTN7kOWU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=a16gTN7kOWU",
+      "title": "RUN — Japanese Ver.",
+      "credit": "BTS JAPAN OFFICIAL · публичное превью"
+    }
   },
   {
     "id": "suga-agust-d",
@@ -7945,7 +8426,7 @@
         "platform": "Правообладатель"
       }
     ],
-    "backgroundPhoto": null,
+    "backgroundPhoto": "suga-gaon-2016",
     "photoNote": "Точные промофотографии микстейпа с разрешением на повторную публикацию пока не найдены. Есть официальные клипы и портрет SUGA на Gaon Chart Awards 2016, относящийся к тому же году, но не к промокампании микстейпа. Дополнительные изображения подписаны по их фактическим событиям; не официальные фотосессии альбома.",
     "sources": [
       {
@@ -7976,7 +8457,8 @@
       "width": 640,
       "height": 480,
       "credit": "HYBE LABELS · публичное превью YouTube"
-    }
+    },
+    "backgroundFit": "portrait"
   },
   {
     "id": "young-forever",
@@ -8057,27 +8539,48 @@
         "title": "FIRE",
         "type": "Клип",
         "label": "Клип",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/2-22347",
-        "platform": "Weverse"
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=4ujQOR2DMFM",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/2-22347",
+        "thumbnail": "https://i.ytimg.com/vi/4ujQOR2DMFM/sddefault.jpg",
+        "thumbnailWidth": 640,
+        "thumbnailHeight": 480,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "BTS (방탄소년단) '불타오르네 (FIRE)' Official MV",
+        "oembedAuthor": "HYBE LABELS"
       },
       {
         "id": "yf-save",
         "title": "Save ME",
         "type": "Клип",
         "label": "Клип",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/1-55054",
-        "platform": "Weverse"
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=GZjt_sA2eso",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/1-55054",
+        "thumbnail": "https://i.ytimg.com/vi/GZjt_sA2eso/sddefault.jpg",
+        "thumbnailWidth": 640,
+        "thumbnailHeight": 480,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "BTS (방탄소년단) 'Save ME' Official MV",
+        "oembedAuthor": "HYBE LABELS"
       },
       {
         "id": "yf-fire-dance",
         "title": "FIRE — хореографическая версия",
         "type": "Выступление",
         "label": "Выступление",
-        "channel": "BIGHIT MUSIC",
-        "url": "https://weverse.io/bts/media/1-8808473",
-        "platform": "Weverse"
+        "channel": "HYBE LABELS",
+        "url": "https://www.youtube.com/watch?v=2cTZTqBU1Rc",
+        "platform": "YouTube",
+        "weverseUrl": "https://weverse.io/bts/media/1-8808473",
+        "thumbnail": "https://i.ytimg.com/vi/2cTZTqBU1Rc/maxresdefault.jpg",
+        "thumbnailWidth": 1280,
+        "thumbnailHeight": 720,
+        "thumbnailSource": "Проверено: публичное статичное превью YouTube",
+        "officialTitle": "BTS (방탄소년단) '불타오르네 (FIRE)' Official MV (Choreography Version)",
+        "oembedAuthor": "HYBE LABELS"
       }
     ],
     "photoCollections": [
@@ -8121,7 +8624,7 @@
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": "group-hyyh-press-2016"
   },
   {
     "id": "hyyh-pt2",
@@ -8260,7 +8763,15 @@
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/LOadwTF77tw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=LOadwTF77tw",
+      "title": "Never Mind — трейлер возвращения",
+      "credit": "HYBE LABELS · публичное превью"
+    }
   },
   {
     "id": "for-you-jp",
@@ -8395,7 +8906,15 @@
       "height": 720,
       "credit": "BTS JAPAN OFFICIAL · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/TTG6nxwdhyA/maxres1.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=TTG6nxwdhyA",
+      "title": "FOR YOU — клип",
+      "credit": "BTS JAPAN OFFICIAL · публичное превью"
+    }
   },
   {
     "id": "hyyh-pt1",
@@ -8693,7 +9212,15 @@
       "height": 720,
       "credit": "BTS JAPAN OFFICIAL · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/rdLkxbjK9aM/maxres1.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=rdLkxbjK9aM",
+      "title": "Danger — Japanese ver.",
+      "credit": "BTS JAPAN OFFICIAL · публичное превью"
+    }
   },
   {
     "id": "dark-and-wild",
@@ -8920,14 +9447,15 @@
         "period": "2014",
         "coverLabel": "ОФОРМЛЕНИЕ ИЗДАНИЯ",
         "eraLabel": "NO MORE DREAM",
-        "previewCredit": "BTS JAPAN OFFICIAL · YouTube",
-        "previewSource": "https://www.youtube.com/watch?v=Q3n6wMdqnhk",
-        "previewNote": "Точная обложка пока не подтверждена.",
+        "previewCredit": "BTS JAPAN OFFICIAL",
+        "previewSource": "https://www.youtube.com/watch?v=XzVL009-SlQ",
+        "previewNote": "Иллюстрация: NO MORE DREAM -Japanese Ver.-. Проверить визуал; это официальная аудио/релизная ссылка, не видео-съёмка обложки",
         "previewKind": "related-video",
-        "previewWidth": 480,
-        "previewHeight": 360,
+        "previewWidth": 1280,
+        "previewHeight": 720,
         "collectionStatus": "official-packaging",
-        "note": "DVD ограниченного издания включает фильм о съёмке обложки. Фотографии не являются отдельной открытой галереей."
+        "note": "DVD ограниченного издания включает фильм о съёмке обложки. Фотографии не являются отдельной открытой галереей.",
+        "previewUrl": "https://i.ytimg.com/vi/XzVL009-SlQ/maxresdefault.jpg"
       }
     ],
     "galleryIds": [],
@@ -8948,7 +9476,15 @@
       "height": 720,
       "credit": "BTS JAPAN OFFICIAL · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/Q3n6wMdqnhk/maxres1.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=Q3n6wMdqnhk",
+      "title": "NO MORE DREAM — Japanese ver.",
+      "credit": "BTS JAPAN OFFICIAL · публичное превью"
+    }
   },
   {
     "id": "skool-luv-affair",
@@ -9216,7 +9752,15 @@
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/R3017eEgykw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=R3017eEgykw",
+      "title": "N.O — тизер 1",
+      "credit": "HYBE LABELS · публичное превью"
+    }
   },
   {
     "id": "2-cool-4-skool",
@@ -9366,6 +9910,14 @@
       "height": 720,
       "credit": "HYBE LABELS · публичное превью YouTube"
     },
-    "backgroundPhoto": null
+    "backgroundPhoto": null,
+    "backgroundPreview": {
+      "thumbnail": "https://i.ytimg.com/vi/lE9lkSdtZeQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "url": "https://www.youtube.com/watch?v=lE9lkSdtZeQ",
+      "title": "We Are Bulletproof Pt.2 — клип",
+      "credit": "HYBE LABELS · публичное превью"
+    }
   }
 ]

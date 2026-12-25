@@ -529,3 +529,21 @@ body{background:radial-gradient(ellipse at 86% 0%,#26314b 0,transparent 30%),rad
 
 .track-guide{font-size:12px;color:var(--muted);line-height:1.55;margin-top:8px}.track-source-pill{color:var(--muted);border-style:dashed;font-size:10px}
 @media(min-width:2200px){.track-guide{font-size:15px}.track-media-pill{font-size:13px;padding:5px 8px;gap:6px}.track-media-pill svg{width:19px;height:13px}.track-media-links{gap:6px}}
+
+/* Private feedback entry, aligned with the rest of the navigation. */
+.top-inner nav .feedback-nav { white-space:nowrap; color:var(--accent); }
+@media (min-width: 891px) and (max-width: 1220px) {
+  .top-inner nav { gap:10px; }
+  .top-inner nav a { font-size:12px; }
+}
+@media (min-width: 891px) and (max-width: 1000px) {
+  .top-inner{min-height:82px;height:auto;gap:12px;padding:8px 20px}
+  .brand-lockup{flex:1}
+  .menu-toggle{display:block;order:2;margin-left:0}
+  .search-btn{order:1;margin-left:auto}
+  .top-inner nav{position:absolute;top:100%;left:0;right:0;display:none;background:#171020;border-bottom:1px solid var(--line);padding:17px 20px;grid-template-columns:repeat(2,1fr);gap:6px}
+  .top-inner nav.open{display:grid}
+  .top-inner nav a{padding:12px;border-radius:9px;font-size:15px}
+  .top-inner nav a[aria-current=page]{background:#c5a1f71c;color:var(--accent)}
+  .top-inner nav a[aria-current=page]::after{display:none}
+}

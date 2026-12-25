@@ -1209,7 +1209,14 @@
         "platform": "Weverse",
         "url": "https://weverse.io/bts/media/0-108976842",
         "coverLabel": "CONCEPT PHOTO",
-        "eraLabel": "INDIGO"
+        "eraLabel": "INDIGO",
+        "previewUrl": "https://i.ytimg.com/vi/TM0_Md1wu-w/maxresdefault.jpg",
+        "previewCredit": "BANGTANTV · YouTube",
+        "previewNote": "Иллюстрация: тизер Album Magazine Film",
+        "previewSource": "https://www.youtube.com/watch?v=TM0_Md1wu-w",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       },
       {
         "id": "indigo-photo-sketch",
@@ -1219,7 +1226,14 @@
         "platform": "Weverse",
         "url": "https://weverse.io/bts/media/0-109008786",
         "coverLabel": "PHOTO SKETCH",
-        "eraLabel": "INDIGO"
+        "eraLabel": "INDIGO",
+        "previewUrl": "https://i.ytimg.com/vi/lRy8OYhLO-A/maxresdefault.jpg",
+        "previewCredit": "BANGTANTV · YouTube",
+        "previewNote": "Иллюстрация: Album Magazine Film",
+        "previewSource": "https://www.youtube.com/watch?v=lRy8OYhLO-A",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       },
       {
         "id": "indigo-live-photos",
@@ -1229,7 +1243,14 @@
         "platform": "Weverse",
         "url": "https://weverse.io/bts/media/2-110070651",
         "coverLabel": "LIVE PHOTO SKETCH",
-        "eraLabel": "INDIGO"
+        "eraLabel": "INDIGO",
+        "previewUrl": "https://i.ytimg.com/vi/I9e2s24HqPg/maxresdefault.jpg",
+        "previewCredit": "BANGTANTV · YouTube",
+        "previewNote": "Иллюстрация: за кадром Rolling Hall",
+        "previewSource": "https://www.youtube.com/watch?v=I9e2s24HqPg",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       },
       {
         "id": "indigo-wild-flower-photos",
@@ -1239,7 +1260,14 @@
         "platform": "Weverse",
         "url": "https://weverse.io/bts/media/1-109408432",
         "coverLabel": "WILD FLOWER",
-        "eraLabel": "INDIGO"
+        "eraLabel": "INDIGO",
+        "previewUrl": "https://i.ytimg.com/vi/q6AE2RC9tCA/maxresdefault.jpg",
+        "previewCredit": "BANGTANTV · YouTube",
+        "previewNote": "Иллюстрация: съёмки Wild Flower",
+        "previewSource": "https://www.youtube.com/watch?v=q6AE2RC9tCA",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       },
       {
         "id": "indigo-still-life-photos",
@@ -1249,7 +1277,14 @@
         "platform": "Weverse",
         "url": "https://weverse.io/bts/media/2-109744198",
         "coverLabel": "STILL LIFE",
-        "eraLabel": "INDIGO"
+        "eraLabel": "INDIGO",
+        "previewUrl": "https://i.ytimg.com/vi/lPRLgAMro8k/maxresdefault.jpg",
+        "previewCredit": "BANGTANTV · YouTube",
+        "previewNote": "Иллюстрация: съёмки Still Life",
+        "previewSource": "https://www.youtube.com/watch?v=lPRLgAMro8k",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       },
       {
         "id": "indigo-design",
@@ -1259,7 +1294,14 @@
         "platform": "Weverse Magazine",
         "url": "https://magazine.weverse.io/article/view/639?lang=en",
         "coverLabel": "DESIGN NOTES",
-        "eraLabel": "INDIGO"
+        "eraLabel": "INDIGO",
+        "previewUrl": "https://i.ytimg.com/vi/98oXJvAkKRU/maxresdefault.jpg",
+        "previewCredit": "BANGTANTV · YouTube",
+        "previewNote": "Иллюстрация: цианотипия с SUGA и Jimin",
+        "previewSource": "https://www.youtube.com/watch?v=98oXJvAkKRU",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       }
     ],
     "videos": [

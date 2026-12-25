@@ -524,11 +524,30 @@ body{background:radial-gradient(ellipse at 86% 0%,#26314b 0,transparent 30%),rad
 @media (max-width:890px){.top-inner{min-height:82px;gap:8px;padding-top:8px;padding-bottom:8px}.brand-lockup{flex:1;align-items:flex-start;gap:3px}.dedication{font-size:21px;margin-left:0;gap:3px}.dedication svg{width:14px;height:14px}}
 @media (max-width:360px){.dedication{font-size:18px}}
 
-/* Track-level official links: accessible without confusing other versions with the exact track. */
-.release-tracks li{flex-wrap:wrap;column-gap:9px;row-gap:5px}.track-media-links{margin-left:auto;display:inline-flex;align-items:center;justify-content:flex-end;gap:4px;flex-wrap:wrap;min-width:0}.track-media-pill{display:inline-flex;align-items:center;justify-content:center;gap:4px;padding:3px 6px;border:1px solid #ffffff24;background:#141219b0;border-radius:6px;color:#e9e4f2;text-decoration:none;font-size:10px;line-height:1.15;white-space:nowrap}.track-media-pill svg{width:15px;height:11px;flex:none}.track-media-pill:hover{border-color:var(--album-accent,#da758f);background:#292134}.track-youtube:hover{border-color:#ff0033}.track-media-pill:focus-visible{outline:2px solid #dcb4ff;outline-offset:2px}@media(max-width:600px){.track-media-links{margin-left:24px;justify-content:flex-start;max-width:100%}.track-media-pill{font-size:10px}.release-tracks li{row-gap:5px}}
-
-.track-guide{font-size:12px;color:var(--muted);line-height:1.55;margin-top:8px}.track-source-pill{color:var(--muted);border-style:dashed;font-size:10px}
-@media(min-width:2200px){.track-guide{font-size:15px}.track-media-pill{font-size:13px;padding:5px 8px;gap:6px}.track-media-pill svg{width:19px;height:13px}.track-media-links{gap:6px}}
+/* Track links — identical height per viewport, branding only identifies destinations. */
+.release-tracks li{flex-wrap:wrap;column-gap:9px;row-gap:5px;padding-top:10px;padding-bottom:10px}
+.track-media-links{margin-left:auto;display:inline-flex;align-items:center;justify-content:flex-end;gap:5px;flex-wrap:wrap;min-width:0;max-width:100%}
+.track-media-pill{--pill-border:#ffffff24;--pill-bg:linear-gradient(180deg,#292334,#1b1724);--pill-color:#e9e4f2;display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--pill-border);background:var(--pill-bg);color:var(--pill-color);border-radius:8px;padding:0 8px;font-weight:650;font-size:12px;line-height:1;height:28px;flex:none;box-shadow:0 2px 6px #0003;white-space:nowrap;box-sizing:border-box;text-decoration:none}
+.track-media-pill .track-pill-icon{width:16px;height:16px;flex:none}
+.track-media-pill .service-indicator{width:11px;height:11px;opacity:.65;margin-left:1px;flex:none}
+.track-media-pill.track-youtube .track-pill-icon{width:19px;height:14px}
+.track-media-pill:hover{border-color:var(--album-accent,#da758f);filter:brightness(1.12)}
+.track-youtube:hover{border-color:#ff0033}
+.track-media-pill:focus-visible{outline:2px solid #dcb4ff;outline-offset:2px}
+.service-yandex{--pill-border:#ffbc0d6b;--pill-bg:linear-gradient(180deg,#2c2613,#1b1710);--pill-color:#ffd86f}
+.service-zvuk{--pill-border:#00d07470;--pill-bg:linear-gradient(180deg,#11382a,#10251f);--pill-color:#a1f2c5}
+.service-concert{--pill-border:#b89ced70;--pill-bg:linear-gradient(180deg,#312745,#211a33);--pill-color:#e4d7ff}
+.service-yandex:hover,.service-zvuk:hover,.service-concert:hover{border-color:var(--pill-color)}
+.track-source-pill{--pill-color:var(--muted);border-style:dashed}
+.track-guide{font-size:12px;color:var(--muted);line-height:1.55;margin-top:8px}
+@media(min-width:2200px){.track-guide{font-size:15px}.track-media-links{gap:6px}}
+@media(max-width:600px){
+  .track-media-links{margin-left:24px;justify-content:flex-start;max-width:calc(100% - 24px)}
+  .track-media-pill{font-size:11px;padding:0 7px;gap:5px;height:28px}
+  .track-media-pill .track-pill-icon{width:15px;height:15px}
+  .track-media-pill.track-youtube .track-pill-icon{width:18px;height:13px}
+  .release-tracks li{row-gap:5px}
+}
 
 /* Private feedback entry, aligned with the rest of the navigation. */
 .top-inner nav .feedback-nav { white-space:nowrap; color:var(--accent); }

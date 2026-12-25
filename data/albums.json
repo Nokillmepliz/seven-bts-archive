@@ -517,7 +517,14 @@
         "url": "https://weverse.io/bts/media/2-140681218",
         "coverLabel": "CONCEPT 01",
         "mode": "link-only",
-        "eraLabel": "RPWP"
+        "eraLabel": "RPWP",
+        "previewUrl": "https://i.ytimg.com/vi/1Q7O8eS5OLk/maxresdefault.jpg",
+        "previewCredit": "BIGHIT MUSIC · YouTube",
+        "previewNote": "Иллюстрация: Come back to me · тизер",
+        "previewSource": "https://www.youtube.com/watch?v=1Q7O8eS5OLk",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       },
       {
         "title": "Concept Photo 2",
@@ -527,7 +534,14 @@
         "url": "https://weverse.io/bts/media/1-140780665",
         "coverLabel": "CONCEPT 02",
         "mode": "link-only",
-        "eraLabel": "RPWP"
+        "eraLabel": "RPWP",
+        "previewUrl": "https://i.ytimg.com/vi/ChAXAFqzBpw/maxresdefault.jpg",
+        "previewCredit": "BIGHIT MUSIC · YouTube",
+        "previewNote": "Иллюстрация: Groin · клип",
+        "previewSource": "https://www.youtube.com/watch?v=ChAXAFqzBpw",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       },
       {
         "title": "Concept Photo 3",
@@ -537,7 +551,14 @@
         "url": "https://weverse.io/bts/media/3-163741558",
         "coverLabel": "CONCEPT 03",
         "mode": "link-only",
-        "eraLabel": "RPWP"
+        "eraLabel": "RPWP",
+        "previewUrl": "https://i.ytimg.com/vi/z7FiZTE1NiI/maxresdefault.jpg",
+        "previewCredit": "BIGHIT MUSIC · YouTube",
+        "previewNote": "Иллюстрация: Nuts · live",
+        "previewSource": "https://www.youtube.com/watch?v=z7FiZTE1NiI",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       },
       {
         "title": "Right Place, Wrong Person — Photo Sketch",
@@ -547,7 +568,14 @@
         "url": "https://weverse.io/bts/media/2-143367509",
         "coverLabel": "PHOTO SKETCH",
         "mode": "link-only",
-        "eraLabel": "RPWP"
+        "eraLabel": "RPWP",
+        "previewUrl": "https://i.ytimg.com/vi/p6w64hIPloI/maxresdefault.jpg",
+        "previewCredit": "BIGHIT MUSIC · YouTube",
+        "previewNote": "Иллюстрация: Credit Roll · клип",
+        "previewSource": "https://www.youtube.com/watch?v=p6w64hIPloI",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       },
       {
         "title": "Альтернативные артисты, с которыми работал RM",
@@ -557,7 +585,14 @@
         "url": "https://weverse.io/bts/media/4-168667049",
         "coverLabel": "TEAM RM",
         "mode": "link-only",
-        "eraLabel": "RPWP"
+        "eraLabel": "RPWP",
+        "previewUrl": "https://i.ytimg.com/vi/4iHUTm1kpyU/maxresdefault.jpg",
+        "previewCredit": "BIGHIT MUSIC · YouTube",
+        "previewNote": "Иллюстрация: Around the world in a day · клип",
+        "previewSource": "https://www.youtube.com/watch?v=4iHUTm1kpyU",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       },
       {
         "title": "Фильм RM: Right People, Wrong Place — Official Photo",
@@ -567,7 +602,14 @@
         "url": "https://weverse.io/bts/media/3-194594191",
         "coverLabel": "FILM PHOTO",
         "mode": "link-only",
-        "eraLabel": "RPWP"
+        "eraLabel": "RPWP",
+        "previewUrl": "https://i.ytimg.com/vi/2qepS30_wdA/maxresdefault.jpg",
+        "previewCredit": "BIGHIT MUSIC · YouTube",
+        "previewNote": "Иллюстрация: Right People, Wrong Place · трейлер",
+        "previewSource": "https://www.youtube.com/watch?v=2qepS30_wdA",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       },
       {
         "title": "За кадром документального фильма",
@@ -577,7 +619,14 @@
         "url": "https://weverse.io/bts/media/3-187708058",
         "coverLabel": "BEHIND",
         "mode": "link-only",
-        "eraLabel": "RPWP"
+        "eraLabel": "RPWP",
+        "previewUrl": "https://i.ytimg.com/vi/I1L775W4Y5w/maxresdefault.jpg",
+        "previewCredit": "BIGHIT MUSIC · YouTube",
+        "previewNote": "Иллюстрация: Right People, Wrong Place · второй трейлер",
+        "previewSource": "https://www.youtube.com/watch?v=I1L775W4Y5w",
+        "previewKind": "related-video",
+        "previewWidth": 1280,
+        "previewHeight": 720
       },
       {
         "title": "Галерея фильма — Busan International Film Festival",
@@ -587,7 +636,12 @@
         "url": "https://biff.kr/eng/html/archive/arc_history_view.asp?kind=history&m_idx=75976&pyear=2024",
         "coverLabel": "BIFF 2024",
         "mode": "link-only",
-        "eraLabel": "RPWP"
+        "eraLabel": "RPWP",
+        "previewAsset": "assets/photos/busan-cinema-center-2013-thumb.webp",
+        "previewCredit": "Raja Syazwina RS · CC BY 2.0",
+        "previewNote": "Иллюстрация: киноцентр Busan, 2013",
+        "previewSource": "https://commons.wikimedia.org/wiki/File:Busan_Cinema_Center_and_Centum_City_Skyline_at_Night.jpg",
+        "previewKind": "venue"
       }
     ],
     "externalLinks": [

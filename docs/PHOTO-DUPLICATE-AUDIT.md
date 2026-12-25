@@ -1,6 +1,6 @@
 # Аудит повторов фотографий
 
-Проверено 7 профилей, 50 страниц релизов, история, новости, концерты и видеотека. Каталог содержит 88 фото.
+Проверено 7 профилей, 50 страниц релизов, история, новости, концерты и видеотека. Каталог содержит 99 фото.
 
 ## Файлы и обложки
 - Одинаковый исходный URL: 0 групп.
@@ -10,13 +10,11 @@
 ## Основные карточки
 Индивидуальные кадры заменяют повторные групповые там, где подтверждено соответствие эпохе; портреты Jin, j-hope, SUGA и Jung Kook больше не дублируются в их биографических главах. Архивная галерея и декоративные задние снимки помогают пересматривать материалы; повтор там намеренный.
 
-Оставшиеся повторы, для которых нужен отдельный подтверждённый снимок: 27. Часто это одна групповая фотография общего события, которая имеет фактическую связь с несколькими участниками. Не подставляем иной эпизод только ради уникальности.
+Оставшиеся повторы, для которых нужен отдельный подтверждённый снимок: 26. Часто это одна групповая фотография общего события, которая имеет фактическую связь с несколькими участниками. Не подставляем иной эпизод только ради уникальности.
 
 - **dia-beacon-2016** — RM / Indigo: первая официальная сольная глава; Indigo / фон.
   - [Оригинал](https://commons.wikimedia.org/wiki/File:Dia_Beacon_NY1.jpg)
-- **group-2014** — SKOOL LUV AFFAIR / фон; История BTS / Школьная трилогия: мечты, счастье, первая любовь.
-  - [Оригинал](https://commons.wikimedia.org/wiki/File:Bangtan_Boys_during_a_photography_session,_May_2014_03.jpg)
-- **group-debut-2013** — RM / Первый выход: не просто рэпер, а лидер; Jin / Дебют: голос в команде из семи; SUGA / Рэпер в дебютном составе; j-hope / Первые сцены с BTS; Jimin / Голос среди семерых; V / Тайный участник становится V; История BTS / Семь имён слышит мир.
+- **group-debut-2013** — RM / Первый выход: не просто рэпер, а лидер; Jin / Дебют: голос в команде из семи; SUGA / Рэпер в дебютном составе; j-hope / Первые сцены с BTS; Jimin / Голос среди семерых; V / Тайный участник становится V.
   - [Оригинал](https://commons.wikimedia.org/wiki/File:Bangtan_Boys_in_October_2013.jpg)
 - **group-fanmeeting-2014** — RM / От школьной трилогии к первому студийному альбому; DARK & WILD / фон; История BTS / Япония, первый альбом и первые собственные концерты; Новости/видео / Run BTS — как создаётся шоу.
   - [Оригинал](https://commons.wikimedia.org/wiki/File:BTS_at_a_fanmeeting_outside_%22Music_Bank%22_studios,_12_September_2014.jpg)
@@ -28,18 +26,20 @@
   - [Оригинал](https://commons.wikimedia.org/wiki/File:BTS_at_a_fansigning_event,_16_May_2015.jpg)
 - **group-la-2021** — RM / После тишины: ООН и возвращение к ARMY; Jin / Песни и выступления после тишины; SUGA / Снова перед живой аудиторией; Jimin / Butter и встреча с живой аудиторией; V / Возвращение к живому залу; Jung Kook / Возвращение к живой аудитории; PERMISSION TO DANCE ON STAGE – LIVE / фон; История BTS / Номинация Grammy и первый живой зал после паузы; Концерты / 2021-12-01 Лос-Анджелес / Инглвуд; Новости/видео / BTS — интервью перед Grammy.
   - [Оригинал](https://commons.wikimedia.org/wiki/File:BTS_Permission_to_Dance_On_Stage_Dec_1,_2021.jpg)
-- **group-love-yourself-la-2018** — Jin / Epiphany: голос, которому есть что сказать; j-hope / Just Dance и большие арены; Jimin / Love Yourself и масштаб стадионов; V / Singularity: музыкой можно говорить без слов; LOVE YOURSELF 結 ‘ANSWER’ / фон; История BTS / Первый Billboard 200 №1 и финал Love Yourself; Концерты / 2018-09-08 Лос-Анджелес.
+- **group-love-yourself-la-2018** — Jin / Epiphany: голос, которому есть что сказать; j-hope / Just Dance и большие арены; Jimin / Love Yourself и масштаб стадионов; V / Singularity: музыкой можно говорить без слов; LOVE YOURSELF 結 ‘ANSWER’ / фон; Концерты / 2018-09-08 Лос-Анджелес.
   - [Оригинал](https://commons.wikimedia.org/wiki/File:BTS_performing_%22DNA%22_during_Love_Yourself_tour_in_Los_Angeles,_8_September_2018_01.jpg)
 - **group-madrid-stadium-2026** — История BTS / Мировой тур: снова навстречу людям; Новости/видео / ARIRANG — расписание мирового тура.
   - [Оригинал](https://commons.wikimedia.org/wiki/File:BTS_Arirang_Tour_in_Madrid.jpg)
 - **group-mexico-palace-2026** — RM / Снова семеро: ARIRANG; SUGA / ARIRANG: снова семь голосов; j-hope / ARIRANG: снова в семёрке; V / Возвращение и новый этап BTS; Jung Kook / ARIRANG: снова вместе; История BTS / Мировой тур: снова навстречу людям; Новости/видео / BIGHIT MUSIC — BTS.
   - [Оригинал](https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_y_BTS_en_Palacio_Nacional.jpg)
-- **group-mots-metlife-2019** — RM / Persona: личные вопросы на больших стадионах; Jin / Tonight — песня о потере; Jung Kook / Стадион и небольшая аудитория; MAP OF THE SOUL : PERSONA / фон; История BTS / От большого зала к мировому стадиону; Концерты / 2019-05-18 Ист-Ратерфорд.
+- **group-mots-metlife-2019** — RM / Persona: личные вопросы на больших стадионах; Jin / Tonight — песня о потере; Jung Kook / Стадион и небольшая аудитория; История BTS / От большого зала к мировому стадиону; Концерты / 2019-05-18 Ист-Ратерфорд.
   - [Оригинал](https://commons.wikimedia.org/wiki/File:BTS_performing_%22Not_Today%22_during_Speak_Yourself_tour_at_MetLife_Stadium,_18_May_2019_03.jpg)
 - **group-paris-2026** — История BTS / Мировой тур: снова навстречу людям; Новости/видео / ARIRANG — репортаж о туре.
   - [Оригинал](https://commons.wikimedia.org/wiki/File:BTS_Arirang_World_Tour_in_Paris_(17_July_2026)_-_final_ment.jpg)
 - **group-paris-stage-2026** — Концерты / 2026-07-17 Париж; Новости/видео / ARIRANG возглавил годовые концертные рейтинги.
   - [Оригинал](https://commons.wikimedia.org/wiki/File:BTS_Arirang_World_Tour_in_Paris_(17_July_2026)_-_Come_Over.jpg)
+- **group-tear-press-2018** — LOVE YOURSELF 轉 ‘TEAR’ / фон; История BTS / Первый Billboard 200 №1 и финал Love Yourself.
+  - [Оригинал](https://commons.wikimedia.org/wiki/File:180524_BTS_at_a_press_conference_for_Love_Yourself_Tear_(3).png)
 - **group-vegas-2022** — Jimin / With You и личный музыкальный путь; V / Кино как школа сценической игры; Jung Kook / Stay Alive, Proof и новая свобода; История BTS / Номинация Grammy и первый живой зал после паузы; Концерты / 2022-04-09 Лас-Вегас.
   - [Оригинал](https://commons.wikimedia.org/wiki/File:BTS_-_Permission_to_Dance_On_Stage_Las_Vegas_April_9_2022.jpg)
 - **group-white-house-2022** — RM / В Белом доме: разговор о равенстве; V / Proof и разговор в Белом доме; История BTS / BTS в Белом доме; Новости/видео / LOVE MYSELF — BTS и UNICEF.
@@ -64,5 +64,3 @@
   - [Оригинал](https://commons.wikimedia.org/wiki/File:BTS_RM_and_V_military_discharge,_10_June_2025_03.png)
 - **suga-dday-2023** — D-DAY / фон; Концерты / 2023-04-27 Элмонт (Нью-Йорк); Новости/видео / Юнги представил коллаборацию SUGA × Loop Switch.
   - [Оригинал](https://commons.wikimedia.org/wiki/File:SUGA_of_BTS_-_Agust_D_Tour_2023_-_UBS_Belmont_Arena_April_27,_2023_Photo_2.jpg)
-- **suga-dispatch-anniversary-2018** — SUGA / Сольный номер Seesaw; LOVE YOURSELF 轉 ‘TEAR’ / фон.
-  - [Оригинал](https://commons.wikimedia.org/wiki/File:Suga_for_BTS_5th_anniversary_party_in_LA_photoshoot_by_Dispatch,_May_2018_07.jpg)

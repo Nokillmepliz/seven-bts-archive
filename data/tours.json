@@ -1854,9 +1854,9 @@
           }
         ],
         "mediaIds": [
-          "group-debut-2013"
+          "group-musicbank-2013"
         ],
-        "imageNote": "Групповой снимок с фестиваля культуры и искусства 2013 года, не с дебютного шоу.",
+        "imageNote": "BTS — встреча с поклонниками Music Bank, 26 июля 2013.",
         "galleries": []
       },
       {
@@ -1973,8 +1973,10 @@
             "url": "https://bts-official.jp/news/n3SRZ2-Uukr8%3D"
           }
         ],
-        "mediaIds": [],
-        "imageNote": "Точная групповая фотография Young Forever или On Stage: Epilogue с подтверждённой свободной лицензией пока не найдена.",
+        "mediaIds": [
+          "group-hyyh-press-2016"
+        ],
+        "imageNote": "BTS — пресс-конференция The Most Beautiful Moment in Life On Stage: Epilogue.",
         "galleries": []
       },
       {
@@ -2025,8 +2027,10 @@
             "url": "https://bts-official.jp/news/nOqG0hNSSY_k%3D"
           }
         ],
-        "mediaIds": [],
-        "imageNote": "Нужны подлинные свободные фотографии BBMA или AMA 2017; права на редакционный архив не подтверждены.",
+        "mediaIds": [
+          "group-ama-2017"
+        ],
+        "imageNote": "BTS в сценических костюмах перед American Music Awards 2017.",
         "galleries": []
       },
       {
@@ -2076,9 +2080,9 @@
           }
         ],
         "mediaIds": [
-          "group-love-yourself-la-2018"
+          "group-tear-press-2018"
         ],
-        "imageNote": "Выступление DNA в Лос-Анджелесе 8 сентября 2018, концертный цикл Love Yourself.",
+        "imageNote": "BTS на пресс-конференции Love Yourself: Tear.",
         "galleries": []
       },
       {
@@ -2474,7 +2478,11 @@
       "group-mexico-palace-2026",
       "group-madrid-stadium-2026",
       "group-paris-2026",
-      "group-fifa-final-2026"
+      "group-fifa-final-2026",
+      "group-musicbank-2013",
+      "group-hyyh-press-2016",
+      "group-ama-2017",
+      "group-tear-press-2018"
     ],
     "photoGaps": [
       {
@@ -2874,6 +2882,75 @@
       "contextCandidateIds": [],
       "photoIds": [
         "jhope-manila-2025"
+      ]
+    },
+    {
+      "eventId": "love-yourself-bangkok-2019-04-07",
+      "date": "2019-04-07",
+      "city": "Бангкок",
+      "venue": "Rajamangala Stadium",
+      "tour": "Love Yourself",
+      "recordKind": "historical",
+      "existingMediaIds": [],
+      "candidateIds": [
+        "tour-ly-bangkok-2019"
+      ],
+      "contextMediaIds": [],
+      "contextCandidateIds": [],
+      "photoIds": [
+        "tour-ly-bangkok-2019"
+      ]
+    },
+    {
+      "eventId": "hyyh-epilogue-manila-2016-07-30",
+      "date": "2016-07-30",
+      "city": "Манила",
+      "venue": "SM Mall of Asia Arena",
+      "tour": "HYYH: On Stage Epilogue",
+      "recordKind": "historical",
+      "existingMediaIds": [],
+      "candidateIds": [
+        "tour-epilogue-manila-2016"
+      ],
+      "contextMediaIds": [],
+      "contextCandidateIds": [],
+      "photoIds": [
+        "tour-epilogue-manila-2016"
+      ]
+    },
+    {
+      "eventId": "hyyh-epilogue-bangkok-2016-08-06",
+      "date": "2016-08-06",
+      "city": "Бангкок",
+      "venue": "Indoor Stadium Huamark",
+      "tour": "HYYH: On Stage Epilogue",
+      "recordKind": "historical",
+      "existingMediaIds": [],
+      "candidateIds": [
+        "tour-epilogue-bangkok-2016"
+      ],
+      "contextMediaIds": [],
+      "contextCandidateIds": [],
+      "photoIds": [
+        "tour-epilogue-bangkok-2016"
+      ]
+    },
+    {
+      "eventId": "wings-anaheim-2017-04-02",
+      "date": "2017-04-02",
+      "city": "Анахайм",
+      "venue": "Honda Center",
+      "tour": "The Wings Tour",
+      "recordKind": "historical",
+      "existingMediaIds": [],
+      "candidateIds": [
+        "tour-wings-anaheim-2017",
+        "tour-wings-anaheim-run-2017"
+      ],
+      "contextMediaIds": [],
+      "contextCandidateIds": [],
+      "photoIds": [
+        "group-wings-anaheim-2017"
       ]
     }
   ]

@@ -572,3 +572,21 @@ body{background:radial-gradient(ellipse at 86% 0%,#26314b 0,transparent 30%),rad
 @media(max-width:1300px){.top-inner nav{gap:10px}.top-inner{gap:12px}}
 @media(max-width:600px){.feedback-bell{width:38px;height:38px;flex-basis:38px}.top-inner{gap:7px}.brand-lockup{flex:1;min-width:0}.dedication{font-size:18px}.bell-popover{right:14px}}
 @media(max-width:360px){.top-inner{gap:5px;padding-inline:10px}.feedback-bell{flex-basis:34px;width:34px}.dedication{font-size:16px}}
+
+/* The existing bell combines public archive updates with private replies;
+   public read state/settings never access the feedback session. */
+.bell-popover{width:min(420px,calc(100vw - 28px));max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.bell-popover .bp-section-title{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:15px;font-weight:720;margin-bottom:10px;color:#f7f3ff}
+.bp-public,.bp-personal{min-width:0}.bell-popover .bp-separated{border-top:1px solid #bca2ed26;padding-top:15px;margin-top:16px}
+.bp-settings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:0 0 11px}
+.bp-setting{display:flex;align-items:center;gap:7px;padding:8px 9px;border-radius:10px;border:1px solid #ffffff16;background:#ffffff06;color:#ded3ec;font-size:13px;font-weight:620;line-height:1.35;cursor:pointer;min-width:0}
+.bp-switch{width:17px;height:17px;accent-color:#c5a1f7;flex:none;margin:0;cursor:pointer}
+.bp-setting:has(.bp-switch:focus-visible){outline:2px solid #b9dafa;outline-offset:2px}
+.bp-mark-all{display:block;color:#b9dafa;background:transparent;border:none;text-align:right;font-size:12px;font-weight:650;margin:0 0 8px auto;padding:5px 0;cursor:pointer}
+.bp-mark-all:hover{color:white;text-decoration:underline}
+.bell-popover .bp-list{max-height:none;overflow:visible}
+.bp-public-item .bp-time{margin:0 0 5px}
+.bp-public-item.is-read .bp-dot{background:#81758d;box-shadow:none}
+.bp-public-item.is-read{background:#ffffff03}
+.bp-public-item.is-read .bp-body strong{color:#d8cde4}
+@media(max-width:360px){.bell-popover{padding:14px}.bp-setting{font-size:12px;padding:7px;gap:5px}}
